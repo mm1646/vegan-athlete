@@ -1,59 +1,9 @@
 {
  "categories": [
   {
-   "slug": "running",
-   "name": "Running",
-   "blurb": "Road and trail shoes, kit and accessories"
-  },
-  {
-   "slug": "cycling",
-   "name": "Cycling",
-   "blurb": "Shoes, helmets, kit, saddles, lights and accessories"
-  },
-  {
-   "slug": "gym",
-   "name": "Gym equipment",
-   "blurb": "Weights, benches, shoes, belts and mats"
-  },
-  {
-   "slug": "boxing-martial-arts",
-   "name": "Boxing & Martial Arts",
-   "blurb": "Gloves, pads, wraps, headguards, bags and gis"
-  },
-  {
-   "slug": "yoga-pilates",
-   "name": "Yoga & Pilates",
-   "blurb": "Mats, blocks, bolsters, rings and props"
-  },
-  {
-   "slug": "skate-bmx",
-   "name": "Skate & BMX",
-   "blurb": "Skateboards, BMX bikes, skates, helmets, pads and shoes"
-  },
-  {
-   "slug": "tennis",
-   "name": "Tennis",
-   "blurb": "Rackets, shoes, strings, grips and bags"
-  },
-  {
-   "slug": "padel",
-   "name": "Padel & Pickleball",
-   "blurb": "Rackets, paddles, balls, nets, shoes and bags"
-  },
-  {
-   "slug": "golf",
-   "name": "Golf",
-   "blurb": "Clubs, gloves, shoes, balls, bags and practice gear"
-  },
-  {
-   "slug": "football",
-   "name": "Football",
-   "blurb": "Boots, balls, goalkeeper gloves, shin pads and training gear"
-  },
-  {
-   "slug": "cricket",
-   "name": "Cricket",
-   "blurb": "Bats, pads, helmets, shoes, protection and training gear"
+   "slug": "american-football",
+   "name": "American Football",
+   "blurb": "Balls, receiver gloves, flag sets and training gear"
   },
   {
    "slug": "baseball-softball",
@@ -61,14 +11,59 @@
    "blurb": "Synthetic gloves, bats, helmets, tees and nets"
   },
   {
-   "slug": "american-football",
-   "name": "American Football",
-   "blurb": "Balls, receiver gloves, flag sets and training gear"
+   "slug": "basketball",
+   "name": "Basketball",
+   "blurb": "Balls, shoes, hoops and training gear"
   },
   {
-   "slug": "rugby",
-   "name": "Rugby",
-   "blurb": "Balls, posts, tackle bags and training gear"
+   "slug": "boxing-martial-arts",
+   "name": "Boxing & Martial Arts",
+   "blurb": "Gloves, pads, wraps, headguards, bags and gis"
+  },
+  {
+   "slug": "climbing",
+   "name": "Climbing",
+   "blurb": "Shoes, harnesses, belay gear, chalk and training"
+  },
+  {
+   "slug": "comfort-wear",
+   "name": "Comfort Wear",
+   "blurb": "Socks, joggers, hoodies and tees"
+  },
+  {
+   "slug": "cricket",
+   "name": "Cricket",
+   "blurb": "Bats, pads, helmets, shoes, protection and training gear"
+  },
+  {
+   "slug": "cycling",
+   "name": "Cycling",
+   "blurb": "Shoes, helmets, kit, saddles, lights and accessories"
+  },
+  {
+   "slug": "football",
+   "name": "Football",
+   "blurb": "Boots, balls, goalkeeper gloves, shin pads and training gear"
+  },
+  {
+   "slug": "fuel-recovery",
+   "name": "Fuel & Recovery",
+   "blurb": "Vegan protein, gels, bars, electrolytes and recovery gear"
+  },
+  {
+   "slug": "golf",
+   "name": "Golf",
+   "blurb": "Clubs, gloves, shoes, balls, bags and practice gear"
+  },
+  {
+   "slug": "gym",
+   "name": "Gym equipment",
+   "blurb": "Weights, benches, shoes, belts and mats"
+  },
+  {
+   "slug": "hiking",
+   "name": "Hiking",
+   "blurb": "Boots, packs, poles and trail essentials"
   },
   {
    "slug": "hockey",
@@ -81,14 +76,24 @@
    "blurb": "Balls, posts, rings and training gear"
   },
   {
-   "slug": "swimming",
-   "name": "Swimming",
-   "blurb": "Goggles, caps, swimwear and training aids"
+   "slug": "padel",
+   "name": "Padel & Pickleball",
+   "blurb": "Rackets, paddles, balls, nets, shoes and bags"
   },
   {
-   "slug": "watersports",
-   "name": "Watersports",
-   "blurb": "Boards, kayaks, robes and wax"
+   "slug": "rugby",
+   "name": "Rugby",
+   "blurb": "Balls, posts, tackle bags and training gear"
+  },
+  {
+   "slug": "running",
+   "name": "Running",
+   "blurb": "Road and trail shoes, kit and accessories"
+  },
+  {
+   "slug": "skate-bmx",
+   "name": "Skate & BMX",
+   "blurb": "Skateboards, BMX bikes, skates, helmets, pads and shoes"
   },
   {
    "slug": "snowsports",
@@ -96,29 +101,24 @@
    "blurb": "Skis, snowboards and snowwear"
   },
   {
-   "slug": "hiking",
-   "name": "Hiking",
-   "blurb": "Boots, packs, poles and trail essentials"
+   "slug": "swimming",
+   "name": "Swimming",
+   "blurb": "Goggles, caps, swimwear and training aids"
   },
   {
-   "slug": "climbing",
-   "name": "Climbing",
-   "blurb": "Shoes, harnesses, belay gear, chalk and training"
+   "slug": "tennis",
+   "name": "Tennis",
+   "blurb": "Rackets, shoes, strings, grips and bags"
   },
   {
-   "slug": "basketball",
-   "name": "Basketball",
-   "blurb": "Balls, shoes, hoops and training gear"
+   "slug": "watersports",
+   "name": "Watersports",
+   "blurb": "Boards, kayaks, robes and wax"
   },
   {
-   "slug": "comfort-wear",
-   "name": "Comfort Wear",
-   "blurb": "Socks, joggers, hoodies and tees"
-  },
-  {
-   "slug": "fuel-recovery",
-   "name": "Fuel & Recovery",
-   "blurb": "Vegan protein, gels, bars, electrolytes and recovery gear"
+   "slug": "yoga-pilates",
+   "name": "Yoga & Pilates",
+   "blurb": "Mats, blocks, bolsters, rings and props"
   }
  ],
  "products": [
