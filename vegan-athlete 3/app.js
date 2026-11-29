@@ -20,6 +20,7 @@ const ICONS = {
   watch: '<rect x="18" y="18" width="28" height="28" rx="7"/><path d="M24 18l2-12h12l2 12M24 46l2 12h12l2-12M32 26v7l5 3"/>',
   dumbbell: '<path d="M6 26v12M12 20v24h6V20zM46 20v24h6V20zM58 26v12M18 32h28"/>',
   board: '<path d="M32 4c10 8 14 22 14 30s-4 20-14 26C22 54 18 42 18 34S22 12 32 4z"/><path d="M32 12v44"/>',
+  hockeystick: '<path d="M40 4L22 46c-2 5-5 9-11 9-4 0-6-3-6-6"/><path d="M45 6L27 48c-3 7-8 12-16 12"/><path d="M38 10l6 3M35 16l6 3M32 22l6 3"/><circle cx="50" cy="54" r="4"/>',
   bat: '<g transform="rotate(35 32 32)"><path d="M29 3h6v19h-6z"/><path d="M24 22h16v31c0 5-3 8-8 8s-8-3-8-8z"/><path d="M29 9h6M29 15h6"/></g>',
   helmet: '<path d="M10 36c0-14 10-24 23-24s21 9 21 22v4H10z"/><path d="M16 38v8c0 6 4 10 10 10h12c6 0 10-4 11-10l1-8M16 46h34M27 38v18M38 38v18"/>',
   pads: '<rect x="18" y="6" width="28" height="52" rx="8"/><path d="M27 6v52M37 6v52M18 22h28M18 42h28"/>',
