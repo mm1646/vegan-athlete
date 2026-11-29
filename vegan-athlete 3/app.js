@@ -246,7 +246,8 @@ function productCard(p) {
   }
   const list = document.getElementById("products");
   if (list) {
-    const slug = new URLSearchParams(location.search).get("c");
+    let slug = new URLSearchParams(location.search).get("c");
+    if (slug === "fuel-recovery") slug = "nutrition";
     const cat = data.categories.find(c => c.slug === slug);
     if (!cat) { list.innerHTML = "<p>Category not found. <a href='index.html'>Back to all sports</a></p>"; return; }
     document.title = cat.name + " – Vegan Athlete";
