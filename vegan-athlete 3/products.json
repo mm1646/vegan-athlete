@@ -3895,6 +3895,33 @@
    "terrain": "road"
   },
   {
+   "id": "nws-forza-international-match-rugby-balls",
+   "category": "rugby",
+   "name": "FORZA International Match Rugby Balls (Union/League)",
+   "price": "From £19.99",
+   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/m/a/main---international-match-rugby-ball_18.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-international-match-rugby-balls.html"
+  },
+  {
+   "id": "nws-forza-club-rugby-ball",
+   "category": "rugby",
+   "name": "FORZA Club Rugby Ball",
+   "price": "From £9.99",
+   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/f/a/family-image_1.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-club-rugby-ball.html"
+  },
+  {
+   "id": "sportsafe-62554",
+   "category": "rugby",
+   "name": "Centurion Nemesis Match Rugby Ball – Size 5",
+   "price": "£21.59",
+   "image": "https://sportsafeuk.com/wp-content/uploads/2025/03/HE1562831_162031-DAV-SPT-P01.webp",
+   "retailer": "Sportsafe",
+   "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Fcenturion-nemesis-match-rugby-ball-size-5%2F"
+  },
+  {
    "id": "amazon-B003GXFVVG",
    "category": "rugby",
    "name": "Gilbert England Replica Rugby Ball",
@@ -3955,31 +3982,22 @@
    "url": "https://www.amazon.co.uk/dp/B09Y1C4J1K?tag=veganathlet01-21&linkCode=ll2"
   },
   {
-   "id": "nws-forza-international-match-rugby-balls",
+   "id": "nws-professional-grade-rugby-kicking-tee",
    "category": "rugby",
-   "name": "FORZA International Match Rugby Balls (Union/League)",
-   "price": "From £19.99",
-   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/m/a/main---international-match-rugby-ball_18.jpg",
+   "name": "FORZA Rugby Kicking Tee",
+   "price": "£4.99",
+   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/k/i/kicking-tee-main.jpg",
    "retailer": "Net World Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-international-match-rugby-balls.html"
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fprofessional-grade-rugby-kicking-tee.html"
   },
   {
-   "id": "nws-forza-club-rugby-ball",
+   "id": "nws-adjustable-extendable-telescopic-rugby-kicking-tee",
    "category": "rugby",
-   "name": "FORZA Club Rugby Ball",
-   "price": "From £9.99",
-   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/f/a/family-image_1.jpg",
+   "name": "FORZA Extendable Rugby Kicking Tee",
+   "price": "£6.99",
+   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/a/d/adjustable-extendable-telescopic-rugby-kicking-tee-has-an-adjustable-height---up-to-50mm---2inches_1.jpg",
    "retailer": "Net World Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-club-rugby-ball.html"
-  },
-  {
-   "id": "sportsafe-62554",
-   "category": "rugby",
-   "name": "Centurion Nemesis Match Rugby Ball – Size 5",
-   "price": "£21.59",
-   "image": "https://sportsafeuk.com/wp-content/uploads/2025/03/HE1562831_162031-DAV-SPT-P01.webp",
-   "retailer": "Sportsafe",
-   "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Fcenturion-nemesis-match-rugby-ball-size-5%2F"
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fadjustable-extendable-telescopic-rugby-kicking-tee.html"
   },
   {
    "id": "amazon-B008J16BRI",
@@ -4018,34 +4036,58 @@
    "url": "https://www.amazon.co.uk/dp/B0F5323B8N?tag=veganathlet01-21&linkCode=ll2"
   },
   {
-   "id": "nws-professional-grade-rugby-kicking-tee",
+   "id": "nws-gumshield",
    "category": "rugby",
-   "name": "FORZA Rugby Kicking Tee",
-   "price": "£4.99",
-   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/k/i/kicking-tee-main.jpg",
+   "name": "FORZA Mouthguard",
+   "price": "£3.99",
+   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/f/o/forza-gumsheilds-main.jpg",
    "retailer": "Net World Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fprofessional-grade-rugby-kicking-tee.html"
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fgumshield.html"
   },
   {
-   "id": "nws-adjustable-extendable-telescopic-rugby-kicking-tee",
-   "category": "rugby",
-   "name": "FORZA Extendable Rugby Kicking Tee",
-   "price": "£6.99",
-   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/a/d/adjustable-extendable-telescopic-rugby-kicking-tee-has-an-adjustable-height---up-to-50mm---2inches_1.jpg",
+   "id": "nws-forza-w100-hockey-sticks",
+   "category": "hockey",
+   "name": "FORZA W100 Hockey Sticks",
+   "price": "From £14.99",
+   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/y/e/yellow-main_4.jpg",
    "retailer": "Net World Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fadjustable-extendable-telescopic-rugby-kicking-tee.html"
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-w100-hockey-sticks.html"
   },
   {
-   "id": "amazon-B09XJ7YH5Q",
-   "category": "rugby",
-   "name": "Canterbury Raze Rugby Headguard",
-   "price": "",
-   "image": "",
-   "brand": "Canterbury",
-   "icon": "helmet",
-   "gender": "",
-   "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B09XJ7YH5Q?tag=veganathlet01-21&linkCode=ll2"
+   "id": "nws-forza-f100-fibreglass-hockey-sticks",
+   "category": "hockey",
+   "name": "FORZA F100 Hockey Sticks",
+   "price": "From £29.99",
+   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/p/i/pink-f100-main_8.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-f100-fibreglass-hockey-sticks.html"
+  },
+  {
+   "id": "nws-forza-c95-carbon-hockey-sticks",
+   "category": "hockey",
+   "name": "FORZA C95 Hockey Sticks",
+   "price": "From £54.99",
+   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/b/l/black-c70-main_1_18.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-c95-carbon-hockey-sticks.html"
+  },
+  {
+   "id": "sportsafe-57808",
+   "category": "hockey",
+   "name": "Eurohoc 36 Intro Hockey Stick",
+   "price": "£13.87",
+   "image": "https://sportsafeuk.com/wp-content/uploads/2025/02/HE1827038_1430651-DAV-SPT-W01_l0KGc9F0rk.jpg",
+   "retailer": "Sportsafe",
+   "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Feurohoc-36-intro-hockey-stick%2F"
+  },
+  {
+   "id": "sportsafe-58728",
+   "category": "hockey",
+   "name": "Mercian Scorpion Hockey Stick – 36 Inch",
+   "price": "£15.41",
+   "image": "https://sportsafeuk.com/wp-content/uploads/2024/11/Scorpion_Rear_Full_HS3518_SG8ukTUKS0-scaled.webp",
+   "retailer": "Sportsafe",
+   "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Fmercian-scorpion-hockey-stick-36-inches%2F"
   },
   {
    "id": "amazon-B0FJMXDNRQ",
@@ -4084,58 +4126,40 @@
    "url": "https://www.amazon.co.uk/dp/B0FJGCH1PN?tag=veganathlet01-21&linkCode=ll2"
   },
   {
-   "id": "nws-forza-w100-hockey-sticks",
+   "id": "amazon-B0H5LL949R",
    "category": "hockey",
-   "name": "FORZA W100 Hockey Sticks",
-   "price": "From £14.99",
-   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/y/e/yellow-main_4.jpg",
-   "retailer": "Net World Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-w100-hockey-sticks.html"
+   "name": "Grays Aura GT Junior Wooden Hockey Stick (Blue)",
+   "price": "",
+   "image": "",
+   "brand": "Grays",
+   "icon": "hockeystick",
+   "gender": "",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B0H5LL949R?tag=veganathlet01-21&linkCode=ll2"
   },
   {
-   "id": "nws-forza-f100-fibreglass-hockey-sticks",
+   "id": "amazon-B0H5LDWGS8",
    "category": "hockey",
-   "name": "FORZA F100 Hockey Sticks",
-   "price": "From £29.99",
-   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/p/i/pink-f100-main_8.jpg",
-   "retailer": "Net World Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-f100-fibreglass-hockey-sticks.html"
+   "name": "Grays Aura GT Junior Wooden Hockey Stick (Pink Lilac)",
+   "price": "",
+   "image": "",
+   "brand": "Grays",
+   "icon": "hockeystick",
+   "gender": "",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B0H5LDWGS8?tag=veganathlet01-21&linkCode=ll2"
   },
   {
-   "id": "nws-forza-c95-carbon-hockey-sticks",
+   "id": "amazon-B0DG2ZD744",
    "category": "hockey",
-   "name": "FORZA C95 Hockey Sticks",
-   "price": "From £54.99",
-   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/b/l/black-c70-main_1_18.jpg",
-   "retailer": "Net World Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-c95-carbon-hockey-sticks.html"
-  },
-  {
-   "id": "nws-plastic-hockey-set",
-   "category": "hockey",
-   "name": "FORZA Plastic Hockey Set",
-   "price": "£49.99",
-   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/f/o/forza-plastic-hockey-set-main.jpg",
-   "retailer": "Net World Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fplastic-hockey-set.html"
-  },
-  {
-   "id": "sportsafe-57808",
-   "category": "hockey",
-   "name": "Eurohoc 36 Intro Hockey Stick",
-   "price": "£13.87",
-   "image": "https://sportsafeuk.com/wp-content/uploads/2025/02/HE1827038_1430651-DAV-SPT-W01_l0KGc9F0rk.jpg",
-   "retailer": "Sportsafe",
-   "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Feurohoc-36-intro-hockey-stick%2F"
-  },
-  {
-   "id": "sportsafe-58728",
-   "category": "hockey",
-   "name": "Mercian Scorpion Hockey Stick – 36 Inch",
-   "price": "£15.41",
-   "image": "https://sportsafeuk.com/wp-content/uploads/2024/11/Scorpion_Rear_Full_HS3518_SG8ukTUKS0-scaled.webp",
-   "retailer": "Sportsafe",
-   "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Fmercian-scorpion-hockey-stick-36-inches%2F"
+   "name": "Grays Aftershock Ultrabow Junior Wooden Hockey Stick",
+   "price": "",
+   "image": "",
+   "brand": "Grays",
+   "icon": "hockeystick",
+   "gender": "",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B0DG2ZD744?tag=veganathlet01-21&linkCode=ll2"
   },
   {
    "id": "amazon-B0FJS5FS3N",
@@ -4150,18 +4174,6 @@
    "url": "https://www.amazon.co.uk/dp/B0FJS5FS3N?tag=veganathlet01-21&linkCode=ll2"
   },
   {
-   "id": "amazon-B07HVZ4J2P",
-   "category": "hockey",
-   "name": "Kookaburra Dimple Saturn Hockey Ball",
-   "price": "",
-   "image": "",
-   "brand": "Kookaburra",
-   "icon": "ball",
-   "gender": "",
-   "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B07HVZ4J2P?tag=veganathlet01-21&linkCode=ll2"
-  },
-  {
    "id": "nws-forza-match-dimple-hockey-balls",
    "category": "hockey",
    "name": "FORZA 5-Star International Match Hockey Balls",
@@ -4171,16 +4183,22 @@
    "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-match-dimple-hockey-balls.html"
   },
   {
-   "id": "amazon-B0GZ5YGM9F",
-   "category": "hockey",
-   "name": "Grays Anatomic Pro Hockey Glove",
-   "price": "",
-   "image": "",
-   "brand": "Grays",
-   "icon": "glove",
-   "gender": "",
-   "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0GZ5YGM9F?tag=veganathlet01-21&linkCode=ll2"
+   "id": "nws-forza-international-match-netball",
+   "category": "netball",
+   "name": "FORZA International Match Netballs",
+   "price": "From £22.99",
+   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/n/e/netball-internationalmatch-mainsize5.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-international-match-netball.html"
+  },
+  {
+   "id": "nws-forza-all-weather-training-netball",
+   "category": "netball",
+   "name": "FORZA All Weather Club Training Netballs",
+   "price": "From £14.99",
+   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/c/l/club-match-ball-main-size5.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-all-weather-training-netball.html"
   },
   {
    "id": "amazon-B0D9TNPV6B",
@@ -4207,6 +4225,30 @@
    "url": "https://www.amazon.co.uk/dp/B01G3RAWCY?tag=veganathlet01-21&linkCode=ll2"
   },
   {
+   "id": "amazon-B0C2ZT3Y4M",
+   "category": "netball",
+   "name": "Gilbert Pulse Netball",
+   "price": "",
+   "image": "",
+   "brand": "Gilbert",
+   "icon": "ball",
+   "gender": "",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B0C2ZT3Y4M?tag=veganathlet01-21&linkCode=ll2"
+  },
+  {
+   "id": "amazon-B01CSCLRZE",
+   "category": "netball",
+   "name": "Gilbert Pulse Netball (Size 4)",
+   "price": "",
+   "image": "",
+   "brand": "Gilbert",
+   "icon": "ball",
+   "gender": "",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B01CSCLRZE?tag=veganathlet01-21&linkCode=ll2"
+  },
+  {
    "id": "amazon-B0G58KB4KS",
    "category": "netball",
    "name": "Mitre Oasis Netball",
@@ -4217,36 +4259,6 @@
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0G58KB4KS?tag=veganathlet01-21&linkCode=ll2"
-  },
-  {
-   "id": "nws-forza-international-match-netball",
-   "category": "netball",
-   "name": "FORZA International Match Netballs",
-   "price": "From £22.99",
-   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/n/e/netball-internationalmatch-mainsize5.jpg",
-   "retailer": "Net World Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-international-match-netball.html"
-  },
-  {
-   "id": "nws-forza-all-weather-training-netball",
-   "category": "netball",
-   "name": "FORZA All Weather Club Training Netballs",
-   "price": "From £14.99",
-   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/c/l/club-match-ball-main-size5.jpg",
-   "retailer": "Net World Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-all-weather-training-netball.html"
-  },
-  {
-   "id": "amazon-B00ENIEKSS",
-   "category": "netball",
-   "name": "Gilbert Netball Post with Mitre Attack Netball",
-   "price": "",
-   "image": "",
-   "brand": "Gilbert",
-   "icon": "hoop",
-   "gender": "",
-   "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B00ENIEKSS?tag=veganathlet01-21&linkCode=ll2"
   },
   {
    "id": "nws-forza-adjustable-netball-posts-freestanding",
@@ -4265,63 +4277,6 @@
    "image": "https://nwscdn.com/media/catalog/product/cache/hxw/s/c/schools-netball-freestanding_netball_post_2.jpg",
    "retailer": "Net World Sports",
    "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Ffreestanding-netball-posts-school-standard.html"
-  },
-  {
-   "id": "nws-socketed-netball-posts",
-   "category": "netball",
-   "name": "FORZA Steel50 Socketed Netball Posts (School Standard)",
-   "price": "£84.99",
-   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/s/o/socketed_netball_post_1.jpg",
-   "retailer": "Net World Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fsocketed-netball-posts.html"
-  },
-  {
-   "id": "amazon-B0DMCZ9D4H",
-   "category": "padel",
-   "name": "adidas Match Blue 3.4 Padel Racket",
-   "price": "",
-   "image": "",
-   "brand": "adidas",
-   "icon": "racket",
-   "gender": "",
-   "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0DMCZ9D4H?tag=veganathlet01-21&linkCode=ll2"
-  },
-  {
-   "id": "amazon-B0DMCJMBX2",
-   "category": "padel",
-   "name": "adidas Match Black 3.4 Padel Racket",
-   "price": "",
-   "image": "",
-   "brand": "adidas",
-   "icon": "racket",
-   "gender": "",
-   "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0DMCJMBX2?tag=veganathlet01-21&linkCode=ll2"
-  },
-  {
-   "id": "amazon-B0BYKBCDGZ",
-   "category": "padel",
-   "name": "Bullpadel BP10 Evo Padel Racket",
-   "price": "",
-   "image": "",
-   "brand": "Bullpadel",
-   "icon": "racket",
-   "gender": "",
-   "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0BYKBCDGZ?tag=veganathlet01-21&linkCode=ll2"
-  },
-  {
-   "id": "amazon-B0DNTTDKKB",
-   "category": "padel",
-   "name": "HEAD Evo Speed 2025 Padel Racket",
-   "price": "",
-   "image": "",
-   "brand": "HEAD",
-   "icon": "racket",
-   "gender": "",
-   "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0DNTTDKKB?tag=veganathlet01-21&linkCode=ll2"
   },
   {
    "id": "padeldogs-cork-extreme-deus-ii",
@@ -4412,6 +4367,42 @@
    "image": "https://cdn.shopify.com/s/files/1/0899/3030/1773/files/BourneRegaW-PadelRacket_F.png",
    "retailer": "PadelDogs",
    "url": "https://www.awin1.com/cread.php?awinmid=122300&awinaffid=3123983&ued=https%3A%2F%2Fwww.padeldogs.com%2Fproducts%2Fbourne-cube-elbowcare-w"
+  },
+  {
+   "id": "padeldogs-m27-r-ace-25",
+   "category": "padel",
+   "name": "Royal Padel M27 R Ace 25 Padel Racket",
+   "price": "£150.00",
+   "image": "https://cdn.shopify.com/s/files/1/0899/3030/1773/files/RACE_2.png",
+   "retailer": "PadelDogs",
+   "url": "https://www.awin1.com/cread.php?awinmid=122300&awinaffid=3123983&ued=https%3A%2F%2Fwww.padeldogs.com%2Fproducts%2Fm27-r-ace-25"
+  },
+  {
+   "id": "padeldogs-nueva-pala-stealth-2025",
+   "category": "padel",
+   "name": "Shooter Stealth 2025 Padel Racket",
+   "price": "£150.00",
+   "image": "https://cdn.shopify.com/s/files/1/0899/3030/1773/files/Shooter-Nueva-Pala-STEALTH-2025-Padel-Racket-edited_1.png",
+   "retailer": "PadelDogs",
+   "url": "https://www.awin1.com/cread.php?awinmid=122300&awinaffid=3123983&ued=https%3A%2F%2Fwww.padeldogs.com%2Fproducts%2Fnueva-pala-stealth-2025"
+  },
+  {
+   "id": "sportsafe-80275",
+   "category": "padel",
+   "name": "FZ Forza Power Padel Racket",
+   "price": "£89.52",
+   "image": "https://sportsafeuk.com/wp-content/uploads/2025/07/fz-forza-power-padel-ball-racket-p1669-7251_medium.webp",
+   "retailer": "Sportsafe",
+   "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Ffz-forza-power-padel-ball-racket%2F"
+  },
+  {
+   "id": "sportsafe-80274",
+   "category": "padel",
+   "name": "FZ Forza Furious Padel Racket",
+   "price": "£113.45",
+   "image": "https://sportsafeuk.com/wp-content/uploads/2025/07/fz-forza-furious-padel-ball-racket-p2106-9612_medium.webp",
+   "retailer": "Sportsafe",
+   "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Ffz-forza-furious-padel-ball-racket%2F"
   },
   {
    "id": "barekind-save-the-blue-seals-bamboo-socks",
@@ -4839,42 +4830,6 @@
    "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Fmolten-bg1600-basketball-size-7-tan%2F"
   },
   {
-   "id": "padeldogs-m27-r-ace-25",
-   "category": "padel",
-   "name": "Royal Padel M27 R Ace 25 Padel Racket",
-   "price": "£150.00",
-   "image": "https://cdn.shopify.com/s/files/1/0899/3030/1773/files/RACE_2.png",
-   "retailer": "PadelDogs",
-   "url": "https://www.awin1.com/cread.php?awinmid=122300&awinaffid=3123983&ued=https%3A%2F%2Fwww.padeldogs.com%2Fproducts%2Fm27-r-ace-25"
-  },
-  {
-   "id": "padeldogs-nueva-pala-stealth-2025",
-   "category": "padel",
-   "name": "Shooter Stealth 2025 Padel Racket",
-   "price": "£150.00",
-   "image": "https://cdn.shopify.com/s/files/1/0899/3030/1773/files/Shooter-Nueva-Pala-STEALTH-2025-Padel-Racket-edited_1.png",
-   "retailer": "PadelDogs",
-   "url": "https://www.awin1.com/cread.php?awinmid=122300&awinaffid=3123983&ued=https%3A%2F%2Fwww.padeldogs.com%2Fproducts%2Fnueva-pala-stealth-2025"
-  },
-  {
-   "id": "sportsafe-80275",
-   "category": "padel",
-   "name": "FZ Forza Power Padel Racket",
-   "price": "£89.52",
-   "image": "https://sportsafeuk.com/wp-content/uploads/2025/07/fz-forza-power-padel-ball-racket-p1669-7251_medium.webp",
-   "retailer": "Sportsafe",
-   "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Ffz-forza-power-padel-ball-racket%2F"
-  },
-  {
-   "id": "sportsafe-80274",
-   "category": "padel",
-   "name": "FZ Forza Furious Padel Racket",
-   "price": "£113.45",
-   "image": "https://sportsafeuk.com/wp-content/uploads/2025/07/fz-forza-furious-padel-ball-racket-p2106-9612_medium.webp",
-   "retailer": "Sportsafe",
-   "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Ffz-forza-furious-padel-ball-racket%2F"
-  },
-  {
    "id": "sportsafe-80272",
    "category": "padel",
    "name": "FZ Forza Aero X3 Padel Racket",
@@ -4920,6 +4875,90 @@
    "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Fforza-fz-forza-brace-power-padel-ball-racket%2F"
   },
   {
+   "id": "amazon-B0DMCZ9D4H",
+   "category": "padel",
+   "name": "adidas Match Blue 3.4 Padel Racket",
+   "price": "",
+   "image": "",
+   "brand": "adidas",
+   "icon": "racket",
+   "gender": "",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B0DMCZ9D4H?tag=veganathlet01-21&linkCode=ll2"
+  },
+  {
+   "id": "amazon-B0DMCJMBX2",
+   "category": "padel",
+   "name": "adidas Match Black 3.4 Padel Racket",
+   "price": "",
+   "image": "",
+   "brand": "adidas",
+   "icon": "racket",
+   "gender": "",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B0DMCJMBX2?tag=veganathlet01-21&linkCode=ll2"
+  },
+  {
+   "id": "amazon-B0BYKBCDGZ",
+   "category": "padel",
+   "name": "Bullpadel BP10 Evo Padel Racket",
+   "price": "",
+   "image": "",
+   "brand": "Bullpadel",
+   "icon": "racket",
+   "gender": "",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B0BYKBCDGZ?tag=veganathlet01-21&linkCode=ll2"
+  },
+  {
+   "id": "amazon-B0DNTTDKKB",
+   "category": "padel",
+   "name": "HEAD Evo Speed 2025 Padel Racket",
+   "price": "",
+   "image": "",
+   "brand": "HEAD",
+   "icon": "racket",
+   "gender": "",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B0DNTTDKKB?tag=veganathlet01-21&linkCode=ll2"
+  },
+  {
+   "id": "amazon-B0FNRMWJF8",
+   "category": "padel",
+   "name": "HEAD Evo Extreme 2025 Padel Racket",
+   "price": "",
+   "image": "",
+   "brand": "HEAD",
+   "icon": "racket",
+   "gender": "",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B0FNRMWJF8?tag=veganathlet01-21&linkCode=ll2"
+  },
+  {
+   "id": "amazon-B079T72JR7",
+   "category": "padel",
+   "name": "Bullpadel GB-1705 Overgrip",
+   "price": "",
+   "image": "",
+   "brand": "Bullpadel",
+   "icon": "tag",
+   "gender": "",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B079T72JR7?tag=veganathlet01-21&linkCode=ll2"
+  },
+  {
+   "id": "amazon-B09SY5M8V1",
+   "category": "padel",
+   "name": "HEAD Padel Pro Overgrip",
+   "price": "",
+   "image": "",
+   "brand": "HEAD",
+   "icon": "tag",
+   "gender": "",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B09SY5M8V1?tag=veganathlet01-21&linkCode=ll2"
+  },
+  {
    "id": "amazon-B0H4WPJ578",
    "category": "padel",
    "name": "ASICS Gel-Dedicate 9 Men's Padel Shoes",
@@ -4954,36 +4993,6 @@
    "gender": "men",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0G26XC3FL?tag=veganathlet01-21&linkCode=ll2"
-  },
-  {
-   "id": "amazon-B0G4H8SBN4",
-   "category": "padel",
-   "name": "ASICS Gel-Challenger 15 Men's Padel Shoes",
-   "price": "",
-   "image": "",
-   "brand": "ASICS",
-   "icon": "trainer",
-   "gender": "men",
-   "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0G4H8SBN4?tag=veganathlet01-21&linkCode=ll2"
-  },
-  {
-   "id": "padeldogs-cork-padel-premium-backpack",
-   "category": "padel",
-   "name": "Cork Padel Premium Backpack",
-   "price": "£85.00",
-   "image": "https://cdn.shopify.com/s/files/1/0899/3030/1773/files/Backpack1.webp",
-   "retailer": "PadelDogs",
-   "url": "https://www.awin1.com/cread.php?awinmid=122300&awinaffid=3123983&ued=https%3A%2F%2Fwww.padeldogs.com%2Fproducts%2Fcork-padel-premium-backpack"
-  },
-  {
-   "id": "padeldogs-cork-padel-premium-racket-cover",
-   "category": "padel",
-   "name": "Cork Padel Premium Racket Cover",
-   "price": "£55.00",
-   "image": "https://cdn.shopify.com/s/files/1/0899/3030/1773/files/edited_25_52720487-f60d-444e-b2a7-6034900e85a0.png",
-   "retailer": "PadelDogs",
-   "url": "https://www.awin1.com/cread.php?awinmid=122300&awinaffid=3123983&ued=https%3A%2F%2Fwww.padeldogs.com%2Fproducts%2Fcork-padel-premium-racket-cover"
   },
   {
    "id": "sportsafe-55174",
@@ -5054,6 +5063,18 @@
    "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-freestyle-denim-football.html"
   },
   {
+   "id": "amazon-B07HVZ4J2P",
+   "category": "hockey",
+   "name": "Kookaburra Dimple Saturn Hockey Ball",
+   "price": "",
+   "image": "",
+   "brand": "Kookaburra",
+   "icon": "ball",
+   "gender": "",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B07HVZ4J2P?tag=veganathlet01-21&linkCode=ll2"
+  },
+  {
    "id": "nws-forza-pu-hockey-gloves",
    "category": "hockey",
    "name": "FORZA Hockey Gloves",
@@ -5061,6 +5082,27 @@
    "image": "https://nwscdn.com/media/catalog/product/cache/hxw/f/o/forza-gloves---main.jpg",
    "retailer": "Net World Sports",
    "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-pu-hockey-gloves.html"
+  },
+  {
+   "id": "amazon-B0GZ5YGM9F",
+   "category": "hockey",
+   "name": "Grays Anatomic Pro Hockey Glove",
+   "price": "",
+   "image": "",
+   "brand": "Grays",
+   "icon": "glove",
+   "gender": "",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B0GZ5YGM9F?tag=veganathlet01-21&linkCode=ll2"
+  },
+  {
+   "id": "nws-forza-pro-hockey-shin-pads",
+   "category": "hockey",
+   "name": "FORZA Pro Hockey Shin Pads",
+   "price": "From £14.99",
+   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/f/o/forza-hockey-shinpads---pro---grey---front_1_6.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-pro-hockey-shin-pads.html"
   },
   {
    "id": "amazon-B06WW67GQQ",
@@ -5087,13 +5129,28 @@
    "url": "https://www.amazon.co.uk/dp/B0FJYD1VRG?tag=veganathlet01-21&linkCode=ll2"
   },
   {
-   "id": "nws-forza-pro-hockey-shin-pads",
+   "id": "amazon-B0BJ7ZGD84",
    "category": "hockey",
-   "name": "FORZA Pro Hockey Shin Pads",
-   "price": "From £14.99",
-   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/f/o/forza-hockey-shinpads---pro---grey---front_1_6.jpg",
-   "retailer": "Net World Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-pro-hockey-shin-pads.html"
+   "name": "OPRO Bronze Level Mouthguard",
+   "price": "",
+   "image": "",
+   "brand": "OPRO",
+   "icon": "tag",
+   "gender": "",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B0BJ7ZGD84?tag=veganathlet01-21&linkCode=ll2"
+  },
+  {
+   "id": "amazon-B0GV316P5P",
+   "category": "hockey",
+   "name": "OPRO Instant Custom-Fit Mouthguard",
+   "price": "",
+   "image": "",
+   "brand": "OPRO",
+   "icon": "tag",
+   "gender": "",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B0GV316P5P?tag=veganathlet01-21&linkCode=ll2"
   },
   {
    "id": "amazon-B0C7CWVPG7",
@@ -5138,49 +5195,88 @@
    "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-proflex-hockey-goals-3-sizes.html"
   },
   {
-   "id": "nws-forza-10-x-6-field-hockey-goal",
-   "category": "hockey",
-   "name": "FORZA 10 x 6 Hockey Goal",
-   "price": "£99.99",
-   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/i/m/img_7766.jpg",
-   "retailer": "Net World Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-10-x-6-field-hockey-goal.html"
-  },
-  {
-   "id": "nws-individual-hockey-control-mat",
-   "category": "hockey",
-   "name": "FORZA Individual Hockey Control Mat",
-   "price": "£39.99",
-   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/f/o/forza_hockey_individual_control_mat_main.jpg",
-   "retailer": "Net World Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Findividual-hockey-control-mat.html"
-  },
-  {
-   "id": "nws-elite-team-hockey-control-mat",
-   "category": "hockey",
-   "name": "FORZA Elite Team Hockey Control Mat",
-   "price": "£59.99",
-   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/f/o/forza_elite_team_control_mat_hockey_main.jpg",
-   "retailer": "Net World Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Felite-team-hockey-control-mat.html"
-  },
-  {
-   "id": "nws-hockey-foam-rebounder",
-   "category": "hockey",
-   "name": "FORZA Hockey Foam Rebounder",
-   "price": "£99.99",
-   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/f/o/forza-hockey-foam-rebounder_01.jpg",
-   "retailer": "Net World Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fhockey-foam-rebounder.html"
-  },
-  {
-   "id": "nws-gumshield",
+   "id": "amazon-B09XJ7YH5Q",
    "category": "rugby",
-   "name": "FORZA Mouthguard",
-   "price": "£3.99",
-   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/f/o/forza-gumsheilds-main.jpg",
-   "retailer": "Net World Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fgumshield.html"
+   "name": "Canterbury Raze Rugby Headguard",
+   "price": "",
+   "image": "",
+   "brand": "Canterbury",
+   "icon": "helmet",
+   "gender": "",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B09XJ7YH5Q?tag=veganathlet01-21&linkCode=ll2"
+  },
+  {
+   "id": "amazon-B0D9463FKP",
+   "category": "rugby",
+   "name": "Canterbury Core Rugby Headguard",
+   "price": "",
+   "image": "",
+   "brand": "Canterbury",
+   "icon": "helmet",
+   "gender": "",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B0D9463FKP?tag=veganathlet01-21&linkCode=ll2"
+  },
+  {
+   "id": "amazon-B0BJ81JN82",
+   "category": "rugby",
+   "name": "OPRO Silver Level Mouthguard",
+   "price": "",
+   "image": "",
+   "brand": "OPRO",
+   "icon": "tag",
+   "gender": "",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B0BJ81JN82?tag=veganathlet01-21&linkCode=ll2"
+  },
+  {
+   "id": "amazon-B0DTB62SZT",
+   "category": "rugby",
+   "name": "OPRO Gold Level Mouthguard",
+   "price": "",
+   "image": "",
+   "brand": "OPRO",
+   "icon": "tag",
+   "gender": "",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B0DTB62SZT?tag=veganathlet01-21&linkCode=ll2"
+  },
+  {
+   "id": "amazon-B09Z6ZK815",
+   "category": "rugby",
+   "name": "Centurion Junior Tag Rugby Set",
+   "price": "",
+   "image": "",
+   "brand": "Centurion",
+   "icon": "tag",
+   "gender": "",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B09Z6ZK815?tag=veganathlet01-21&linkCode=ll2"
+  },
+  {
+   "id": "amazon-B0BD985J9G",
+   "category": "rugby",
+   "name": "FORZA Tag Rugby Belts (10 Belts, 20 Tags)",
+   "price": "",
+   "image": "",
+   "brand": "FORZA",
+   "icon": "tag",
+   "gender": "",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B0BD985J9G?tag=veganathlet01-21&linkCode=ll2"
+  },
+  {
+   "id": "amazon-B0BS6NDJ37",
+   "category": "rugby",
+   "name": "Ram Rugby Tag Rugby Belt Set (10 Belts)",
+   "price": "",
+   "image": "",
+   "brand": "Ram Rugby",
+   "icon": "tag",
+   "gender": "",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B0BS6NDJ37?tag=veganathlet01-21&linkCode=ll2"
   },
   {
    "id": "nws-full-height-rugby-tackle-bag",
@@ -5219,58 +5315,13 @@
    "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fportable-pro-kicking-net.html"
   },
   {
-   "id": "nws-8x4ft-throwing-target-net",
-   "category": "rugby",
-   "name": "FORZA Throwing Target & Passing Trainer",
-   "price": "£49.99",
-   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/f/o/forzatargetnet-main.jpg",
+   "id": "nws-socketed-netball-posts",
+   "category": "netball",
+   "name": "FORZA Steel50 Socketed Netball Posts (School Standard)",
+   "price": "£84.99",
+   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/s/o/socketed_netball_post_1.jpg",
    "retailer": "Net World Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2F8x4ft-throwing-target-net.html"
-  },
-  {
-   "id": "nws-rugby-lineout-hoop-net",
-   "category": "rugby",
-   "name": "FORZA 2in1 Rugby Lineout Hoop Net & Target",
-   "price": "£99.99",
-   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/f/o/forza-lineout-hoop-with-net-new-main-with-bubble.jpg",
-   "retailer": "Net World Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Frugby-lineout-hoop-net.html"
-  },
-  {
-   "id": "nws-steel76-rugby-posts-socketed",
-   "category": "rugby",
-   "name": "FORZA Steel76 Rugby Posts",
-   "price": "From £949.99",
-   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/f/o/forza-steel-rugby-posts-9m-socketed_01_1.jpg",
-   "retailer": "Net World Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fsteel76-rugby-posts-socketed.html"
-  },
-  {
-   "id": "nws-6-x-4ft-forza-combi-rugby-football-goal-posts",
-   "category": "rugby",
-   "name": "6 x 4 FORZA Combi Rugby Posts & Football Goal",
-   "price": "£59.99",
-   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/p/v/pvc-mains-6x4-main-in-britain.jpg",
-   "retailer": "Net World Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2F6-x-4ft-forza-combi-rugby-football-goal-posts.html"
-  },
-  {
-   "id": "nws-3v3-mini-combi-rugby-football-goals",
-   "category": "rugby",
-   "name": "FORZA Mini Combi Rugby Posts & Football Goals",
-   "price": "From £39.99",
-   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/p/v/pvc-3v3-mini-main-mib.jpg",
-   "retailer": "Net World Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2F3v3-mini-combi-rugby-football-goals.html"
-  },
-  {
-   "id": "sportsafe-61323",
-   "category": "rugby",
-   "name": "Samba Rugby Posts",
-   "price": "£277.69",
-   "image": "https://sportsafeuk.com/wp-content/uploads/2025/02/r76bMaHg_7akPpNmFj0-scaled-1.jpeg",
-   "retailer": "Sportsafe",
-   "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Fsamba-rugby-posts%2F"
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fsocketed-netball-posts.html"
   },
   {
    "id": "nws-alu80-freestanding-netball-posts",
@@ -5327,15 +5378,6 @@
    "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Fsocketed-netball-posts%2F"
   },
   {
-   "id": "nws-adjustable-netball-practice-net",
-   "category": "netball",
-   "name": "FORZA Adjustable Netball Shooting Practice Net",
-   "price": "£69.99",
-   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/n/e/netballpractice-main.jpg",
-   "retailer": "Net World Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fadjustable-netball-practice-net.html"
-  },
-  {
    "id": "nws-netball-post-protector-padding",
    "category": "netball",
    "name": "Netball Post Protection Padding",
@@ -5343,6 +5385,27 @@
    "image": "https://nwscdn.com/media/catalog/product/cache/hxw/n/e/netballpostpadding-configmain.jpg",
    "retailer": "Net World Sports",
    "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fnetball-post-protector-padding.html"
+  },
+  {
+   "id": "amazon-B00ENIEKSS",
+   "category": "netball",
+   "name": "Gilbert Netball Post with Mitre Attack Netball",
+   "price": "",
+   "image": "",
+   "brand": "Gilbert",
+   "icon": "hoop",
+   "gender": "",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B00ENIEKSS?tag=veganathlet01-21&linkCode=ll2"
+  },
+  {
+   "id": "nws-adjustable-netball-practice-net",
+   "category": "netball",
+   "name": "FORZA Adjustable Netball Shooting Practice Net",
+   "price": "£69.99",
+   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/n/e/netballpractice-main.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fadjustable-netball-practice-net.html"
   },
   {
    "id": "amazon-B0CYLX9F3D",
@@ -5355,30 +5418,6 @@
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0CYLX9F3D?tag=veganathlet01-21&linkCode=ll2"
-  },
-  {
-   "id": "amazon-B0DCZS6SHM",
-   "category": "netball",
-   "name": "Mitre Netball Pro Training Bibs (Pack of 7)",
-   "price": "",
-   "image": "",
-   "brand": "Mitre",
-   "icon": "bib",
-   "gender": "",
-   "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0DCZS6SHM?tag=veganathlet01-21&linkCode=ll2"
-  },
-  {
-   "id": "amazon-B0848LPC7X",
-   "category": "netball",
-   "name": "Ziland Netball Position Bibs (Set of 7)",
-   "price": "",
-   "image": "",
-   "brand": "Ziland",
-   "icon": "bib",
-   "gender": "",
-   "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0848LPC7X?tag=veganathlet01-21&linkCode=ll2"
   },
   {
    "id": "amazon-B0GJDR2XVR",
@@ -11753,6 +11792,219 @@
    "icon": "ramp",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0DRMSWZ4V?tag=veganathlet01-21&linkCode=ll2"
+  },
+  {
+   "id": "amazon-B0DCZS6SHM",
+   "category": "netball",
+   "name": "Mitre Netball Pro Training Bibs (Pack of 7)",
+   "price": "",
+   "image": "",
+   "brand": "Mitre",
+   "icon": "bib",
+   "gender": "",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B0DCZS6SHM?tag=veganathlet01-21&linkCode=ll2"
+  },
+  {
+   "id": "amazon-B0848LPC7X",
+   "category": "netball",
+   "name": "Ziland Netball Position Bibs (Set of 7)",
+   "price": "",
+   "image": "",
+   "brand": "Ziland",
+   "icon": "bib",
+   "gender": "",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B0848LPC7X?tag=veganathlet01-21&linkCode=ll2"
+  },
+  {
+   "id": "amazon-B0G4H8SBN4",
+   "category": "padel",
+   "name": "ASICS Gel-Challenger 15 Men's Padel Shoes",
+   "price": "",
+   "image": "",
+   "brand": "ASICS",
+   "icon": "trainer",
+   "gender": "men",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B0G4H8SBN4?tag=veganathlet01-21&linkCode=ll2"
+  },
+  {
+   "id": "padeldogs-cork-padel-premium-backpack",
+   "category": "padel",
+   "name": "Cork Padel Premium Backpack",
+   "price": "£85.00",
+   "image": "https://cdn.shopify.com/s/files/1/0899/3030/1773/files/Backpack1.webp",
+   "retailer": "PadelDogs",
+   "url": "https://www.awin1.com/cread.php?awinmid=122300&awinaffid=3123983&ued=https%3A%2F%2Fwww.padeldogs.com%2Fproducts%2Fcork-padel-premium-backpack"
+  },
+  {
+   "id": "padeldogs-cork-padel-premium-racket-cover",
+   "category": "padel",
+   "name": "Cork Padel Premium Racket Cover",
+   "price": "£55.00",
+   "image": "https://cdn.shopify.com/s/files/1/0899/3030/1773/files/edited_25_52720487-f60d-444e-b2a7-6034900e85a0.png",
+   "retailer": "PadelDogs",
+   "url": "https://www.awin1.com/cread.php?awinmid=122300&awinaffid=3123983&ued=https%3A%2F%2Fwww.padeldogs.com%2Fproducts%2Fcork-padel-premium-racket-cover"
+  },
+  {
+   "id": "amazon-B07V2HM355",
+   "category": "padel",
+   "name": "adidas Padel Control Racket Bag",
+   "price": "",
+   "image": "",
+   "brand": "adidas",
+   "icon": "bag",
+   "gender": "",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B07V2HM355?tag=veganathlet01-21&linkCode=ll2"
+  },
+  {
+   "id": "amazon-B0FSDQLJZ1",
+   "category": "padel",
+   "name": "Bullpadel Black Padel Racket Bag",
+   "price": "",
+   "image": "",
+   "brand": "Bullpadel",
+   "icon": "bag",
+   "gender": "",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B0FSDQLJZ1?tag=veganathlet01-21&linkCode=ll2"
+  },
+  {
+   "id": "amazon-B0FSDTJBK2",
+   "category": "padel",
+   "name": "Bullpadel Tour Padel Bag (Black/Green)",
+   "price": "",
+   "image": "",
+   "brand": "Bullpadel",
+   "icon": "bag",
+   "gender": "",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B0FSDTJBK2?tag=veganathlet01-21&linkCode=ll2"
+  },
+  {
+   "id": "amazon-B0F648D7DP",
+   "category": "padel",
+   "name": "Bullpadel BPP25014 Performance Padel Backpack",
+   "price": "",
+   "image": "",
+   "brand": "Bullpadel",
+   "icon": "bag",
+   "gender": "",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B0F648D7DP?tag=veganathlet01-21&linkCode=ll2"
+  },
+  {
+   "id": "amazon-B0C82348N2",
+   "category": "padel",
+   "name": "HEAD Base Padel Bag",
+   "price": "",
+   "image": "",
+   "brand": "HEAD",
+   "icon": "bag",
+   "gender": "",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B0C82348N2?tag=veganathlet01-21&linkCode=ll2"
+  },
+  {
+   "id": "nws-8x4ft-throwing-target-net",
+   "category": "rugby",
+   "name": "FORZA Throwing Target & Passing Trainer",
+   "price": "£49.99",
+   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/f/o/forzatargetnet-main.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2F8x4ft-throwing-target-net.html"
+  },
+  {
+   "id": "nws-rugby-lineout-hoop-net",
+   "category": "rugby",
+   "name": "FORZA 2in1 Rugby Lineout Hoop Net & Target",
+   "price": "£99.99",
+   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/f/o/forza-lineout-hoop-with-net-new-main-with-bubble.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Frugby-lineout-hoop-net.html"
+  },
+  {
+   "id": "nws-steel76-rugby-posts-socketed",
+   "category": "rugby",
+   "name": "FORZA Steel76 Rugby Posts",
+   "price": "From £949.99",
+   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/f/o/forza-steel-rugby-posts-9m-socketed_01_1.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fsteel76-rugby-posts-socketed.html"
+  },
+  {
+   "id": "nws-6-x-4ft-forza-combi-rugby-football-goal-posts",
+   "category": "rugby",
+   "name": "6 x 4 FORZA Combi Rugby Posts & Football Goal",
+   "price": "£59.99",
+   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/p/v/pvc-mains-6x4-main-in-britain.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2F6-x-4ft-forza-combi-rugby-football-goal-posts.html"
+  },
+  {
+   "id": "nws-3v3-mini-combi-rugby-football-goals",
+   "category": "rugby",
+   "name": "FORZA Mini Combi Rugby Posts & Football Goals",
+   "price": "From £39.99",
+   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/p/v/pvc-3v3-mini-main-mib.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2F3v3-mini-combi-rugby-football-goals.html"
+  },
+  {
+   "id": "sportsafe-61323",
+   "category": "rugby",
+   "name": "Samba Rugby Posts",
+   "price": "£277.69",
+   "image": "https://sportsafeuk.com/wp-content/uploads/2025/02/r76bMaHg_7akPpNmFj0-scaled-1.jpeg",
+   "retailer": "Sportsafe",
+   "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Fsamba-rugby-posts%2F"
+  },
+  {
+   "id": "nws-forza-10-x-6-field-hockey-goal",
+   "category": "hockey",
+   "name": "FORZA 10 x 6 Hockey Goal",
+   "price": "£99.99",
+   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/i/m/img_7766.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-10-x-6-field-hockey-goal.html"
+  },
+  {
+   "id": "nws-individual-hockey-control-mat",
+   "category": "hockey",
+   "name": "FORZA Individual Hockey Control Mat",
+   "price": "£39.99",
+   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/f/o/forza_hockey_individual_control_mat_main.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Findividual-hockey-control-mat.html"
+  },
+  {
+   "id": "nws-elite-team-hockey-control-mat",
+   "category": "hockey",
+   "name": "FORZA Elite Team Hockey Control Mat",
+   "price": "£59.99",
+   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/f/o/forza_elite_team_control_mat_hockey_main.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Felite-team-hockey-control-mat.html"
+  },
+  {
+   "id": "nws-hockey-foam-rebounder",
+   "category": "hockey",
+   "name": "FORZA Hockey Foam Rebounder",
+   "price": "£99.99",
+   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/f/o/forza-hockey-foam-rebounder_01.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fhockey-foam-rebounder.html"
+  },
+  {
+   "id": "nws-plastic-hockey-set",
+   "category": "hockey",
+   "name": "FORZA Plastic Hockey Set",
+   "price": "£49.99",
+   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/f/o/forza-plastic-hockey-set-main.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fplastic-hockey-set.html"
   }
  ]
 }
