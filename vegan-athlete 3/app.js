@@ -3,6 +3,8 @@ const PLACEHOLDER = "data:image/svg+xml;utf8," + encodeURIComponent(
 
 /* White line icons shown on branded tiles (set "icon" on a product) */
 const ICONS = {
+  base: '<path d="M12 12h40v26L32 56 12 38z"/>',
+  baseball: '<circle cx="32" cy="32" r="24"/><path d="M18 13c6 6 8 13 8 19s-2 13-8 19M46 13c-6 6-8 13-8 19s2 13 8 19"/><path d="M20 20l4-2M22 27l4-1M22 37l4 1M20 44l4 2M44 20l-4-2M42 27l-4-1M42 37l-4 1M44 44l-4 2" stroke-width="2.5"/>',
   bodyboard: '<path d="M14 10c0-4 4-6 8-6h20c4 0 8 2 8 6v38c0 6-6 10-18 10S14 54 14 48z"/><path d="M20 14h24M20 50h24"/><path d="M50 44c6 0 10 4 10 10"/>',
   surfboard: '<path d="M32 2c10 10 14 26 14 36s-4 18-14 24c-10-6-14-14-14-24S22 12 32 2z"/><path d="M32 8v50"/><path d="M32 48l6 6"/>',
   skiboot: '<path d="M16 4h20l2 24 12 6c6 3 10 6 10 12v4H6V38l6-8z"/><path d="M6 50h54v6H6z"/><path d="M30 12h10M31 22h10M36 32l8 4"/><path d="M40 10v4M41 20v4"/>',
