@@ -12958,6 +12958,30 @@
    "url": "https://www.amazon.co.uk/dp/B0DK9L5MWL?tag=veganathlet01-21&linkCode=ll2"
   },
   {
+   "id": "tredz-high5-gel-20",
+   "category": "fuel-recovery",
+   "name": "High5 Energy Gel - Pack of 20",
+   "price": "From £16.99",
+   "image": "https://assets.tredz.co.uk/prodimg/33221/1/resize=width:1000.jpg",
+   "brand": "HIGH5",
+   "icon": "gel",
+   "gender": "",
+   "retailer": "Tredz",
+   "url": "https://www.awin1.com/cread.php?awinmid=6821&awinaffid=3123983&ued=https%3A%2F%2Fwww.tredz.co.uk%2F.High5-Energy-Gel-20-x-40g-Sachet_33221.htm"
+  },
+  {
+   "id": "tredz-high5-gel-6",
+   "category": "fuel-recovery",
+   "name": "High5 Energy Gel - Pack of 6",
+   "price": "£7.99",
+   "image": "https://assets.tredz.co.uk/prodimg/244475/1/resize=width:1000.jpg",
+   "brand": "HIGH5",
+   "icon": "gel",
+   "gender": "",
+   "retailer": "Tredz",
+   "url": "https://www.awin1.com/cread.php?awinmid=6821&awinaffid=3123983&ued=https%3A%2F%2Fwww.tredz.co.uk%2F.Energy-Gel-Pack-of-6_244475.htm"
+  },
+  {
    "id": "amazon-B07H319S3V",
    "category": "fuel-recovery",
    "name": "Maurten Gel 100 (12 pack)",
@@ -13066,6 +13090,42 @@
    "url": "https://www.amazon.co.uk/dp/B00T82M892?tag=veganathlet01-21&linkCode=ll2"
   },
   {
+   "id": "tredz-sis-go-7",
+   "category": "fuel-recovery",
+   "name": "SiS GO Isotonic Gel Variety Pack - Box of 7",
+   "price": "£7.99",
+   "image": "https://assets.tredz.co.uk/prodimg/77187/1/resize=width:1000.jpg",
+   "brand": "Science in Sport",
+   "icon": "gel",
+   "gender": "",
+   "retailer": "Tredz",
+   "url": "https://www.awin1.com/cread.php?awinmid=6821&awinaffid=3123983&ued=https%3A%2F%2Fwww.tredz.co.uk%2F.GO-Isotonic-Gel-Variety-Pack-60ml-x-Box-of-7_77187.htm"
+  },
+  {
+   "id": "tredz-sis-go-30",
+   "category": "fuel-recovery",
+   "name": "SiS GO Isotonic Energy Gel - Box of 30",
+   "price": "£48.00",
+   "image": "https://assets.tredz.co.uk/prodimg/58763/5/resize=width:1000.jpg",
+   "brand": "Science in Sport",
+   "icon": "gel",
+   "gender": "",
+   "retailer": "Tredz",
+   "url": "https://www.awin1.com/cread.php?awinmid=6821&awinaffid=3123983&ued=https%3A%2F%2Fwww.tredz.co.uk%2F.Isotonic-Energy-Gel-Box-of-30_58763.htm"
+  },
+  {
+   "id": "tredz-styrkr-gel50",
+   "category": "fuel-recovery",
+   "name": "STYRKR GEL50 Dual-Carb Energy Gels - Box of 12",
+   "price": "£23.99",
+   "image": "https://assets.tredz.co.uk/prodimg/267664/1/resize=width:1000.jpg",
+   "brand": "STYRKR",
+   "icon": "gel",
+   "gender": "",
+   "retailer": "Tredz",
+   "url": "https://www.awin1.com/cread.php?awinmid=6821&awinaffid=3123983&ued=https%3A%2F%2Fwww.tredz.co.uk%2F.GEL-50-Dual-Carb-Box-of-12_267664.htm"
+  },
+  {
    "id": "amazon-B06Y1K6NLC",
    "category": "fuel-recovery",
    "name": "TORQ Energy Gels (Strawberry Yoghurt, 15 pack)",
@@ -13126,6 +13186,30 @@
    "url": "https://www.amazon.co.uk/dp/B0BXT8RXNZ?tag=veganathlet01-21&linkCode=ll2"
   },
   {
+   "id": "tredz-torq-gel-15",
+   "category": "fuel-recovery",
+   "name": "Torq Energy Gel - Box of 15",
+   "price": "£25.49",
+   "image": "https://assets.tredz.co.uk/prodimg/100566/1/resize=width:1000.jpg",
+   "brand": "TORQ",
+   "icon": "gel",
+   "gender": "",
+   "retailer": "Tredz",
+   "url": "https://www.awin1.com/cread.php?awinmid=6821&awinaffid=3123983&ued=https%3A%2F%2Fwww.tredz.co.uk%2F.Torq-Energy-Gel-Box-of-15-x-45g_100566.htm"
+  },
+  {
+   "id": "tredz-torq-taster-6",
+   "category": "fuel-recovery",
+   "name": "Torq Gel Taster Pack - 6 Flavours",
+   "price": "£12.95",
+   "image": "https://assets.tredz.co.uk/prodimg/242180/1/resize=width:1000.jpg",
+   "brand": "TORQ",
+   "icon": "gel",
+   "gender": "",
+   "retailer": "Tredz",
+   "url": "https://www.awin1.com/cread.php?awinmid=6821&awinaffid=3123983&ued=https%3A%2F%2Fwww.tredz.co.uk%2F.Torq-Gel-Taster-Pack-6-Flavours_242180.htm"
+  },
+  {
    "id": "amazon-B0CKW6LFWG",
    "category": "fuel-recovery",
    "name": "Precision Fuel PF 30 Energy Chews (Original, 3 pack)",
@@ -13172,6 +13256,18 @@
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0D94LSM5G?tag=veganathlet01-21&linkCode=ll2"
+  },
+  {
+   "id": "tredz-torq-jellies-6",
+   "category": "fuel-recovery",
+   "name": "Torq Energy Jellies Sample Pack - 6 Packets",
+   "price": "£16.50",
+   "image": "https://assets.tredz.co.uk/prodimg/270981/1/resize=width:1000.jpg",
+   "brand": "TORQ",
+   "icon": "pouch",
+   "gender": "",
+   "retailer": "Tredz",
+   "url": "https://www.awin1.com/cread.php?awinmid=6821&awinaffid=3123983&ued=https%3A%2F%2Fwww.tredz.co.uk%2F.Torq-Nutrition-Jellies-Sample-Pack-6-Packets_270981.htm"
   },
   {
    "id": "amazon-B0B91627NV",
@@ -13522,6 +13618,42 @@
    "url": "https://www.amazon.co.uk/dp/B01D1V69X6?tag=veganathlet01-21&linkCode=ll2"
   },
   {
+   "id": "wfl-fitnessmad-epp-90",
+   "category": "fuel-recovery",
+   "name": "Fitness Mad Studio Pro EPP Foam Roller 90cm",
+   "price": "£27.99",
+   "image": "https://www.workoutforless.co.uk/cdn/shop/products/fitness-mad-epp-foam-roller-90cm_1200x1200.jpg?v=1610553390",
+   "brand": "Fitness Mad",
+   "icon": "roller",
+   "gender": "",
+   "retailer": "Workout For Less",
+   "url": "https://www.awin1.com/cread.php?awinmid=25564&awinaffid=3123983&ued=https%3A%2F%2Fwww.workoutforless.co.uk%2Fproducts%2Ffitness-mad-studio-pro-epp-90cm-foam-roller"
+  },
+  {
+   "id": "sportsafe-fitnessmad-epp-45",
+   "category": "fuel-recovery",
+   "name": "Fitness Mad Studio Pro Foam Roller 45cm",
+   "price": "£18.49",
+   "image": "",
+   "brand": "Fitness Mad",
+   "icon": "roller",
+   "gender": "",
+   "retailer": "Sportsafe",
+   "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Fstudio-pro-foam-roller-45cm%2F"
+  },
+  {
+   "id": "nws-forza-foam-roller",
+   "category": "fuel-recovery",
+   "name": "FORZA Foam Roller",
+   "price": "£9.99",
+   "image": "",
+   "brand": "FORZA",
+   "icon": "roller",
+   "gender": "",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Ffoam-roller.html"
+  },
+  {
    "id": "amazon-B0D8JXGKPR",
    "category": "fuel-recovery",
    "name": "TriggerPoint GRID 1.0 Foam Roller (Black)",
@@ -13604,6 +13736,18 @@
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B013KBDUP2?tag=veganathlet01-21&linkCode=ll2"
+  },
+  {
+   "id": "nws-forza-massage-ball",
+   "category": "fuel-recovery",
+   "name": "FORZA Massage Ball",
+   "price": "£2.49",
+   "image": "https://nwscdn.com/media/catalog/product/cache/h900xw900/a/d/adobestock_157547740_3.jpg",
+   "brand": "FORZA",
+   "icon": "ball",
+   "gender": "",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-massage-ball.html"
   },
   {
    "id": "amazon-B07C45GC2Z",
