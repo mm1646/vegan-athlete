@@ -68,7 +68,7 @@
   {
    "slug": "boxing-martial-arts",
    "name": "Martial Arts",
-   "blurb": "Gloves, pads, wraps, headguards, bags and gis"
+   "blurb": "Gloves, pads, wraps, headguards and bags"
   },
   {
    "slug": "netball",
@@ -429,7 +429,7 @@
    "price": "",
    "image": "",
    "brand": "adidas",
-   "icon": "hikingboot",
+   "icon": "walkingboot",
    "gender": "men",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B08BX1NRY1?tag=veganathlet01-21&linkCode=ll2"
@@ -766,7 +766,7 @@
    "price": "",
    "image": "",
    "brand": "Salomon",
-   "icon": "hikingboot",
+   "icon": "skiboot",
    "gender": "men",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B07FN4D1MF?tag=veganathlet01-21&linkCode=ll2"
@@ -2580,7 +2580,7 @@
    "price": "",
    "image": "",
    "brand": "Callaway",
-   "icon": "golfbag",
+   "icon": "tourbag",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0CN7B59Q5?tag=veganathlet01-21&linkCode=ll2"
   },
@@ -2600,7 +2600,7 @@
    "price": "",
    "image": "",
    "brand": "MacGregor",
-   "icon": "golfbag",
+   "icon": "tourbag",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B083FGLW2L?tag=veganathlet01-21&linkCode=ll2"
   },
@@ -2611,7 +2611,7 @@
    "price": "",
    "image": "",
    "brand": "TaylorMade",
-   "icon": "golfbag",
+   "icon": "tourbag",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B07928934J?tag=veganathlet01-21&linkCode=ll2"
   },
@@ -2714,7 +2714,7 @@
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0CW5ZYMVK?tag=veganathlet01-21&linkCode=ll2",
-   "icon": "ball"
+   "icon": "rugbyball"
   },
   {
    "id": "amazon-B07QFRSJKM",
@@ -2726,7 +2726,7 @@
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B07QFRSJKM?tag=veganathlet01-21&linkCode=ll2",
-   "icon": "ball"
+   "icon": "rugbyball"
   },
   {
    "id": "amazon-B003GXFVVG",
@@ -2735,7 +2735,7 @@
    "price": "",
    "image": "",
    "brand": "Gilbert",
-   "icon": "ball",
+   "icon": "rugbyball",
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B003GXFVVG?tag=veganathlet01-21&linkCode=ll2"
@@ -2747,7 +2747,7 @@
    "price": "",
    "image": "",
    "brand": "Gilbert",
-   "icon": "ball",
+   "icon": "rugbyball",
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0BTPKRLH2?tag=veganathlet01-21&linkCode=ll2"
@@ -2759,7 +2759,7 @@
    "price": "",
    "image": "",
    "brand": "Gilbert",
-   "icon": "ball",
+   "icon": "rugbyball",
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B07D7KDTXK?tag=veganathlet01-21&linkCode=ll2"
@@ -2771,7 +2771,7 @@
    "price": "",
    "image": "",
    "brand": "Gilbert",
-   "icon": "ball",
+   "icon": "rugbyball",
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B01AY2F8FK?tag=veganathlet01-21&linkCode=ll2"
@@ -2783,7 +2783,7 @@
    "price": "",
    "image": "",
    "brand": "Gilbert",
-   "icon": "ball",
+   "icon": "rugbyball",
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B09Y1C4J1K?tag=veganathlet01-21&linkCode=ll2"
@@ -2798,7 +2798,7 @@
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B098JRD371?tag=veganathlet01-21&linkCode=ll2",
-   "icon": "ball"
+   "icon": "rugbyball"
   },
   {
    "id": "amazon-B06XYPTWW6",
@@ -2810,7 +2810,7 @@
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B06XYPTWW6?tag=veganathlet01-21&linkCode=ll2",
-   "icon": "ball"
+   "icon": "rugbyball"
   },
   {
    "id": "amazon-B0CTHTYL3F",
@@ -2822,7 +2822,7 @@
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0CTHTYL3F?tag=veganathlet01-21&linkCode=ll2",
-   "icon": "ball"
+   "icon": "rugbyball"
   },
   {
    "id": "amazon-B07DLF77ZB",
@@ -2834,7 +2834,7 @@
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B07DLF77ZB?tag=veganathlet01-21&linkCode=ll2",
-   "icon": "ball"
+   "icon": "rugbyball"
   },
   {
    "id": "nws-forza-w100-hockey-sticks",
@@ -3002,7 +3002,7 @@
    "price": "",
    "image": "",
    "brand": "Gilbert",
-   "icon": "ball",
+   "icon": "netball",
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0D9TNPV6B?tag=veganathlet01-21&linkCode=ll2"
@@ -3014,7 +3014,7 @@
    "price": "",
    "image": "",
    "brand": "Gilbert",
-   "icon": "ball",
+   "icon": "netball",
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B01G3RAWCY?tag=veganathlet01-21&linkCode=ll2"
@@ -3026,7 +3026,7 @@
    "price": "",
    "image": "",
    "brand": "Gilbert",
-   "icon": "ball",
+   "icon": "netball",
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0C2ZT3Y4M?tag=veganathlet01-21&linkCode=ll2"
@@ -3038,7 +3038,7 @@
    "price": "",
    "image": "",
    "brand": "Gilbert",
-   "icon": "ball",
+   "icon": "netball",
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B01CSCLRZE?tag=veganathlet01-21&linkCode=ll2"
@@ -3053,7 +3053,7 @@
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0FQV76L7G?tag=veganathlet01-21&linkCode=ll2",
-   "icon": "ball"
+   "icon": "netball"
   },
   {
    "id": "amazon-B0D9TQ7YM7",
@@ -3065,7 +3065,7 @@
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0D9TQ7YM7?tag=veganathlet01-21&linkCode=ll2",
-   "icon": "ball"
+   "icon": "netball"
   },
   {
    "id": "amazon-B076BQN1BY",
@@ -3077,7 +3077,7 @@
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B076BQN1BY?tag=veganathlet01-21&linkCode=ll2",
-   "icon": "ball"
+   "icon": "netball"
   },
   {
    "id": "barekind-save-the-blue-seals-bamboo-socks",
@@ -3444,7 +3444,7 @@
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B09KRZXXZ7?tag=veganathlet01-21&linkCode=ll2",
-   "icon": "ball"
+   "icon": "hockeyball"
   },
   {
    "id": "amazon-B07HVZ4J2P",
@@ -3453,7 +3453,7 @@
    "price": "",
    "image": "",
    "brand": "Kookaburra",
-   "icon": "ball",
+   "icon": "hockeyball",
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B07HVZ4J2P?tag=veganathlet01-21&linkCode=ll2"
@@ -3561,7 +3561,7 @@
    "price": "",
    "image": "",
    "brand": "Gilbert",
-   "icon": "tee",
+   "icon": "rugbytee",
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B008J16BRI?tag=veganathlet01-21&linkCode=ll2"
@@ -3573,7 +3573,7 @@
    "price": "",
    "image": "",
    "brand": "Gilbert",
-   "icon": "tee",
+   "icon": "rugbytee",
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0DRG1DG1B?tag=veganathlet01-21&linkCode=ll2"
@@ -3585,7 +3585,7 @@
    "price": "",
    "image": "",
    "brand": "Gilbert",
-   "icon": "tee",
+   "icon": "rugbytee",
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0F5323B8N?tag=veganathlet01-21&linkCode=ll2"
@@ -3606,7 +3606,7 @@
    "price": "",
    "image": "",
    "brand": "Canterbury",
-   "icon": "helmet",
+   "icon": "scrumcap",
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B09XJ7YH5Q?tag=veganathlet01-21&linkCode=ll2"
@@ -3618,7 +3618,7 @@
    "price": "",
    "image": "",
    "brand": "Canterbury",
-   "icon": "helmet",
+   "icon": "scrumcap",
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0D9463FKP?tag=veganathlet01-21&linkCode=ll2"
@@ -3633,7 +3633,7 @@
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B08G8WLD18?tag=veganathlet01-21&linkCode=ll2",
-   "icon": "helmet"
+   "icon": "shoulderpads"
   },
   {
    "id": "amazon-B0BJ81JN82",
@@ -3642,7 +3642,7 @@
    "price": "",
    "image": "",
    "brand": "OPRO",
-   "icon": "tag",
+   "icon": "mouthguard",
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0BJ81JN82?tag=veganathlet01-21&linkCode=ll2"
@@ -3654,7 +3654,7 @@
    "price": "",
    "image": "",
    "brand": "OPRO",
-   "icon": "tag",
+   "icon": "mouthguard",
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0DTB62SZT?tag=veganathlet01-21&linkCode=ll2"
@@ -3666,7 +3666,7 @@
    "price": "",
    "image": "",
    "brand": "Mitre",
-   "icon": "ball",
+   "icon": "netball",
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0G58KB4KS?tag=veganathlet01-21&linkCode=ll2"
@@ -3681,7 +3681,7 @@
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0932F6YGM?tag=veganathlet01-21&linkCode=ll2",
-   "icon": "ball"
+   "icon": "netball"
   },
   {
    "id": "amazon-B00FG4PISO",
@@ -3693,7 +3693,7 @@
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B00FG4PISO?tag=veganathlet01-21&linkCode=ll2",
-   "icon": "ball"
+   "icon": "netball"
   },
   {
    "id": "amazon-B0CQGHVQ41",
@@ -3705,7 +3705,7 @@
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0CQGHVQ41?tag=veganathlet01-21&linkCode=ll2",
-   "icon": "ball"
+   "icon": "netball"
   },
   {
    "id": "amazon-B003NCWZRS",
@@ -3717,7 +3717,7 @@
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B003NCWZRS?tag=veganathlet01-21&linkCode=ll2",
-   "icon": "ball"
+   "icon": "netball"
   },
   {
    "id": "amazon-B0DB5QVV9G",
@@ -4204,7 +4204,7 @@
    "price": "",
    "image": "",
    "brand": "Wilson",
-   "icon": "bag",
+   "icon": "tennisbag",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B00B13IX86?tag=veganathlet01-21&linkCode=ll2"
   },
@@ -5992,7 +5992,7 @@
    "price": "",
    "image": "",
    "brand": "Osprey",
-   "icon": "board",
+   "icon": "surfboard",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B01LD7YEH8?tag=veganathlet01-21&linkCode=ll2"
   },
@@ -6003,7 +6003,7 @@
    "price": "",
    "image": "",
    "brand": "Osprey",
-   "icon": "board",
+   "icon": "bodyboard",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B07QXSRK9P?tag=veganathlet01-21&linkCode=ll2"
   },
@@ -8844,7 +8844,7 @@
    "price": "",
    "image": "",
    "brand": "MOB",
-   "icon": "skateboard",
+   "icon": "griptape",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B006MO1V3S?tag=veganathlet01-21&linkCode=ll2"
   },
@@ -9176,7 +9176,7 @@
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0BXYD47VR?tag=veganathlet01-21&linkCode=ll2",
-   "icon": "tag"
+   "icon": "liftblocks"
   },
   {
    "id": "nws-full-height-rugby-tackle-bag",
@@ -9215,7 +9215,7 @@
    "price": "",
    "image": "",
    "brand": "OPRO",
-   "icon": "tag",
+   "icon": "mouthguard",
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0BJ7ZGD84?tag=veganathlet01-21&linkCode=ll2"
@@ -9227,7 +9227,7 @@
    "price": "",
    "image": "",
    "brand": "OPRO",
-   "icon": "tag",
+   "icon": "mouthguard",
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0GV316P5P?tag=veganathlet01-21&linkCode=ll2"
@@ -9242,7 +9242,7 @@
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0BTB16HKN?tag=veganathlet01-21&linkCode=ll2",
-   "icon": "bag"
+   "icon": "stickbag"
   },
   {
    "id": "amazon-B0C7CWVPG7",
@@ -9251,7 +9251,7 @@
    "price": "",
    "image": "",
    "brand": "Grays",
-   "icon": "bag",
+   "icon": "stickbag",
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0C7CWVPG7?tag=veganathlet01-21&linkCode=ll2"
@@ -9397,7 +9397,8 @@
    "brand": "FORZA",
    "gender": "",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0CQ34Z74G?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B0CQ34Z74G?tag=veganathlet01-21&linkCode=ll2",
+   "icon": "tacklepad"
   },
   {
    "id": "amazon-B078Z29BD4",
@@ -9408,7 +9409,8 @@
    "brand": "Ram Rugby",
    "gender": "",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B078Z29BD4?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B078Z29BD4?tag=veganathlet01-21&linkCode=ll2",
+   "icon": "tacklepad"
   },
   {
    "id": "amazon-B0C99GJVWD",
@@ -9420,7 +9422,7 @@
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0C99GJVWD?tag=veganathlet01-21&linkCode=ll2",
-   "icon": "bag"
+   "icon": "ballbag"
   },
   {
    "id": "nws-kicking-net-with-target-sheets",
@@ -9501,7 +9503,7 @@
    "price": "",
    "image": "",
    "brand": "Grays",
-   "icon": "bag",
+   "icon": "stickbag",
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0DB5J8BMS?tag=veganathlet01-21&linkCode=ll2"
@@ -9516,7 +9518,7 @@
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B004M2LCWW?tag=veganathlet01-21&linkCode=ll2",
-   "icon": "bag"
+   "icon": "stickbag"
   },
   {
    "id": "nws-forza-pvc-mini-hockey-goal",
@@ -11876,7 +11878,7 @@
    "price": "",
    "image": "",
    "brand": "Crystals",
-   "icon": "bat",
+   "icon": "baseballbat",
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0CHYTSFTD?tag=veganathlet01-21&linkCode=ll2"
@@ -11888,7 +11890,7 @@
    "price": "",
    "image": "",
    "brand": "Louisville Slugger",
-   "icon": "bat",
+   "icon": "baseballbat",
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0BBVGS4M4?tag=veganathlet01-21&linkCode=ll2"
@@ -11900,7 +11902,7 @@
    "price": "",
    "image": "",
    "brand": "Louisville Slugger",
-   "icon": "bat",
+   "icon": "baseballbat",
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0BBVG9XXR?tag=veganathlet01-21&linkCode=ll2"
@@ -11912,7 +11914,7 @@
    "price": "",
    "image": "",
    "brand": "Louisville Slugger",
-   "icon": "bat",
+   "icon": "baseballbat",
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0BBVDQCT4?tag=veganathlet01-21&linkCode=ll2"
@@ -11924,7 +11926,7 @@
    "price": "",
    "image": "",
    "brand": "Louisville Slugger",
-   "icon": "bat",
+   "icon": "baseballbat",
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0BBVDK75P?tag=veganathlet01-21&linkCode=ll2"
@@ -12727,7 +12729,7 @@
    "price": "",
    "image": "",
    "brand": "adidas",
-   "icon": "bag",
+   "icon": "padelbag",
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B07V2HM355?tag=veganathlet01-21&linkCode=ll2"
@@ -12742,7 +12744,7 @@
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0DTZ15YWY?tag=veganathlet01-21&linkCode=ll2",
-   "icon": "bag"
+   "icon": "backpack"
   },
   {
    "id": "amazon-B0FSDQLJZ1",
@@ -12751,7 +12753,7 @@
    "price": "",
    "image": "",
    "brand": "Bullpadel",
-   "icon": "bag",
+   "icon": "padelbag",
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0FSDQLJZ1?tag=veganathlet01-21&linkCode=ll2"
@@ -12763,7 +12765,7 @@
    "price": "",
    "image": "",
    "brand": "Bullpadel",
-   "icon": "bag",
+   "icon": "padelbag",
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0FSDTJBK2?tag=veganathlet01-21&linkCode=ll2"
@@ -12775,7 +12777,7 @@
    "price": "",
    "image": "",
    "brand": "Bullpadel",
-   "icon": "bag",
+   "icon": "backpack",
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0F648D7DP?tag=veganathlet01-21&linkCode=ll2"
@@ -12787,7 +12789,7 @@
    "price": "",
    "image": "",
    "brand": "HEAD",
-   "icon": "bag",
+   "icon": "padelbag",
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0C82348N2?tag=veganathlet01-21&linkCode=ll2"
@@ -12930,7 +12932,7 @@
    "price": "",
    "image": "",
    "brand": "Franklin Sports",
-   "icon": "ball",
+   "icon": "pickleball",
    "gender": "",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B074W8ZJVG?tag=veganathlet01-21&linkCode=ll2"
@@ -14748,7 +14750,7 @@
    "price": "",
    "image": "",
    "brand": "Beast Gear",
-   "icon": "rope",
+   "icon": "jumprope",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B07KR54VWP?tag=veganathlet01-21&linkCode=ll2"
   },
@@ -14759,7 +14761,7 @@
    "price": "",
    "image": "",
    "brand": "Crossrope",
-   "icon": "rope",
+   "icon": "jumprope",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0CCSWWLDQ?tag=veganathlet01-21&linkCode=ll2"
   },
@@ -14878,7 +14880,7 @@
    "price": "",
    "image": "",
    "brand": "ALPIDEX",
-   "icon": "harness",
+   "icon": "rings",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B07SZ89M7F?tag=veganathlet01-21&linkCode=ll2"
   },
@@ -14916,7 +14918,7 @@
    "price": "",
    "image": "",
    "brand": "Sportneer",
-   "icon": "bench",
+   "icon": "pullupbar",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B09JC86WNK?tag=veganathlet01-21&linkCode=ll2"
   },
@@ -14963,7 +14965,7 @@
    "price": "",
    "image": "",
    "brand": "SPORTSROYALS",
-   "icon": "bench",
+   "icon": "dipstation",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B07SM8VJ6P?tag=veganathlet01-21&linkCode=ll2"
   },
@@ -14983,7 +14985,7 @@
    "price": "",
    "image": "",
    "brand": "YOLEO",
-   "icon": "bench",
+   "icon": "weightbench",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B08HGJDTC8?tag=veganathlet01-21&linkCode=ll2"
   },
@@ -14994,7 +14996,7 @@
    "price": "",
    "image": "",
    "brand": "Amonax",
-   "icon": "dumbbell",
+   "icon": "barbell",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B082MSM69J?tag=veganathlet01-21&linkCode=ll2"
   },
@@ -15068,7 +15070,7 @@
    "price": "",
    "image": "",
    "brand": "PhysKcal",
-   "icon": "dumbbell",
+   "icon": "barbell",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0CZR6SKQT?tag=veganathlet01-21&linkCode=ll2"
   },
@@ -15362,7 +15364,7 @@
    "price": "",
    "image": "",
    "brand": "Reebok",
-   "icon": "bench",
+   "icon": "aerostep",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B08TP13QW7?tag=veganathlet01-21&linkCode=ll2"
   },
@@ -15391,7 +15393,7 @@
    "price": "",
    "image": "",
    "brand": "Amazon Basics",
-   "icon": "ball",
+   "icon": "medball",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0DP7R8F5W?tag=veganathlet01-21&linkCode=ll2"
   },
@@ -15519,7 +15521,7 @@
    "price": "",
    "image": "",
    "brand": "Amazon Basics",
-   "icon": "rope",
+   "icon": "battlerope",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B072Z2ZTLJ?tag=veganathlet01-21&linkCode=ll2"
   },
