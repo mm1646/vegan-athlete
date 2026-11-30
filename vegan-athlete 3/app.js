@@ -3,6 +3,9 @@ const PLACEHOLDER = "data:image/svg+xml;utf8," + encodeURIComponent(
 
 /* White line icons shown on branded tiles (set "icon" on a product) */
 const ICONS = {
+  iceskate: '<path d="M14 8h14v14l14 6c5 2 8 6 8 10v4H14z"/><path d="M14 42v4M50 42v4"/><path d="M8 52h46c3 0 4-2 4-4"/><path d="M28 16h-6M28 22h-6"/>',
+  puck: '<ellipse cx="32" cy="26" rx="22" ry="8"/><path d="M10 26v10c0 4.4 9.8 8 22 8s22-3.6 22-8V26"/>',
+  icestick: '<path d="M44 4L24 50"/><path d="M24 50c-1 4-3 6-7 6H6v-6h14"/><path d="M41 12l6 2.5"/>',
   tttable: '<path d="M12 28h40l8 10H4z"/><path d="M32 18v20M18 22h28v8"/><path d="M18 22v6"/><path d="M10 38v18M54 38v18"/>',
   ttball: '<circle cx="32" cy="32" r="14"/><path d="M22 26c4 2 8 2 12 0"/>',
   ttbat: '<circle cx="32" cy="24" r="18"/><path d="M28 42v14a4 4 0 0 0 8 0V42"/>',
