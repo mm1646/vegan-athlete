@@ -224,3 +224,10 @@ header.site .wrap > a.merch-link + a:not(.logo){margin-left:12px}
 .merch-promo-visual{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:stretch}
 .merch-sides{display:grid;grid-template-rows:1fr 1fr;padding:1.2% 0}
 .merch-sides span{writing-mode:vertical-rl;transform:rotate(180deg);align-self:center;justify-self:center;font-family:"Archivo",system-ui,sans-serif;font-weight:800;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+
+/* Real product mockups: promo grid and front/back card images */
+.merch-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;line-height:0;border-radius:8px}
+.merch-grid img{width:100%;height:auto;aspect-ratio:1024/1200;object-fit:cover;background:#f2f2f2;border-radius:6px}
+.merch-sides{padding:0}
+.card-pair{display:grid;grid-template-columns:1fr 1fr;aspect-ratio:4/3;background:#f2f2f2;overflow:hidden}
+.card .card-pair img{width:100%;height:100%;aspect-ratio:auto;object-fit:cover;background:#f2f2f2}
