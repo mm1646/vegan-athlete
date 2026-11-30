@@ -206,3 +206,16 @@ footer a{color:#fff;font-weight:700}
 header.site .wrap > a.merch-link + a:not(.logo){margin-left:12px}
 @media (max-width:520px){.merch-link{padding:3px 9px;font-size:.78rem;margin-left:6px}}
 @media (max-width:420px){header.site .wrap > a.merch-link{font-size:.72rem;padding:3px 8px}}
+
+/* "Our own tees" merch promo on the home page */
+.merch-promo{margin-top:40px;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);align-items:center;gap:28px;padding:28px}
+.merch-promo + .grid{padding-top:24px}
+.merch-kicker{display:inline-block;background:var(--lime);color:var(--navy);font-weight:800;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:99px}
+.merch-promo h2{font-size:clamp(2rem,4.4vw,3rem);font-weight:900;font-style:italic;font-stretch:125%;text-transform:uppercase;letter-spacing:-.01em;color:var(--ink);margin:14px 0 8px}
+.merch-promo p{margin:0 0 18px;color:var(--muted);max-width:38ch}
+.merch-btn{display:inline-block;padding:12px 22px}
+.merch-btn span{display:inline-block;transition:transform .15s}
+.merch-btn:hover span,.merch-btn:focus-visible span{transform:translateX(4px)}
+.merch-promo-img{display:block;border-radius:8px;overflow:hidden;line-height:0}
+.merch-promo-img img{width:100%;height:auto;display:block}
+@media (max-width:760px){.merch-promo{grid-template-columns:1fr;padding:20px;gap:18px}}
