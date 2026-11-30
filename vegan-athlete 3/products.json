@@ -158,7 +158,7 @@
   {
    "slug": "yoga-pilates",
    "name": "Yoga & Pilates",
-   "blurb": "Mats, blocks, bolsters, rings and props"
+   "blurb": "Mats, blocks, bolsters, reformers and props"
   }
  ],
  "products": [
@@ -10157,6 +10157,28 @@
    "url": "https://www.amazon.co.uk/dp/B0FWCWHB6R?tag=veganathlet01-21&linkCode=ll2"
   },
   {
+   "id": "fold-fold-yoga-mat-black",
+   "category": "yoga-pilates",
+   "name": "FOLD Yoga Mat – Black",
+   "price": "£24.50",
+   "image": "https://cdn.shopify.com/s/files/1/0824/2475/8609/files/FOLD_Yoga_Mat_Black_Web_02_f88d8aec-30c8-4fd5-b780-b172d2627a43.jpg?width=600",
+   "brand": "FOLD",
+   "icon": "yogamat",
+   "retailer": "FOLD Reformer",
+   "url": "https://www.awin1.com/cread.php?awinmid=128299&awinaffid=3123983&ued=https%3A%2F%2Ffoldreformer.com%2Fproducts%2Ffold-yoga-mat-black"
+  },
+  {
+   "id": "fold-fold-yoga-mat-caramel",
+   "category": "yoga-pilates",
+   "name": "FOLD Yoga Mat – Caramel",
+   "price": "£24.50",
+   "image": "https://cdn.shopify.com/s/files/1/0824/2475/8609/files/FOLD_Yoga_Mat_Choc_Web_02_306493db-27c1-46a2-8db4-95b31ef842c0.jpg?width=600",
+   "brand": "FOLD",
+   "icon": "yogamat",
+   "retailer": "FOLD Reformer",
+   "url": "https://www.awin1.com/cread.php?awinmid=128299&awinaffid=3123983&ued=https%3A%2F%2Ffoldreformer.com%2Fproducts%2Ffold-yoga-mat-caramel"
+  },
+  {
    "id": "amazon-B09HTQT6YP",
    "category": "yoga-pilates",
    "name": "Core Balance EVA Yoga Blocks & Cotton Strap",
@@ -10358,6 +10380,39 @@
    "icon": "ring"
   },
   {
+   "id": "fold-resistance-band-bundle",
+   "category": "yoga-pilates",
+   "name": "FOLD Pilates Resistance Band Bundle",
+   "price": "£14.97",
+   "image": "https://cdn.shopify.com/s/files/1/0824/2475/8609/files/FOLD_Band_Bundle_1_Web_02.jpg?width=600",
+   "brand": "FOLD",
+   "icon": "ring",
+   "retailer": "FOLD Reformer",
+   "url": "https://www.awin1.com/cread.php?awinmid=128299&awinaffid=3123983&ued=https%3A%2F%2Ffoldreformer.com%2Fproducts%2Fresistance-band-bundle"
+  },
+  {
+   "id": "fold-pilates-resistance-band-white-light",
+   "category": "yoga-pilates",
+   "name": "FOLD Pilates Resistance Band – Light",
+   "price": "£4.99",
+   "image": "https://cdn.shopify.com/s/files/1/0824/2475/8609/files/FOLD_Band_White_Web_01_0c522a19-d149-4b36-bcce-f9a6ef5f6e00.jpg?width=600",
+   "brand": "FOLD",
+   "icon": "ring",
+   "retailer": "FOLD Reformer",
+   "url": "https://www.awin1.com/cread.php?awinmid=128299&awinaffid=3123983&ued=https%3A%2F%2Ffoldreformer.com%2Fproducts%2Fpilates-resistance-band-white-light"
+  },
+  {
+   "id": "fold-pilates-resistance-band-black-heavy",
+   "category": "yoga-pilates",
+   "name": "FOLD Pilates Resistance Band – Heavy",
+   "price": "£4.99",
+   "image": "https://cdn.shopify.com/s/files/1/0824/2475/8609/files/FOLD_Band_Black_Web_01.jpg?width=600",
+   "brand": "FOLD",
+   "icon": "ring",
+   "retailer": "FOLD Reformer",
+   "url": "https://www.awin1.com/cread.php?awinmid=128299&awinaffid=3123983&ued=https%3A%2F%2Ffoldreformer.com%2Fproducts%2Fpilates-resistance-band-black-heavy"
+  },
+  {
    "id": "walkingpad-b2-tone-up-weight-bench",
    "category": "yoga-pilates",
    "name": "WalkingPad B2 Pilates Workout Bench (vegan leather)",
@@ -10366,6 +10421,116 @@
    "retailer": "WalkingPad",
    "url": "https://www.awin1.com/cread.php?awinmid=119125&awinaffid=3123983&ued=https%3A%2F%2Fuk.walkingpad.com%2Fproducts%2Fb2-tone-up-weight-bench",
    "icon": "bench"
+  },
+  {
+   "id": "fold-fold-reformer-bed",
+   "category": "yoga-pilates",
+   "name": "Original FOLD Reformer with Easi-Fold",
+   "price": "£1,799",
+   "image": "https://cdn.shopify.com/s/files/1/0824/2475/8609/files/4.0_Original_FOLD.jpg?width=600",
+   "brand": "FOLD",
+   "icon": "bench",
+   "retailer": "FOLD Reformer",
+   "url": "https://www.awin1.com/cread.php?awinmid=128299&awinaffid=3123983&ued=https%3A%2F%2Ffoldreformer.com%2Fproducts%2Ffold-reformer-bed"
+  },
+  {
+   "id": "fold-pre-loved-original-fold-reformer-with-easi-fold",
+   "category": "yoga-pilates",
+   "name": "Pre-Loved Original FOLD Reformer",
+   "price": "£1,199",
+   "image": "https://cdn.shopify.com/s/files/1/0824/2475/8609/files/Pre-Loved_02.jpg?width=600",
+   "brand": "FOLD",
+   "icon": "bench",
+   "retailer": "FOLD Reformer",
+   "url": "https://www.awin1.com/cread.php?awinmid=128299&awinaffid=3123983&ued=https%3A%2F%2Ffoldreformer.com%2Fproducts%2Fpre-loved-original-fold-reformer-with-easi-fold"
+  },
+  {
+   "id": "fold-commercial-studio-reformer-pilates-machine",
+   "category": "yoga-pilates",
+   "name": "FOLD STUDIO Reformer",
+   "price": "£1,999",
+   "image": "https://cdn.shopify.com/s/files/1/0824/2475/8609/files/1x1_STUDIO_Black_Black_02_b6c20d8f-86fd-4576-808d-15bdab5a42b1.jpg?width=600",
+   "brand": "FOLD",
+   "icon": "bench",
+   "retailer": "FOLD Reformer",
+   "url": "https://www.awin1.com/cread.php?awinmid=128299&awinaffid=3123983&ued=https%3A%2F%2Ffoldreformer.com%2Fproducts%2Fcommercial-studio-reformer-pilates-machine"
+  },
+  {
+   "id": "fold-original-fold-reformer-with-tower",
+   "category": "yoga-pilates",
+   "name": "Original FOLD Reformer with TOWER",
+   "price": "£2,799",
+   "image": "https://cdn.shopify.com/s/files/1/0824/2475/8609/files/FOLD_TOWER_Lifestyle_Vanilla_Web_02.2.jpg?width=600",
+   "brand": "FOLD",
+   "icon": "bench",
+   "retailer": "FOLD Reformer",
+   "url": "https://www.awin1.com/cread.php?awinmid=128299&awinaffid=3123983&ued=https%3A%2F%2Ffoldreformer.com%2Fproducts%2Foriginal-fold-reformer-with-tower"
+  },
+  {
+   "id": "fold-reformer-pilates-tower",
+   "category": "yoga-pilates",
+   "name": "FOLD Pilates TOWER",
+   "price": "£1,299",
+   "image": "https://cdn.shopify.com/s/files/1/0824/2475/8609/files/FOLD_TOWER_Vanilla_PDP_07.jpg?width=600",
+   "brand": "FOLD",
+   "icon": "bench",
+   "retailer": "FOLD Reformer",
+   "url": "https://www.awin1.com/cread.php?awinmid=128299&awinaffid=3123983&ued=https%3A%2F%2Ffoldreformer.com%2Fproducts%2Freformer-pilates-tower"
+  },
+  {
+   "id": "fold-jumpboard-box",
+   "category": "yoga-pilates",
+   "name": "FOLD Reformer Jumpboard & Box",
+   "price": "£150",
+   "image": "https://cdn.shopify.com/s/files/1/0824/2475/8609/files/MATTAFOLD0432_TREATED_1.jpg?width=600",
+   "brand": "FOLD",
+   "icon": "bench",
+   "retailer": "FOLD Reformer",
+   "url": "https://www.awin1.com/cread.php?awinmid=128299&awinaffid=3123983&ued=https%3A%2F%2Ffoldreformer.com%2Fproducts%2Fjumpboard-box"
+  },
+  {
+   "id": "fold-mat-convertor",
+   "category": "yoga-pilates",
+   "name": "FOLD Reformer Mat Convertor",
+   "price": "£299",
+   "image": "https://cdn.shopify.com/s/files/1/0824/2475/8609/files/FOLD_TOWER_Vanilla_Maple_Web_05_1.jpg?width=600",
+   "brand": "FOLD",
+   "icon": "bench",
+   "retailer": "FOLD Reformer",
+   "url": "https://www.awin1.com/cread.php?awinmid=128299&awinaffid=3123983&ued=https%3A%2F%2Ffoldreformer.com%2Fproducts%2Fmat-convertor"
+  },
+  {
+   "id": "fold-pilates-low-rise-grip-socks-yellow",
+   "category": "yoga-pilates",
+   "name": "FOLD Low Rise Pilates Grip Socks",
+   "price": "£5.99",
+   "image": "https://cdn.shopify.com/s/files/1/0824/2475/8609/files/OWEAR_Low_Butter_01.jpg?width=600",
+   "brand": "FOLD",
+   "icon": "socks",
+   "retailer": "FOLD Reformer",
+   "url": "https://www.awin1.com/cread.php?awinmid=128299&awinaffid=3123983&ued=https%3A%2F%2Ffoldreformer.com%2Fproducts%2Fpilates-low-rise-grip-socks-yellow"
+  },
+  {
+   "id": "fold-fold-scrunch-grip-socks-cocoa",
+   "category": "yoga-pilates",
+   "name": "FOLD Scrunch Pilates Grip Socks",
+   "price": "£5.99",
+   "image": "https://cdn.shopify.com/s/files/1/0824/2475/8609/files/OWEAR_Scrunch_Espresso_01.jpg?width=600",
+   "brand": "FOLD",
+   "icon": "socks",
+   "retailer": "FOLD Reformer",
+   "url": "https://www.awin1.com/cread.php?awinmid=128299&awinaffid=3123983&ued=https%3A%2F%2Ffoldreformer.com%2Fproducts%2Ffold-scrunch-grip-socks-cocoa"
+  },
+  {
+   "id": "fold-owear-everyday-crew-grip-socks-icterine-green",
+   "category": "yoga-pilates",
+   "name": "FOLD Everyday Crew Pilates Grip Socks",
+   "price": "£5.99",
+   "image": "https://cdn.shopify.com/s/files/1/0824/2475/8609/files/OWEAR_Crew_Ev_Neon_01.jpg?width=600",
+   "brand": "FOLD",
+   "icon": "socks",
+   "retailer": "FOLD Reformer",
+   "url": "https://www.awin1.com/cread.php?awinmid=128299&awinaffid=3123983&ued=https%3A%2F%2Ffoldreformer.com%2Fproducts%2Fowear-everyday-crew-grip-socks-icterine-green"
   },
   {
    "id": "nws-forza-td-100-american-football-game-ball",
