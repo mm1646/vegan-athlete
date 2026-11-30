@@ -3,6 +3,8 @@ const PLACEHOLDER = "data:image/svg+xml;utf8," + encodeURIComponent(
 
 /* White line icons shown on branded tiles (set "icon" on a product) */
 const ICONS = {
+  squashball: '<circle cx="32" cy="32" r="18"/><circle cx="40" cy="22" r="2" fill="currentColor" stroke="none"/><circle cx="44.5" cy="27.5" r="2" fill="currentColor" stroke="none"/>',
+  lacrosse: '<path d="M32 38v24"/><path d="M32 38c-7-4-12-12-12-22 0-4 2-8 4-10 5 3 11 3 16 0 2 2 4 6 4 10 0 10-5 18-12 22z"/><path d="M24 14l14 16M40 14L26 30M21 22h22"/>',
   iceskate: '<path d="M14 8h14v14l14 6c5 2 8 6 8 10v4H14z"/><path d="M14 42v4M50 42v4"/><path d="M8 52h46c3 0 4-2 4-4"/><path d="M28 16h-6M28 22h-6"/>',
   puck: '<ellipse cx="32" cy="26" rx="22" ry="8"/><path d="M10 26v10c0 4.4 9.8 8 22 8s22-3.6 22-8V26"/>',
   icestick: '<path d="M44 4L24 50"/><path d="M24 50c-1 4-3 6-7 6H6v-6h14"/><path d="M41 12l6 2.5"/>',
