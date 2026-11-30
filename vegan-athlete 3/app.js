@@ -5,7 +5,7 @@ const PLACEHOLDER = "data:image/svg+xml;utf8," + encodeURIComponent(
 const ICONS = {
   tttable: '<path d="M12 28h40l8 10H4z"/><path d="M32 18v20M18 22h28v8"/><path d="M18 22v6"/><path d="M10 38v18M54 38v18"/>',
   ttball: '<circle cx="32" cy="32" r="14"/><path d="M22 26c4 2 8 2 12 0"/>',
-  ttbat: '<circle cx="28" cy="24" r="18"/><path d="M24 42v14a4 4 0 0 0 8 0V42"/><circle cx="52" cy="50" r="5"/>',
+  ttbat: '<circle cx="32" cy="24" r="18"/><path d="M28 42v14a4 4 0 0 0 8 0V42"/>',
   shuttle: '<path d="M26 58c0-4 3-6 6-6s6 2 6 6-3 4-6 4-6 0-6-4z"/><path d="M27 52L14 8h36L37 52"/><path d="M14 8c6 3 12 3 18 0 6 3 12 3 18 0M22 30h20M32 8v44"/>',
   base: '<path d="M12 12h40v26L32 56 12 38z"/>',
   baseball: '<circle cx="32" cy="32" r="24"/><path d="M18 13c6 6 8 13 8 19s-2 13-8 19M46 13c-6 6-8 13-8 19s2 13 8 19"/><path d="M20 20l4-2M22 27l4-1M22 37l4 1M20 44l4 2M44 20l-4-2M42 27l-4-1M42 37l-4 1M44 44l-4 2" stroke-width="2.5"/>',
