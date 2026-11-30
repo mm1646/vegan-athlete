@@ -21,6 +21,11 @@
    "blurb": "Balls, shoes, hoops and training gear"
   },
   {
+   "slug": "boxing-martial-arts",
+   "name": "Boxing",
+   "blurb": "Gloves, pads, wraps, headguards and punch bags"
+  },
+  {
    "slug": "climbing",
    "name": "Climbing",
    "blurb": "Shoes, harnesses, belay gear, chalk and training"
@@ -66,14 +71,9 @@
    "blurb": "Sticks, balls, goals, pads and training gear"
   },
   {
-   "slug": "boxing-martial-arts",
+   "slug": "martial-arts",
    "name": "Martial Arts",
-   "blurb": "Gloves, pads, wraps, headguards and bags"
-  },
-  {
-   "slug": "mma",
-   "name": "MMA",
-   "blurb": "Gloves, shin guards, gis, rash guards and fight shorts"
+   "blurb": "Gis, MMA gloves, shin guards, rash guards and mats"
   },
   {
    "slug": "netball",
@@ -17000,7 +17000,7 @@
   },
   {
    "id": "amazon-B01MRHPT01",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "RDX D-Cut Open Palm MMA Gloves",
    "price": "",
    "image": "",
@@ -17012,7 +17012,7 @@
   },
   {
    "id": "amazon-B09YTRJDTN",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "RDX MMA Sparring Gloves",
    "price": "",
    "image": "",
@@ -17024,7 +17024,7 @@
   },
   {
    "id": "amazon-B07J2KV7W2",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "RDX NOIR MMA Gloves",
    "price": "",
    "image": "",
@@ -17036,7 +17036,7 @@
   },
   {
    "id": "amazon-B004YWATHY",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "RDX Palm-O MMA Grappling Gloves",
    "price": "",
    "image": "",
@@ -17048,7 +17048,7 @@
   },
   {
    "id": "amazon-B0CMFF2MYM",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "Venum Challenger 2.0 MMA Gloves",
    "price": "",
    "image": "",
@@ -17060,7 +17060,7 @@
   },
   {
    "id": "amazon-B07S5Q3GT8",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "Venum Challenger 3.0 MMA Sparring Gloves",
    "price": "",
    "image": "",
@@ -17072,7 +17072,7 @@
   },
   {
    "id": "amazon-B00BKG04K4",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "Venum Challenger MMA Gloves",
    "price": "",
    "image": "",
@@ -17084,7 +17084,7 @@
   },
   {
    "id": "nws-mma-tape-bundle",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "FORZA 6-Roll MMA Tape Bundle",
    "price": "£9.99",
    "image": "https://nwscdn.com/media/catalog/product/cache/h900xw900/f/o/forza_mma_bundle_01.jpg",
@@ -17095,7 +17095,7 @@
   },
   {
    "id": "nws-boxing-hand-wraps",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "FORZA Boxing & Muay Thai Hand Wraps",
    "price": "£4.99",
    "image": "https://nwscdn.com/media/catalog/product/cache/h900xw900/f/o/forza_wrist_straps_configmain.jpg",
@@ -17106,7 +17106,7 @@
   },
   {
    "id": "amazon-B004WPJDTI",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "RDX Gel Padded Inner Gloves",
    "price": "",
    "image": "",
@@ -17118,7 +17118,7 @@
   },
   {
    "id": "nws-forza-focus-pads",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "FORZA Focus Pads",
    "price": "£14.99",
    "image": "https://nwscdn.com/media/catalog/product/cache/h900xw900/f/o/forza_boxing_pads_config_main_1.jpg",
@@ -17129,7 +17129,7 @@
   },
   {
    "id": "nws-muay-thai-strike-pad",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "FORZA Muay Thai Strike Pad",
    "price": "£18.99",
    "image": "https://nwscdn.com/media/catalog/product/cache/h900xw900/f/o/forza-thai-pad_main.jpg",
@@ -17140,7 +17140,7 @@
   },
   {
    "id": "amazon-B08N1KM6JB",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "RDX KARA Curved Thai Pads",
    "price": "",
    "image": "",
@@ -17152,7 +17152,7 @@
   },
   {
    "id": "amazon-B0C4Q3Q6L2",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "RDX Elasticated Padded Shin Guards",
    "price": "",
    "image": "",
@@ -17164,7 +17164,7 @@
   },
   {
    "id": "amazon-B08NSKGBM4",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "RDX KARA Shin Instep Guards",
    "price": "",
    "image": "",
@@ -17176,7 +17176,7 @@
   },
   {
    "id": "amazon-B0DMH1148W",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "RDX Muay Thai & MMA Shin Guards",
    "price": "",
    "image": "",
@@ -17188,7 +17188,7 @@
   },
   {
    "id": "amazon-B08G1TQYYZ",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "RDX SATRA Approved Shin Instep Guards",
    "price": "",
    "image": "",
@@ -17200,7 +17200,7 @@
   },
   {
    "id": "amazon-B074G5WRVB",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "Venum Challenger Standup Shin Guards",
    "price": "",
    "image": "",
@@ -17212,7 +17212,7 @@
   },
   {
    "id": "amazon-B0BFJYDHG8",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "Venum Elite Evo Shin Guards",
    "price": "",
    "image": "",
@@ -17224,7 +17224,7 @@
   },
   {
    "id": "amazon-B009DZ31Z4",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "Venum Challenger 2.0 Headgear",
    "price": "",
    "image": "",
@@ -17236,7 +17236,7 @@
   },
   {
    "id": "nws-gumshield-mma",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "FORZA Mouthguard [Junior/Senior]",
    "price": "£3.99",
    "image": "https://nwscdn.com/media/catalog/product/cache/h900xw900/f/o/forza-gumsheilds-main.jpg",
@@ -17247,7 +17247,7 @@
   },
   {
    "id": "amazon-B01BWIMMK4",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "Venum Challenger Mouthguard",
    "price": "",
    "image": "",
@@ -17259,7 +17259,7 @@
   },
   {
    "id": "amazon-B072FPV652",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "Venum Predator Mouthguard",
    "price": "",
    "image": "",
@@ -17271,7 +17271,7 @@
   },
   {
    "id": "amazon-B00Q0EMNF0",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "Venum Challenger Groin Guard & Support",
    "price": "",
    "image": "",
@@ -17283,7 +17283,7 @@
   },
   {
    "id": "amazon-B00Q0EMJZE",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "Venum Competitor Groin Guard & Support",
    "price": "",
    "image": "",
@@ -17295,7 +17295,7 @@
   },
   {
    "id": "amazon-B0HLPYXYFR",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "Athletics Gear 550 GSM Pearl Weave BJJ Gi",
    "price": "",
    "image": "",
@@ -17307,7 +17307,7 @@
   },
   {
    "id": "amazon-B07RJJB18Q",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "Malino Pearl Weave BJJ Gi",
    "price": "",
    "image": "",
@@ -17319,7 +17319,7 @@
   },
   {
    "id": "amazon-B0FDWKWD3Z",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "Progress Jiu Jitsu Academy Gi",
    "price": "",
    "image": "",
@@ -17331,7 +17331,7 @@
   },
   {
    "id": "amazon-B0B51Y8QYK",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "Starpro BJJ Gi with White Belt",
    "price": "",
    "image": "",
@@ -17343,7 +17343,7 @@
   },
   {
    "id": "amazon-B0B5215X34",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "Starpro Kids BJJ Gi with White Belt",
    "price": "",
    "image": "",
@@ -17355,7 +17355,7 @@
   },
   {
    "id": "amazon-B08Z37CVH4",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "TOPTIE Poly-Cotton Taekwondo Dobok",
    "price": "",
    "image": "",
@@ -17367,7 +17367,7 @@
   },
   {
    "id": "amazon-B07SC4FY5Z",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "Venum Contender Evo BJJ Gi",
    "price": "",
    "image": "",
@@ -17379,7 +17379,7 @@
   },
   {
    "id": "amazon-B0CWPKLSDX",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "Venum First BJJ Gi",
    "price": "",
    "image": "",
@@ -17391,7 +17391,7 @@
   },
   {
    "id": "amazon-B0CZMT669H",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "Venum Contender Short Sleeve Rashguard",
    "price": "",
    "image": "",
@@ -17403,7 +17403,7 @@
   },
   {
    "id": "amazon-B0861LK8KZ",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "Venum G-Fit Short Sleeve Rashguard",
    "price": "",
    "image": "",
@@ -17415,7 +17415,7 @@
   },
   {
    "id": "amazon-B01N7Z8KWA",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "Venum Gladiator 3.0 Short Sleeve Rashguard",
    "price": "",
    "image": "",
@@ -17427,7 +17427,7 @@
   },
   {
    "id": "amazon-B083QGF266",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "RDX MMA Training Shorts",
    "price": "",
    "image": "",
@@ -17439,7 +17439,7 @@
   },
   {
    "id": "amazon-B0CNBDYP1Z",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "Venum Light 5.0 Fight Shorts",
    "price": "",
    "image": "",
@@ -17451,7 +17451,7 @@
   },
   {
    "id": "amazon-B0BH178NK5",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "Venum UFC Authentic Fight Night Gladiator Shorts",
    "price": "",
    "image": "",
@@ -17463,7 +17463,7 @@
   },
   {
    "id": "amazon-B0H6WQMF5N",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "Standing Canvas MMA Grappling Dummy (Unfilled)",
    "price": "",
    "image": "",
@@ -17475,7 +17475,7 @@
   },
   {
    "id": "nws-reversible-all-purpose-foam-mats",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "FORZA 1m² Reversible Jigsaw Foam Mats",
    "price": "£32.99",
    "image": "https://nwscdn.com/media/catalog/product/cache/h900xw900/r/e/redandblue-main_8.jpg",
@@ -17486,7 +17486,7 @@
   },
   {
    "id": "nws-tatami-foam-mats",
-   "category": "mma",
+   "category": "martial-arts",
    "name": "FORZA 1m² Tatami Foam Mat Jigsaw Tiles",
    "price": "£32.99",
    "image": "https://nwscdn.com/media/catalog/product/cache/h900xw900/r/e/redandblue-main.jpg",
