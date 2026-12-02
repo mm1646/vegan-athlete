@@ -172,7 +172,8 @@
    "icon": "trainer",
    "gender": "men",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0CYTDS95T?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B0CYTDS95T?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B0CWPGZKFJ",
@@ -809,7 +810,8 @@
    "icon": "skiboot",
    "gender": "men",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B07FN4D1MF?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B07FN4D1MF?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B0DFRJ941N",
@@ -1346,7 +1348,8 @@
    "icon": "bib",
    "gender": "men",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B000KDXOL4?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B000KDXOL4?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B07H9J15V4",
@@ -1406,7 +1409,8 @@
    "icon": "top",
    "gender": "women",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0D9693YYM?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B0D9693YYM?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B09QQM3P6L",
@@ -2484,7 +2488,8 @@
    "brand": "PUMA",
    "icon": "boot",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0F63RMDX2?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B0F63RMDX2?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B0DHVY35SH",
@@ -4028,7 +4033,8 @@
    "icon": "trainer",
    "gender": "men",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0G644WC34?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B0G644WC34?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B0D5H7589B",
@@ -4220,7 +4226,8 @@
    "brand": "Luxilon",
    "icon": "strings",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B000PEFZNI?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B000PEFZNI?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B00GKQFVHK",
@@ -4242,7 +4249,8 @@
    "brand": "Tourna",
    "icon": "overgrip",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0006PRN86?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B0006PRN86?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B00AXLO3C2",
@@ -4758,7 +4766,8 @@
    "brand": "Metolius",
    "icon": "tape",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B001E6CNJA?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B001E6CNJA?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B0DKJY42MG",
@@ -4937,7 +4946,8 @@
    "brand": "Wilson",
    "icon": "basketball",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B091MJMKVK?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B091MJMKVK?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B0D86XF8LM",
@@ -5006,7 +5016,8 @@
    "brand": "Lifetime",
    "icon": "hoop",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B004TKMQ68?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B004TKMQ68?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "sportsafe-91925",
@@ -5217,7 +5228,8 @@
    "brand": "Nike",
    "icon": "football",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B08QVV1NC8?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B08QVV1NC8?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B0DBZJQVGX",
@@ -5323,7 +5335,8 @@
    "brand": "PUMA",
    "icon": "keeperglove",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0FMST76X3?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B0FMST76X3?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B09XJMV5FR",
@@ -5787,7 +5800,8 @@
    "brand": "Longridge",
    "icon": "puttingmat",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B000L0SMK4?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B000L0SMK4?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B0777137V2",
@@ -6202,7 +6216,8 @@
    "brand": "Lezyne",
    "icon": "pump",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B005UZNT08?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B005UZNT08?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "tredz-61119",
@@ -6296,7 +6311,8 @@
    "brand": "Park Tool",
    "icon": "tool",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B000OZBJD8?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B000OZBJD8?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "ribble-mini-tool-9-functions-alloy-case",
@@ -6442,7 +6458,8 @@
    "brand": "Topeak",
    "icon": "bag",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B000FIAU8O?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B000FIAU8O?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "ribble-altura-thunderstorm-city-waterproof-cycling-pannier-20l-yellow-black",
@@ -6830,7 +6847,8 @@
    "brand": "Gray-Nicolls",
    "icon": "pads",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0777NTH7T?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B0777NTH7T?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B0CND9GSGR",
@@ -6874,7 +6892,8 @@
    "brand": "Gunn & Moore",
    "icon": "glove",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B000ZLRX22?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B000ZLRX22?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B00AK8G90M",
@@ -7132,7 +7151,8 @@
    "brand": "Gunn & Moore",
    "icon": "cap",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0013T3ZAO?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B0013T3ZAO?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B007CSHKDS",
@@ -7143,7 +7163,8 @@
    "brand": "Kookaburra",
    "icon": "cap",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B007CSHKDS?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B007CSHKDS?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B082L45T7V",
@@ -7165,7 +7186,8 @@
    "brand": "Gunn & Moore",
    "icon": "bat",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B000ZNQY7U?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B000ZNQY7U?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B0767LSVVX",
@@ -7495,7 +7517,8 @@
    "brand": "Speedo",
    "icon": "swimcap",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B00070QEAS?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B00070QEAS?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B01LX7M2J1",
@@ -7550,7 +7573,8 @@
    "brand": "FINIS",
    "icon": "paddle",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B001GQ2CJO?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B001GQ2CJO?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B08HD6P8G2",
@@ -7638,7 +7662,8 @@
    "brand": "Speedo",
    "icon": "swimcap",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B000V599Y2?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B000V599Y2?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B00CXJR38S",
@@ -7971,7 +7996,8 @@
    "brand": "Thorlos",
    "icon": "socks",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B000V59CX0?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B000V59CX0?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B07SNSD7HS",
@@ -8129,7 +8155,8 @@
    "brand": "Silva",
    "icon": "compass",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B000KMFR6A?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B000KMFR6A?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B01FFAOI20",
@@ -8231,7 +8258,8 @@
    "icon": "jacket",
    "gender": "women",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0DDCCKZ3F?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B0DDCCKZ3F?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B0HCV18N7X",
@@ -8588,7 +8616,8 @@
    "icon": "socks",
    "gender": "women",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0178QPQB6?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B0178QPQB6?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B0DWLTQYHK",
@@ -8706,7 +8735,8 @@
    "icon": "trainer",
    "gender": "women",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B09ZH84CQP?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B09ZH84CQP?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B000UMXD2U",
@@ -8717,7 +8747,8 @@
    "brand": "Vans",
    "icon": "trainer",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B000UMXD2U?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B000UMXD2U?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B09HY2HGC9",
@@ -8772,7 +8803,8 @@
    "brand": "Element",
    "icon": "skateboard",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B007ZZXJDI?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B007ZZXJDI?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B01EKNBYIE",
@@ -8805,7 +8837,8 @@
    "brand": "Powell Peralta",
    "icon": "skateboard",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B08WFTXYQG?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B08WFTXYQG?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B084RNL9PC",
@@ -8882,7 +8915,8 @@
    "brand": "Bones",
    "icon": "skatewheel",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B000FDQ0D8?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B000FDQ0D8?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B01N9WG1T3",
@@ -8959,7 +8993,8 @@
    "brand": "Pro-Tec",
    "icon": "climbhelmet",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B00140QIQK?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B00140QIQK?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B01N1FZGO8",
@@ -9003,7 +9038,8 @@
    "brand": "Pro-Tec",
    "icon": "kneepad",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0018H29Q2?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B0018H29Q2?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B013KXNY7Y",
@@ -10066,7 +10102,8 @@
    "icon": "yogamat",
    "gender": "",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0F26QFD84?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B0F26QFD84?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B0D8JCPWVD",
@@ -11648,7 +11685,8 @@
    "gender": "men",
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0DYLJJ7FN?tag=veganathlet01-21&linkCode=ll2",
-   "terrain": "road"
+   "terrain": "road",
+   "us": 1
   },
   {
    "id": "amazon-B0G2YZ2969",
@@ -14213,7 +14251,8 @@
    "brand": "Harbinger",
    "icon": "sleeve",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0011861UI?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B0011861UI?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "jtx-polar-h10-heart-rate-sensor",
@@ -14244,7 +14283,8 @@
    "brand": "adidas",
    "icon": "trainer",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0FZLYC8B7?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B0FZLYC8B7?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B0C8626N22",
@@ -14412,7 +14452,8 @@
    "icon": "baseball",
    "gender": "",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B008C2EC20?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B008C2EC20?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "nws-slow-pitch-softballs",
@@ -16255,7 +16296,8 @@
    "icon": "shuttle",
    "gender": "",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B000G2S4F0?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B000G2S4F0?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "nws-vermont-club-100-shuttlecocks",
@@ -16545,7 +16587,8 @@
    "icon": "ttbat",
    "gender": "",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B09B3Y2CTN?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B09B3Y2CTN?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B00FBOV5E0",
@@ -16781,7 +16824,8 @@
    "icon": "goal",
    "gender": "",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0012QHOMS?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B0012QHOMS?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B082DWGNRY",
@@ -16906,7 +16950,8 @@
    "icon": "netball",
    "gender": "",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B00091PQ5Y?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B00091PQ5Y?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B07NHYYNKX",
@@ -16918,7 +16963,8 @@
    "icon": "netball",
    "gender": "",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B07NHYYNKX?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B07NHYYNKX?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B00091PQL8",
@@ -16930,7 +16976,8 @@
    "icon": "netball",
    "gender": "",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B00091PQL8?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B00091PQL8?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B00BHE6LSI",
@@ -18399,7 +18446,8 @@
    "icon": "ball",
    "gender": "",
    "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B073XMDY6H?tag=veganathlet01-21&linkCode=ll2"
+   "url": "https://www.amazon.co.uk/dp/B073XMDY6H?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B079PVQNT3",

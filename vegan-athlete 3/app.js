@@ -177,25 +177,27 @@ const ICONS = {
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
-/* Amazon country switch: US visitors go to amazon.com, everyone else to amazon.co.uk */
+/* Amazon by country: visitors in the US go to the same product on amazon.com (US store ID),
+   everyone else to amazon.co.uk. Only products checked to exist on amazon.com ("us": 1) switch. */
 const AMAZON = {
   uk: { label: "UK", flag: "\u{1F1EC}\u{1F1E7}", host: "www.amazon.co.uk", tag: "veganathlet01-21" },
-  us: { label: "US", flag: "\u{1F1FA}\u{1F1F8}", host: "www.amazon.com",   tag: "veganathlet01-20" }
+  us: { label: "US", flag: "\u{1F1FA}\u{1F1F8}", host: "www.amazon.com",   tag: "veganathlet02-20" }
 };
 const US_ZONES = /^(America\/(New_York|Chicago|Denver|Phoenix|Los_Angeles|Anchorage|Adak|Boise|Detroit|Juneau|Sitka|Metlakatla|Nome|Yakutat|Menominee|Indiana\/.+|Kentucky\/.+|North_Dakota\/.+)|Pacific\/Honolulu)$/;
-/* US store paused while the US Associates account (veganathlet01-20) is under appeal: everyone goes to amazon.co.uk */
-const US_ENABLED = false;
+/* US Associates account veganathlet02-20 (joined Dec 2026) */
+const US_ENABLED = true;
 function guessRegion() {
   if (!US_ENABLED) return "uk";
-  try { const saved = localStorage.getItem("va-region"); if (saved && AMAZON[saved]) return saved; } catch (e) {}
   try { if (US_ZONES.test(Intl.DateTimeFormat().resolvedOptions().timeZone || "")) return "us"; } catch (e) {}
   return "uk";
 }
 let REGION = guessRegion();
 function productUrl(p) {
-  if (p.retailer !== "Amazon" || REGION === "uk") return p.url;
+  if (p.retailer !== "Amazon" || REGION === "uk" || !p.us) return p.url;
+  const asin = (p.url.match(/\/dp\/([A-Z0-9]{10})/) || [])[1];
+  if (!asin) return p.url;
   const r = AMAZON[REGION];
-  return `https://${r.host}/s?k=${encodeURIComponent(p.name)}&tag=${r.tag}`;
+  return `https://${r.host}/dp/${asin}?tag=${r.tag}`;
 }
 function addRegionSwitch(rerender) {
   const bar = document.querySelector("header.site .wrap");
@@ -267,6 +269,6 @@ function productCard(p) {
     const items = data.products.filter(p => p.category === slug);
     const render = () => { list.innerHTML = items.length ? items.map(productCard).join("") : "<p>Vegan products for this sport are coming soon. <a href='index.html'>Browse other sports</a></p>"; };
     render();
-    if (US_ENABLED && items.some(p => p.retailer === "Amazon")) addRegionSwitch(render);
+    /* No visible country switch: US visitors are detected automatically */
   }
 })();
