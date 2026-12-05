@@ -253,3 +253,11 @@ header.site .wrap > a.why-link + a.articles-link{margin-left:8px !important}
 .article .sources li{padding:4px 0;border:0;font-size:.9rem;color:#dbe4ff}
 .article .sources li::before{display:none}
 .article .note{font-size:.95rem;color:#dbe4ff;font-style:italic}
+
+/* Compact tee promo strip on category and article pages */
+.tee-strip{margin:40px auto 8px;max-width:980px;background:#fff;border:1px solid var(--line);border-radius:12px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:20px;padding:16px 22px}
+.tee-strip-img{display:block;line-height:0;border-radius:8px;overflow:hidden}
+.tee-strip-img img{width:96px;height:auto;display:block}
+.tee-strip-text p{margin:8px 0 0;color:var(--muted)}
+.tee-strip-text strong{color:var(--ink)}
+@media (max-width:640px){.tee-strip{grid-template-columns:auto minmax(0,1fr);padding:14px}.tee-strip-img img{width:72px}.tee-strip-btn{grid-column:1/-1;text-align:center}}
