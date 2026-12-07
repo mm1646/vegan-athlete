@@ -265,7 +265,7 @@ function productCard(p) {
     if (/category\.html$/.test(location.pathname) && data.categories.some(c => c.slug === slug)) { location.replace("/" + slug + "/"); return; }
     const cat = data.categories.find(c => c.slug === slug);
     if (!cat) { list.innerHTML = "<p>Category not found. <a href='/'>Back to all sports</a></p>"; return; }
-    document.title = cat.name + " – Vegan Athlete";
+    if (!document.body.dataset.cat) document.title = cat.name + " – Vegan Athlete";
     document.getElementById("cat-title").textContent = cat.name;
     document.getElementById("cat-blurb").textContent = cat.blurb;
     const items = data.products.filter(p => p.category === slug);
