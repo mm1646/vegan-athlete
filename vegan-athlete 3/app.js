@@ -262,7 +262,7 @@ function productCard(p) {
     let slug = new URLSearchParams(location.search).get("c") || document.body.dataset.cat;
     if (slug === "fuel-recovery") slug = "nutrition";
     /* Old category.html?c=... links go to the proper sport page */
-    if (/category\.html$/.test(location.pathname) && data.categories.some(c => c.slug === slug)) { location.replace("/" + slug + "/"); return; }
+    if (/\/category(\.html)?$/.test(location.pathname) && data.categories.some(c => c.slug === slug)) { location.replace("/" + slug + "/"); return; }
     const cat = data.categories.find(c => c.slug === slug);
     if (!cat) { list.innerHTML = "<p>Category not found. <a href='/'>Back to all sports</a></p>"; return; }
     if (!document.body.dataset.cat) document.title = cat.name + " – Vegan Athlete";
