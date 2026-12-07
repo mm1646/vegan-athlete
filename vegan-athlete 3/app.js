@@ -215,7 +215,7 @@ function addRegionSwitch(rerender) {
 }
 
 async function load() {
-  const res = await fetch("products.json?v=" + Date.now(), { cache: "no-store" });
+  const res = await fetch("/products.json?v=" + Date.now(), { cache: "no-store" });
   if (!res.ok) throw new Error("products.json returned " + res.status);
   return res.json();
 }
@@ -245,7 +245,7 @@ function productCard(p) {
     return;
   }
   const pills = document.getElementById("sport-buttons");
-  if (pills) pills.innerHTML = data.categories.map(c => `<a class="pill" href="category.html?c=${c.slug}">${esc(c.name)}</a>`).join("");
+  if (pills) pills.innerHTML = data.categories.map(c => `<a class="pill" href="/${c.slug}/">${esc(c.name)}</a>`).join("");
   const home = document.getElementById("categories");
   if (home) {
     /* Sports with products first (in products.json order), "Coming soon" ones last */
@@ -253,21 +253,23 @@ function productCard(p) {
     const ordered = [...data.categories.filter(c => count(c.slug)), ...data.categories.filter(c => !count(c.slug))];
     home.innerHTML = ordered.map(c => {
       const n = data.products.filter(p => p.category === c.slug).length;
-      return `<a class="tile" href="category.html?c=${c.slug}">
+      return `<a class="tile" href="/${c.slug}/">
         <h3>${esc(c.name)}</h3><p>${esc(c.blurb)}</p><span>${n ? `${n} product${n === 1 ? "" : "s"}` : "Coming soon"}</span></a>`;
     }).join("");
   }
   const list = document.getElementById("products");
   if (list) {
-    let slug = new URLSearchParams(location.search).get("c");
+    let slug = new URLSearchParams(location.search).get("c") || document.body.dataset.cat;
     if (slug === "fuel-recovery") slug = "nutrition";
+    /* Old category.html?c=... links go to the proper sport page */
+    if (/category\.html$/.test(location.pathname) && data.categories.some(c => c.slug === slug)) { location.replace("/" + slug + "/"); return; }
     const cat = data.categories.find(c => c.slug === slug);
-    if (!cat) { list.innerHTML = "<p>Category not found. <a href='index.html'>Back to all sports</a></p>"; return; }
+    if (!cat) { list.innerHTML = "<p>Category not found. <a href='/'>Back to all sports</a></p>"; return; }
     document.title = cat.name + " – Vegan Athlete";
     document.getElementById("cat-title").textContent = cat.name;
     document.getElementById("cat-blurb").textContent = cat.blurb;
     const items = data.products.filter(p => p.category === slug);
-    const render = () => { list.innerHTML = items.length ? items.map(productCard).join("") : "<p>Vegan products for this sport are coming soon. <a href='index.html'>Browse other sports</a></p>"; };
+    const render = () => { list.innerHTML = items.length ? items.map(productCard).join("") : "<p>Vegan products for this sport are coming soon. <a href='/'>Browse other sports</a></p>"; };
     render();
     /* No visible country switch: US visitors are detected automatically */
   }
