@@ -115,6 +115,7 @@ const ICONS = {
   amfootball: '<path d="M8 32c6-14 18-22 24-22s18 8 24 22c-6 14-18 22-24 22S14 46 8 32z"/><path d="M22 32h20M26 28v8M32 28v8M38 28v8"/>',
   mouthguard: '<path d="M8 22c0 18 10 32 24 32s24-14 24-32c-6-6-14-8-24-8S14 16 8 22z"/><path d="M18 26c2 10 7 18 14 18s12-8 14-18"/>',
   pickle: '<rect x="10" y="4" width="30" height="34" rx="12"/><path d="M22 38h6v20h-6z"/><circle cx="50" cy="48" r="9"/><path d="M46.5 44.5h0M53.5 44.5h0M46.5 51.5h0M53.5 51.5h0" stroke-width="3.5"/>',
+  proteinpouch: '<path d="M10 8h28v6H10z"/><path d="M11 14h26l1.5 30c0 6-2.5 10-8 10H17.5c-5.5 0-8-4-8-10z"/><path d="M14 20h4M22 20h4M30 20h4"/><path d="M38 46h15a7.5 7.5 0 0 1-15 0z"/><path d="M53 46l6-6"/><path d="M40 46c2-4.5 9-4.5 11 0"/>',
   tub: '<path d="M16 10h32v8H16z"/><path d="M18 18h28l-2 38H20z"/><path d="M22 30h20v14H22z"/>',
   gel: '<path d="M20 6h24v36l-6 10v6H26v-6l-6-10z"/><path d="M20 18h24M27 28h10"/>',
   bar: '<path d="M6 24l40-12 12 26-40 12z"/><path d="M14 22l12 26M38 14l12 26"/>',
