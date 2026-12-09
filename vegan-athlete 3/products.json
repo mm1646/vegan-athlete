@@ -4046,6 +4046,26 @@
    "url": "https://www.awin1.com/cread.php?awinmid=27109&awinaffid=3123983&ued=https%3A%2F%2Fwww.stand4socks.com%2Fproducts%2Fnavy-no-show-sock"
   },
   {
+   "id": "superfeet-casual-mens-easyfit-r",
+   "category": "comfort-wear",
+   "name": "Superfeet Casual Men’s Easyfit Insoles",
+   "price": "£25",
+   "image": "https://cdn.shopify.com/s/files/1/0656/6779/3078/files/View1_Casual_Mens_Easyfit_2500x1875_169e4e1e-362f-4645-95d2-7bc95a933e05.jpg?width=600",
+   "brand": "Superfeet",
+   "retailer": "Superfeet",
+   "url": "https://www.awin1.com/cread.php?awinmid=129053&awinaffid=3123983&ued=https%3A%2F%2Fwww.superfeet.co.uk%2Fproducts%2Fcasual-mens-easyfit-r"
+  },
+  {
+   "id": "superfeet-casual-womens-easyfit-r",
+   "category": "comfort-wear",
+   "name": "Superfeet Casual Women’s Easyfit Insoles",
+   "price": "£25",
+   "image": "https://cdn.shopify.com/s/files/1/0656/6779/3078/files/View1_Casual_Womens_Easyfit_2500x1875_e6a4ed68-9d34-46d6-9816-fea9414bee36.jpg?width=600",
+   "brand": "Superfeet",
+   "retailer": "Superfeet",
+   "url": "https://www.awin1.com/cread.php?awinmid=129053&awinaffid=3123983&ued=https%3A%2F%2Fwww.superfeet.co.uk%2Fproducts%2Fcasual-womens-easyfit-r"
+  },
+  {
    "id": "salomon-l45395900",
    "category": "hiking",
    "name": "Salomon X Ultra 360 Mid GTX Women's Hiking Boots",
@@ -5450,6 +5470,26 @@
    "us": 1
   },
   {
+   "id": "superfeet-court-playmaker-elite",
+   "category": "basketball",
+   "name": "Superfeet Court Playmaker Elite Insoles",
+   "price": "£85",
+   "image": "https://cdn.shopify.com/s/files/1/0656/6779/3078/files/View1_Court_Playmaker_Elite_2500x1875_d713012d-a9c0-489c-b296-eb3e9e7c4b74.jpg?width=600",
+   "brand": "Superfeet",
+   "retailer": "Superfeet",
+   "url": "https://www.awin1.com/cread.php?awinmid=129053&awinaffid=3123983&ued=https%3A%2F%2Fwww.superfeet.co.uk%2Fproducts%2Fcourt-playmaker-elite"
+  },
+  {
+   "id": "superfeet-court-playmaker",
+   "category": "basketball",
+   "name": "Superfeet Court Playmaker Insoles",
+   "price": "£40",
+   "image": "https://cdn.shopify.com/s/files/1/0656/6779/3078/files/View1_Court_Playmaker_2731x1667_0fad577e-cad2-4e3a-969e-759ac447073e.webp?width=600",
+   "brand": "Superfeet",
+   "retailer": "Superfeet",
+   "url": "https://www.awin1.com/cread.php?awinmid=129053&awinaffid=3123983&ued=https%3A%2F%2Fwww.superfeet.co.uk%2Fproducts%2Fcourt-playmaker"
+  },
+  {
    "id": "sportsafe-58673",
    "category": "football",
    "name": "Mitre Calcio Football – Size 5",
@@ -5991,6 +6031,26 @@
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B06VY7QH5D?tag=veganathlet01-21&linkCode=ll2",
    "us": 1
+  },
+  {
+   "id": "superfeet-football-playmaker",
+   "category": "football",
+   "name": "Superfeet Football Playmaker Insoles",
+   "price": "£40",
+   "image": "https://cdn.shopify.com/s/files/1/0656/6779/3078/files/View1_Football_Playmaker_2500x1875_d05eeb2e-ec68-4ec0-a998-74515f6ce7ad.jpg?width=600",
+   "brand": "Superfeet",
+   "retailer": "Superfeet",
+   "url": "https://www.awin1.com/cread.php?awinmid=129053&awinaffid=3123983&ued=https%3A%2F%2Fwww.superfeet.co.uk%2Fproducts%2Ffootball-playmaker"
+  },
+  {
+   "id": "superfeet-football-playmaker-elite",
+   "category": "football",
+   "name": "Superfeet Football Playmaker Elite Insoles",
+   "price": "£85",
+   "image": "https://cdn.shopify.com/s/files/1/0656/6779/3078/files/View1_Football_Playmaker_Elite_2500x1875_6ad090a8-7d12-4a8b-8b87-11e93d1a948e.jpg?width=600",
+   "brand": "Superfeet",
+   "retailer": "Superfeet",
+   "url": "https://www.awin1.com/cread.php?awinmid=129053&awinaffid=3123983&ued=https%3A%2F%2Fwww.superfeet.co.uk%2Fproducts%2Ffootball-playmaker-elite"
   },
   {
    "id": "nws-golf-range-finder",
@@ -9113,6 +9173,26 @@
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B00G0Q55DK?tag=veganathlet01-21&linkCode=ll2",
    "us": 1
+  },
+  {
+   "id": "superfeet-winter-thin-support",
+   "category": "snowsports",
+   "name": "Superfeet Winter Thin Support Insoles",
+   "price": "£50",
+   "image": "https://cdn.shopify.com/s/files/1/0656/6779/3078/files/View1_Winter_Thin_Support_2500x1875_240311cf-a5eb-4174-8675-fc1361b6682e.jpg?width=600",
+   "brand": "Superfeet",
+   "retailer": "Superfeet",
+   "url": "https://www.awin1.com/cread.php?awinmid=129053&awinaffid=3123983&ued=https%3A%2F%2Fwww.superfeet.co.uk%2Fproducts%2Fwinter-thin-support"
+  },
+  {
+   "id": "superfeet-winter-support",
+   "category": "snowsports",
+   "name": "Superfeet Winter Support Insoles",
+   "price": "£50",
+   "image": "https://cdn.shopify.com/s/files/1/0656/6779/3078/files/View1_Winter_Support_2500x1875_abbe732d-90f0-42a2-8400-82b62a02b7d7.jpg?width=600",
+   "brand": "Superfeet",
+   "retailer": "Superfeet",
+   "url": "https://www.awin1.com/cread.php?awinmid=129053&awinaffid=3123983&ued=https%3A%2F%2Fwww.superfeet.co.uk%2Fproducts%2Fwinter-support"
   },
   {
    "id": "amazon-B00B4GB23S",
@@ -16974,6 +17054,76 @@
    "us": 1
   },
   {
+   "id": "superfeet-all-purpose-support-high-arch",
+   "category": "recovery",
+   "name": "Superfeet All-Purpose Support High Arch Insoles",
+   "price": "£40",
+   "image": "https://cdn.shopify.com/s/files/1/0656/6779/3078/files/View1_All-Purpose_Support_High-Arch_2500x1875_fba43e2a-4cc8-4f0f-a877-e8233523b966.jpg?width=600",
+   "brand": "Superfeet",
+   "retailer": "Superfeet",
+   "url": "https://www.awin1.com/cread.php?awinmid=129053&awinaffid=3123983&ued=https%3A%2F%2Fwww.superfeet.co.uk%2Fproducts%2Fall-purpose-support-high-arch"
+  },
+  {
+   "id": "superfeet-all-purpose-support-medium-arch",
+   "category": "recovery",
+   "name": "Superfeet All-Purpose Support Medium Arch Insoles",
+   "price": "£40",
+   "image": "https://cdn.shopify.com/s/files/1/0656/6779/3078/files/View1_All-Purpose_Support_Medium-Arch_2500x1875_83718116-a75a-4a6e-b238-c3dc3678a1c4.jpg?width=600",
+   "brand": "Superfeet",
+   "retailer": "Superfeet",
+   "url": "https://www.awin1.com/cread.php?awinmid=129053&awinaffid=3123983&ued=https%3A%2F%2Fwww.superfeet.co.uk%2Fproducts%2Fall-purpose-support-medium-arch"
+  },
+  {
+   "id": "superfeet-all-purpose-support-low-arch",
+   "category": "recovery",
+   "name": "Superfeet All-Purpose Support Low Arch Insoles",
+   "price": "£40",
+   "image": "https://cdn.shopify.com/s/files/1/0656/6779/3078/files/View1_All-Purpose_Support_Low-Arch_2500x1875_0343c8be-4a0b-4a2a-9924-b04f6e6ac3c1.jpg?width=600",
+   "brand": "Superfeet",
+   "retailer": "Superfeet",
+   "url": "https://www.awin1.com/cread.php?awinmid=129053&awinaffid=3123983&ued=https%3A%2F%2Fwww.superfeet.co.uk%2Fproducts%2Fall-purpose-support-low-arch"
+  },
+  {
+   "id": "superfeet-all-purpose-wide-fit-support",
+   "category": "recovery",
+   "name": "Superfeet All-Purpose Wide-Fit Support Insoles",
+   "price": "£40",
+   "image": "https://cdn.shopify.com/s/files/1/0656/6779/3078/files/View1_All-Purpose_Support_High-Arch_Wide-Fit_2500x1875_546f20a5-9a65-4133-ba00-f8c8c79c438f.jpg?width=600",
+   "brand": "Superfeet",
+   "retailer": "Superfeet",
+   "url": "https://www.awin1.com/cread.php?awinmid=129053&awinaffid=3123983&ued=https%3A%2F%2Fwww.superfeet.co.uk%2Fproducts%2Fall-purpose-wide-fit-support"
+  },
+  {
+   "id": "superfeet-all-purpose-high-impact-support",
+   "category": "recovery",
+   "name": "Superfeet All-Purpose High Impact Support Insoles",
+   "price": "£45",
+   "image": "https://cdn.shopify.com/s/files/1/0656/6779/3078/files/View1_All-Purpose_High_Impact_2500x1875_b7da6178-3d1f-4bf6-b29a-f5aa876b5cd7.jpg?width=600",
+   "brand": "Superfeet",
+   "retailer": "Superfeet",
+   "url": "https://www.awin1.com/cread.php?awinmid=129053&awinaffid=3123983&ued=https%3A%2F%2Fwww.superfeet.co.uk%2Fproducts%2Fall-purpose-high-impact-support"
+  },
+  {
+   "id": "superfeet-all-purpose-womens-high-impact-support",
+   "category": "recovery",
+   "name": "Superfeet All-Purpose Women’s High Impact Support Insoles",
+   "price": "£45",
+   "image": "https://cdn.shopify.com/s/files/1/0656/6779/3078/files/View1_All-Purpose_Womens_High_Impact_2500x1875_4df432e5-ddbb-4fe0-8b0f-41f9ef4777f5.jpg?width=600",
+   "brand": "Superfeet",
+   "retailer": "Superfeet",
+   "url": "https://www.awin1.com/cread.php?awinmid=129053&awinaffid=3123983&ued=https%3A%2F%2Fwww.superfeet.co.uk%2Fproducts%2Fall-purpose-womens-high-impact-support"
+  },
+  {
+   "id": "superfeet-all-purpose-cushion",
+   "category": "recovery",
+   "name": "Superfeet All-Purpose Cushion Insoles",
+   "price": "£30",
+   "image": "https://cdn.shopify.com/s/files/1/0656/6779/3078/files/View1_All-Purpose_Cushion_2500x1875_800ed048-4818-43e0-8f75-95d60052aa26.jpg?width=600",
+   "brand": "Superfeet",
+   "retailer": "Superfeet",
+   "url": "https://www.awin1.com/cread.php?awinmid=129053&awinaffid=3123983&ued=https%3A%2F%2Fwww.superfeet.co.uk%2Fproducts%2Fall-purpose-cushion"
+  },
+  {
    "id": "nws-vermont-ryusei-badminton-racket-senior",
    "category": "badminton",
    "name": "Vermont Ryusei Graphite Badminton Racket",
@@ -19295,6 +19445,26 @@
    "icon": "bottle",
    "retailer": "Net World Sports",
    "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fice-hockey-water-bottles-750ml.html"
+  },
+  {
+   "id": "superfeet-hockey-playmaker-plus",
+   "category": "ice-hockey",
+   "name": "Superfeet Hockey Playmaker Plus Insoles",
+   "price": "£50",
+   "image": "https://cdn.shopify.com/s/files/1/0656/6779/3078/files/View1_Hockey_Playmaker_Plus_2500x1875_f1943c26-6802-4dc1-845a-4abe6539baf4.jpg?width=600",
+   "brand": "Superfeet",
+   "retailer": "Superfeet",
+   "url": "https://www.awin1.com/cread.php?awinmid=129053&awinaffid=3123983&ued=https%3A%2F%2Fwww.superfeet.co.uk%2Fproducts%2Fhockey-playmaker-plus"
+  },
+  {
+   "id": "superfeet-hockey-playmaker",
+   "category": "ice-hockey",
+   "name": "Superfeet Hockey Playmaker Insoles",
+   "price": "£40",
+   "image": "https://cdn.shopify.com/s/files/1/0656/6779/3078/files/View1_Hockey_Playmaker_2500x1875_a7801653-50fc-47bb-8922-76da5b6cfcbd.jpg?width=600",
+   "brand": "Superfeet",
+   "retailer": "Superfeet",
+   "url": "https://www.awin1.com/cread.php?awinmid=129053&awinaffid=3123983&ued=https%3A%2F%2Fwww.superfeet.co.uk%2Fproducts%2Fhockey-playmaker"
   },
   {
    "id": "amazon-B07TWW11Z3",
@@ -21922,6 +22092,26 @@
    "url": "https://www.awin1.com/cread.php?awinmid=39288&awinaffid=3123983&ued=https%3A%2F%2Foceanbottle.co%2Fproducts%2Fpeak-3in1-giftbox"
   },
   {
+   "id": "superfeet-hike-support",
+   "category": "hiking",
+   "name": "Superfeet Hike Support Insoles",
+   "price": "£45",
+   "image": "https://cdn.shopify.com/s/files/1/0656/6779/3078/files/View1_Hike_Support_2500x1875_dd13918a-f075-4b36-bc3b-7e48ad15db71.jpg?width=600",
+   "brand": "Superfeet",
+   "retailer": "Superfeet",
+   "url": "https://www.awin1.com/cread.php?awinmid=129053&awinaffid=3123983&ued=https%3A%2F%2Fwww.superfeet.co.uk%2Fproducts%2Fhike-support"
+  },
+  {
+   "id": "superfeet-hike-womens-support",
+   "category": "hiking",
+   "name": "Superfeet Hike Women’s Support Insoles",
+   "price": "£45",
+   "image": "https://cdn.shopify.com/s/files/1/0656/6779/3078/files/View1_Hike_Womens_Support_2500x1875_2fd0b5d0-2ba2-4b3f-9642-4c75b233259a.jpg?width=600",
+   "brand": "Superfeet",
+   "retailer": "Superfeet",
+   "url": "https://www.awin1.com/cread.php?awinmid=129053&awinaffid=3123983&ued=https%3A%2F%2Fwww.superfeet.co.uk%2Fproducts%2Fhike-womens-support"
+  },
+  {
    "id": "oceanbottle-original-bottle",
    "category": "gym",
    "name": "Ocean Bottle Original Insulated Bottle",
@@ -22314,6 +22504,106 @@
    "icon": "socks",
    "retailer": "Runderwear",
    "url": "https://www.awin1.com/cread.php?awinmid=86037&awinaffid=3123983&ued=https%3A%2F%2Fwww.runderwear.co.uk%2Fproducts%2Fcushioned-running-socks-low"
+  },
+  {
+   "id": "superfeet-run-pacer-elite",
+   "category": "running",
+   "name": "Superfeet Run Pacer Elite Insoles",
+   "price": "£85",
+   "image": "https://cdn.shopify.com/s/files/1/0656/6779/3078/files/View1_Run_Pacer_Elite_2500x1875_418fd438-3233-4631-889d-3918e222bcdb.jpg?width=600",
+   "brand": "Superfeet",
+   "retailer": "Superfeet",
+   "url": "https://www.awin1.com/cread.php?awinmid=129053&awinaffid=3123983&ued=https%3A%2F%2Fwww.superfeet.co.uk%2Fproducts%2Frun-pacer-elite"
+  },
+  {
+   "id": "superfeet-sport-ultralight",
+   "category": "running",
+   "name": "Superfeet Sport Ultralight Insoles",
+   "price": "£50",
+   "image": "https://cdn.shopify.com/s/files/1/0656/6779/3078/files/View1_Sport_Ultralight_2500x1875_3cf3072b-fed6-4eb0-b723-6e7b260a3555.jpg?width=600",
+   "brand": "Superfeet",
+   "retailer": "Superfeet",
+   "url": "https://www.awin1.com/cread.php?awinmid=129053&awinaffid=3123983&ued=https%3A%2F%2Fwww.superfeet.co.uk%2Fproducts%2Fsport-ultralight"
+  },
+  {
+   "id": "superfeet-active-womens-support",
+   "category": "running",
+   "name": "Superfeet Active Women’s Support Insoles",
+   "price": "£45",
+   "image": "https://cdn.shopify.com/s/files/1/0656/6779/3078/files/active-womens-support-1.webp?width=600",
+   "brand": "Superfeet",
+   "retailer": "Superfeet",
+   "url": "https://www.awin1.com/cread.php?awinmid=129053&awinaffid=3123983&ued=https%3A%2F%2Fwww.superfeet.co.uk%2Fproducts%2Factive-womens-support"
+  },
+  {
+   "id": "superfeet-active-support-high-arch-new",
+   "category": "running",
+   "name": "Superfeet Active Support High Arch Insoles",
+   "price": "£45",
+   "image": "https://cdn.shopify.com/s/files/1/0656/6779/3078/files/active-support-high-1.webp?width=600",
+   "brand": "Superfeet",
+   "retailer": "Superfeet",
+   "url": "https://www.awin1.com/cread.php?awinmid=129053&awinaffid=3123983&ued=https%3A%2F%2Fwww.superfeet.co.uk%2Fproducts%2Factive-support-high-arch-new"
+  },
+  {
+   "id": "superfeet-active-support-medium-arch-new",
+   "category": "running",
+   "name": "Superfeet Active Support Medium Arch Insoles",
+   "price": "£45",
+   "image": "https://cdn.shopify.com/s/files/1/0656/6779/3078/files/active-support-med-1.webp?width=600",
+   "brand": "Superfeet",
+   "retailer": "Superfeet",
+   "url": "https://www.awin1.com/cread.php?awinmid=129053&awinaffid=3123983&ued=https%3A%2F%2Fwww.superfeet.co.uk%2Fproducts%2Factive-support-medium-arch-new"
+  },
+  {
+   "id": "superfeet-active-support-low-arch-new",
+   "category": "running",
+   "name": "Superfeet Active Support Low Arch Insoles",
+   "price": "£45",
+   "image": "https://cdn.shopify.com/s/files/1/0656/6779/3078/files/View1_Run_Support_Low-Arch_2500x1875_aec80712-28d4-4973-9150-e512cd13ca8b.jpg?width=600",
+   "brand": "Superfeet",
+   "retailer": "Superfeet",
+   "url": "https://www.awin1.com/cread.php?awinmid=129053&awinaffid=3123983&ued=https%3A%2F%2Fwww.superfeet.co.uk%2Fproducts%2Factive-support-low-arch-new"
+  },
+  {
+   "id": "superfeet-active-cushion-high-arch",
+   "category": "running",
+   "name": "Superfeet Active Cushion High Arch Insoles",
+   "price": "£40",
+   "image": "https://cdn.shopify.com/s/files/1/0656/6779/3078/files/View1_Active_Cushion_High_Arch_2500x1875_97a2c118-08ad-4576-bf89-56579e557a1d.jpg?width=600",
+   "brand": "Superfeet",
+   "retailer": "Superfeet",
+   "url": "https://www.awin1.com/cread.php?awinmid=129053&awinaffid=3123983&ued=https%3A%2F%2Fwww.superfeet.co.uk%2Fproducts%2Factive-cushion-high-arch"
+  },
+  {
+   "id": "superfeet-active-cushion-medium-arch",
+   "category": "running",
+   "name": "Superfeet Active Cushion Medium Arch Insoles",
+   "price": "£40",
+   "image": "https://cdn.shopify.com/s/files/1/0656/6779/3078/files/View1_Active_Cushion_Medium_Arch_2500x1875_3e883904-8ac0-4e62-a97a-3f7832dad3d3.jpg?width=600",
+   "brand": "Superfeet",
+   "retailer": "Superfeet",
+   "url": "https://www.awin1.com/cread.php?awinmid=129053&awinaffid=3123983&ued=https%3A%2F%2Fwww.superfeet.co.uk%2Fproducts%2Factive-cushion-medium-arch"
+  },
+  {
+   "id": "superfeet-active-cushion-low-arch",
+   "category": "running",
+   "name": "Superfeet Active Cushion Low Arch Insoles",
+   "price": "£40",
+   "image": "https://cdn.shopify.com/s/files/1/0656/6779/3078/files/View1_Active_Cushion_Low_Arch_2500x1875_6a2960c8-d5dd-45e5-8f09-ed2042380636.jpg?width=600",
+   "brand": "Superfeet",
+   "retailer": "Superfeet",
+   "url": "https://www.awin1.com/cread.php?awinmid=129053&awinaffid=3123983&ued=https%3A%2F%2Fwww.superfeet.co.uk%2Fproducts%2Factive-cushion-low-arch"
+  },
+  {
+   "id": "superfeet-run-pain-relief",
+   "category": "running",
+   "name": "Superfeet Run Pain Relief Insoles",
+   "price": "£50",
+   "image": "https://cdn.shopify.com/s/files/1/0656/6779/3078/files/View1_Run_Pain_Relief_2500x1875_ccdbf880-ce40-44ad-a224-855eaf1e7dd0.jpg?width=600",
+   "brand": "Superfeet",
+   "retailer": "Superfeet",
+   "url": "https://www.awin1.com/cread.php?awinmid=129053&awinaffid=3123983&ued=https%3A%2F%2Fwww.superfeet.co.uk%2Fproducts%2Frun-pain-relief"
   },
   {
    "id": "amazon-B0DMP1HRM2",
