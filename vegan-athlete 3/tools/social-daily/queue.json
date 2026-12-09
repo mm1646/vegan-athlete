@@ -1,0 +1,330 @@
+[
+ {
+  "n": 1,
+  "file": "day01.jpg",
+  "sport": "American Football",
+  "icon": "amfootball",
+  "headline": "THERE'S A REASON IT'S CALLED PIGSKIN",
+  "caption": "Did you know? Early American footballs were inflated pig bladders. Pro game balls are still made from cowhide leather today. Synthetic balls are easy to find.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan american football kit at vgnathlete.com/american-football/ (link in bio) 🌱\n\n#veganfootball #americanfootball #nfl #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 2,
+  "file": "day02.jpg",
+  "sport": "Netball",
+  "icon": "ball",
+  "headline": "EARLY NETBALLS WERE LEATHER",
+  "caption": "Did you know? Like early footballs, the first netballs were made from stitched leather panels. Modern netballs are rubber and synthetic, with no animal skin.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan netball kit at vgnathlete.com/netball/ (link in bio) 🌱\n\n#vegannetball #netball #netballer #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 3,
+  "file": "day03.jpg",
+  "sport": "Football",
+  "icon": "boot",
+  "headline": "BOOTS MADE FROM KANGAROO SKIN",
+  "caption": "Did you know? For decades, many top football boots were made from kangaroo leather, taken from wild kangaroos shot at night. The biggest brands have now switched to synthetic.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan football kit at vgnathlete.com/football/ (link in bio) 🌱\n\n#veganfootball #footballboots #soccercleats #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 4,
+  "file": "day04.jpg",
+  "sport": "Skate & BMX",
+  "icon": "skateboard",
+  "headline": "SKATE SHOES ARE OFTEN SUEDE",
+  "caption": "Did you know? Suede has been the go-to material for skate shoes for decades. Synthetic suede and canvas take just as much grip tape abuse.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan skate & bmx kit at vgnathlete.com/skate-bmx/ (link in bio) 🌱\n\n#veganskate #skateboarding #bmx #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 5,
+  "file": "day05.jpg",
+  "sport": "Basketball",
+  "icon": "basketball",
+  "headline": "BASKETBALLS ARE OFTEN LEATHER",
+  "caption": "Did you know? Official indoor basketballs have traditionally been made from cowhide leather. Composite and rubber balls give great grip with no animal skin.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan basketball kit at vgnathlete.com/basketball/ (link in bio) 🌱\n\n#veganbasketball #basketball #hoops #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 6,
+  "file": "day06.jpg",
+  "sport": "Martial Arts",
+  "icon": "punchbag",
+  "headline": "PUNCH BAGS WERE LEATHER",
+  "caption": "Did you know? Heavy bags and focus mitts have traditionally been made from leather. Synthetic leather versions take just as much punishment.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan martial arts kit at vgnathlete.com/martial-arts/ (link in bio) 🌱\n\n#veganmartialarts #martialarts #mma #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 7,
+  "file": "day07.jpg",
+  "sport": "Nutrition",
+  "icon": "proteinpouch",
+  "headline": "MOST PROTEIN POWDER IS DAIRY",
+  "caption": "Did you know? Whey and casein, the most common protein powders, both come from cows' milk. Pea, soy, rice and hemp proteins build muscle without dairy.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan nutrition kit at vgnathlete.com/nutrition/ (link in bio) 🌱\n\n#veganprotein #plantbasedprotein #sportsnutrition #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 8,
+  "file": "day08.jpg",
+  "sport": "Cycling",
+  "icon": "bib",
+  "headline": "CHAMOIS PADS WERE REAL CHAMOIS",
+  "caption": "Did you know? The pad in cycling shorts is still called a chamois because it was once made from chamois leather. Modern pads are synthetic foam and fabric.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan cycling kit at vgnathlete.com/cycling/ (link in bio) 🌱\n\n#vegancycling #cycling #cyclinglife #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 9,
+  "file": "day09.jpg",
+  "sport": "Table Tennis",
+  "icon": "ttbat",
+  "headline": "THE FIRST BATS WERE ANIMAL SKIN",
+  "caption": "Did you know? Early table tennis bats were wooden frames with vellum, a parchment made from animal skin, stretched across them. Today's bats use wood and rubber.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan table tennis kit at vgnathlete.com/table-tennis/ (link in bio) 🌱\n\n#vegantabletennis #tabletennis #pingpong #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 10,
+  "file": "day10.jpg",
+  "sport": "Football",
+  "icon": "football",
+  "headline": "FOOTBALLS STARTED AS PIG BLADDERS",
+  "caption": "Did you know? Early footballs were inflated pig bladders, later wrapped in cowhide leather. Today's top match balls are fully synthetic, and so are the best boots.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan football kit at vgnathlete.com/football/ (link in bio) 🌱\n\n#veganfootball #football #soccer #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 11,
+  "file": "day11.jpg",
+  "sport": "Badminton",
+  "icon": "shuttle",
+  "headline": "EVERY SHUTTLE HAS 16 FEATHERS",
+  "caption": "Did you know? Traditional shuttlecocks are made from 16 goose or duck feathers fixed into a cork base. Nylon shuttles are cheaper, tougher and contain no feathers.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan badminton kit at vgnathlete.com/badminton/ (link in bio) 🌱\n\n#veganbadminton #badminton #shuttlecock #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 12,
+  "file": "day12.jpg",
+  "sport": "Tennis",
+  "icon": "strings",
+  "headline": "THE STRINGS WERE MADE FROM GUT",
+  "caption": "Did you know? Premium tennis strings have traditionally been natural gut, made from cow intestine. Synthetic polyester and multifilament strings do the same job.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan tennis kit at vgnathlete.com/tennis/ (link in bio) 🌱\n\n#vegantennis #tennis #tennisplayer #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 13,
+  "file": "day13.jpg",
+  "sport": "Recovery",
+  "icon": "tub",
+  "headline": "BALMS OFTEN CONTAIN BEESWAX & LANOLIN",
+  "caption": "Did you know? Muscle balms and rubs have traditionally used beeswax and lanolin, a grease from sheep's wool. Plant-based balms use oils and plant waxes instead.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan recovery kit at vgnathlete.com/recovery/ (link in bio) 🌱\n\n#veganrecovery #recovery #musclerecovery #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 14,
+  "file": "day14.jpg",
+  "sport": "Golf",
+  "icon": "golfball",
+  "headline": "GOLF BALLS WERE STUFFED WITH FEATHERS",
+  "caption": "Did you know? Before the 1850s, golf balls were \"featheries\": leather pouches packed with boiled goose feathers. Many golf gloves are still made from sheepskin leather today.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan golf kit at vgnathlete.com/golf/ (link in bio) 🌱\n\n#vegangolf #golf #golfer #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 15,
+  "file": "day15.jpg",
+  "sport": "Climbing",
+  "icon": "climbing",
+  "headline": "CLIMBING SHOES ARE OFTEN SUEDE",
+  "caption": "Did you know? Many classic climbing shoes have leather or suede uppers. Synthetic uppers stretch less, so they keep their fit for longer.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan climbing kit at vgnathlete.com/climbing/ (link in bio) 🌱\n\n#veganclimbing #climbing #bouldering #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 16,
+  "file": "day16.jpg",
+  "sport": "Sailing",
+  "icon": "shoe",
+  "headline": "DECK SHOES ARE CLASSIC LEATHER",
+  "caption": "Did you know? Traditional boat shoes are leather with rawhide laces. Synthetic deck shoes grip a wet deck and dry faster.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan sailing kit at vgnathlete.com/sailing/ (link in bio) 🌱\n\n#vegansailing #sailing #sailinglife #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 17,
+  "file": "day17.jpg",
+  "sport": "Running",
+  "icon": "trainer",
+  "headline": "WATCH OUT FOR SUEDE",
+  "caption": "Did you know? Early running shoes had leather uppers, and plenty of trainers still use suede overlays and heel tabs. Most modern running shoes are fully synthetic.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan running kit at vgnathlete.com/running/ (link in bio) 🌱\n\n#veganrunning #running #runner #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 18,
+  "file": "day18.jpg",
+  "sport": "Hockey",
+  "icon": "hockeyball",
+  "headline": "HOCKEY BALLS WERE LEATHER-COVERED",
+  "caption": "Did you know? Early field hockey balls were covered in stitched leather, much like a cricket ball. Today's balls are plastic, and grips and gloves can be synthetic too.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan hockey kit at vgnathlete.com/hockey/ (link in bio) 🌱\n\n#veganhockey #fieldhockey #hockey #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 19,
+  "file": "day19.jpg",
+  "sport": "Hiking",
+  "icon": "hikingboot",
+  "headline": "HIKING BOOTS ARE OFTEN LEATHER",
+  "caption": "Did you know? Traditional walking boots are leather or suede, often treated with beeswax. Synthetic boots are lighter and need less breaking in.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan hiking kit at vgnathlete.com/hiking/ (link in bio) 🌱\n\n#veganhiking #hiking #hikingadventures #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 20,
+  "file": "day20.jpg",
+  "sport": "Cricket",
+  "icon": "cricketball",
+  "headline": "THE CRICKET BALL IS COWHIDE",
+  "caption": "Did you know? A traditional cricket ball is cowhide leather stitched around a cork core, and gloves and pads have long used leather too. Synthetic balls and kit are available.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan cricket kit at vgnathlete.com/cricket/ (link in bio) 🌱\n\n#vegancricket #cricket #cricketlovers #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 21,
+  "file": "day21.jpg",
+  "sport": "Comfort Wear",
+  "icon": "top",
+  "headline": "CASHMERE, WOOL AND SILK",
+  "caption": "Did you know? Cosy loungewear has traditionally meant wool, cashmere and silk. Organic cotton, bamboo and fleece are soft, warm and animal-free.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan comfort wear kit at vgnathlete.com/comfort-wear/ (link in bio) 🌱\n\n#veganfashion #loungewear #comfywear #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 22,
+  "file": "day22.jpg",
+  "sport": "Snowsports",
+  "icon": "ski",
+  "headline": "SKI SKINS WERE ONCE SEALSKIN",
+  "caption": "Did you know? The \"skins\" ski tourers fix to their skis to climb uphill got their name because they were once made from sealskin. Today they're nylon or mohair, so check the label.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan snowsports kit at vgnathlete.com/snowsports/ (link in bio) 🌱\n\n#veganski #skitouring #skiing #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 23,
+  "file": "day23.jpg",
+  "sport": "Baseball & Softball",
+  "icon": "baseball",
+  "headline": "BASEBALLS WEAR A LEATHER JACKET",
+  "caption": "Did you know? Baseballs were covered in horsehide until 1974, and in cowhide since. Gloves have traditionally been leather too. Synthetic gloves and balls exist.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan baseball & softball kit at vgnathlete.com/baseball-softball/ (link in bio) 🌱\n\n#veganbaseball #baseball #softball #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 24,
+  "file": "day24.jpg",
+  "sport": "Yoga & Pilates",
+  "icon": "yogamat",
+  "headline": "YOGIS ONCE SAT ON DEERSKIN",
+  "caption": "Did you know? Traditional yoga texts describe practising on deerskin. Today's mats are made from rubber, cork or TPE, with no animal needed.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan yoga & pilates kit at vgnathlete.com/yoga-pilates/ (link in bio) 🌱\n\n#veganyoga #yoga #pilates #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 25,
+  "file": "day25.jpg",
+  "sport": "Boxing",
+  "icon": "boxglove",
+  "headline": "GLOVES STUFFED WITH HORSEHAIR",
+  "caption": "Did you know? Traditional boxing gloves were leather, padded with horsehair. Synthetic leather gloves with foam padding protect your hands with no animal parts.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan boxing kit at vgnathlete.com/boxing-martial-arts/ (link in bio) 🌱\n\n#veganboxing #boxing #boxinggloves #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 26,
+  "file": "day26.jpg",
+  "sport": "Padel",
+  "icon": "ttball",
+  "headline": "THE FELT ON THE BALL IS WOOL",
+  "caption": "Did you know? The fuzzy felt covering most padel and tennis balls has traditionally contained sheep's wool. Wool-free alternatives are out there if you know where to look.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan padel kit at vgnathlete.com/padel/ (link in bio) 🌱\n\n#veganpadel #padel #padeltennis #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 27,
+  "file": "day27.jpg",
+  "sport": "Swimming",
+  "icon": "swimsuit",
+  "headline": "SWIMSUITS WERE KNITTED WOOL",
+  "caption": "Did you know? In the early 1900s, swimsuits were knitted from wool, and got very heavy when wet. Today's suits are nylon, polyester and elastane.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan swimming kit at vgnathlete.com/swimming/ (link in bio) 🌱\n\n#veganswimming #swimming #swimmer #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 28,
+  "file": "day28.jpg",
+  "sport": "Lacrosse",
+  "icon": "lacrosse",
+  "headline": "STICKS WERE STRUNG WITH ANIMAL GUT",
+  "caption": "Did you know? Traditional wooden lacrosse sticks were strung with rawhide and animal gut. Modern heads use synthetic mesh and nylon strings.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan lacrosse kit at vgnathlete.com/lacrosse/ (link in bio) 🌱\n\n#veganlacrosse #lacrosse #lax #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 29,
+  "file": "day29.jpg",
+  "sport": "Cycling",
+  "icon": "saddle",
+  "headline": "CLASSIC SADDLES ARE LEATHER",
+  "caption": "Did you know? Traditional bike saddles are made from thick cowhide leather. Synthetic saddles are lighter, waterproof and need no breaking in.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan cycling kit at vgnathlete.com/cycling/ (link in bio) 🌱\n\n#vegancycling #cycling #roadcycling #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 30,
+  "file": "day30.jpg",
+  "sport": "Snowsports",
+  "icon": "glove",
+  "headline": "SKI GLOVES OFTEN HAVE GOATSKIN PALMS",
+  "caption": "Did you know? Plenty of ski gloves, even from big brands, use goat leather on the palms and fingers. Synthetic palms grip a pole just as well.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan snowsports kit at vgnathlete.com/snowsports/ (link in bio) 🌱\n\n#veganski #snowboarding #skiing #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 31,
+  "file": "day31.jpg",
+  "sport": "Rugby",
+  "icon": "rugbyball",
+  "headline": "RUGBY BALLS WERE PIG BLADDERS IN LEATHER",
+  "caption": "Did you know? The first rugby balls were pigs' bladders inside hand-stitched leather cases. Modern rugby balls are synthetic, with better grip in the wet.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan rugby kit at vgnathlete.com/rugby/ (link in bio) 🌱\n\n#veganrugby #rugby #rugbyunion #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 32,
+  "file": "day32.jpg",
+  "sport": "Hiking",
+  "icon": "jacket",
+  "headline": "PUFFER JACKETS ARE OFTEN DOWN",
+  "caption": "Did you know? Many puffer jackets are filled with goose or duck down. Synthetic insulation keeps you warm even when it gets wet.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan hiking kit at vgnathlete.com/hiking/ (link in bio) 🌱\n\n#veganhiking #hiking #outdoors #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 33,
+  "file": "day33.jpg",
+  "sport": "Gym",
+  "icon": "belt",
+  "headline": "LIFTING BELTS ARE OFTEN LEATHER",
+  "caption": "Did you know? Weightlifting belts and gloves have traditionally been made from thick leather. Synthetic and nylon belts give solid support without animal skin.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan gym kit at vgnathlete.com/gym/ (link in bio) 🌱\n\n#vegangym #powerlifting #weightlifting #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 34,
+  "file": "day34.jpg",
+  "sport": "Volleyball",
+  "icon": "netball",
+  "headline": "INDOOR VOLLEYBALLS WERE LEATHER",
+  "caption": "Did you know? Indoor volleyballs were traditionally made from genuine leather panels. Today's top balls use synthetic leather that's softer and more consistent.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan volleyball kit at vgnathlete.com/volleyball/ (link in bio) 🌱\n\n#veganvolleyball #volleyball #beachvolleyball #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 35,
+  "file": "day35.jpg",
+  "sport": "Running",
+  "icon": "socks",
+  "headline": "RUNNING SOCKS ARE OFTEN MERINO",
+  "caption": "Did you know? Many technical running socks are made from merino wool. Synthetic socks wick sweat, dry fast and wear well.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan running kit at vgnathlete.com/running/ (link in bio) 🌱\n\n#veganrunning #running #runnersofinstagram #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 36,
+  "file": "day36.jpg",
+  "sport": "Nutrition",
+  "icon": "gel",
+  "headline": "GELATINE HIDES IN SPORTS FUEL",
+  "caption": "Did you know? Gelatine, made from animal skin and bones, turns up in chews, gummies and capsules. Plenty of gels and chews are vegan, if you check.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan nutrition kit at vgnathlete.com/nutrition/ (link in bio) 🌱\n\n#vegannutrition #plantbasedathlete #endurance #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 37,
+  "file": "day37.jpg",
+  "sport": "Ice Hockey",
+  "icon": "iceskate",
+  "headline": "SKATE BOOTS WERE LEATHER",
+  "caption": "Did you know? Ice skate boots have traditionally been made from cowhide or even kangaroo leather, and glove palms from leather too. Synthetic boots and gloves now lead the market.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan ice hockey kit at vgnathlete.com/ice-hockey/ (link in bio) 🌱\n\n#veganhockey #icehockey #hockey #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 38,
+  "file": "day38.jpg",
+  "sport": "Golf",
+  "icon": "golfbag",
+  "headline": "GOLF BAGS WERE LEATHER",
+  "caption": "Did you know? Classic tour bags have long been made from leather. Modern bags are synthetic, lighter and waterproof.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan golf kit at vgnathlete.com/golf/ (link in bio) 🌱\n\n#vegangolf #golf #golflife #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 39,
+  "file": "day39.jpg",
+  "sport": "Squash",
+  "icon": "racket",
+  "headline": "GUT STRINGS AND LEATHER GRIPS",
+  "caption": "Did you know? Squash rackets have traditionally used natural gut strings, made from cow intestine, and leather grips. Synthetic strings and grips work just as well.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan squash kit at vgnathlete.com/squash/ (link in bio) 🌱\n\n#vegansquash #squash #squashplayer #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 40,
+  "file": "day40.jpg",
+  "sport": "Watersports",
+  "icon": "wax",
+  "headline": "SURF WAX OFTEN CONTAINS BEESWAX",
+  "caption": "Did you know? Plenty of surf waxes are made with beeswax. Plant-based and paraffin waxes give your board the same grip.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan watersports kit at vgnathlete.com/watersports/ (link in bio) 🌱\n\n#vegansurf #surfing #surfer #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ },
+ {
+  "n": 41,
+  "file": "day41.jpg",
+  "sport": "Gym",
+  "icon": "medball",
+  "headline": "MEDICINE BALLS WERE LEATHER",
+  "caption": "Did you know? Traditional medicine balls were made from stitched leather. Rubber and synthetic balls are easier to clean and just as tough.\n\nEvery product on Vegan Athlete is free from animal-derived materials. Find vegan gym kit at vgnathlete.com/gym/ (link in bio) 🌱\n\n#vegangym #gym #fitness #veganathlete #vegansports #crueltyfree #didyouknow #veganuk"
+ }
+]
