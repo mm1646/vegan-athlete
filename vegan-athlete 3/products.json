@@ -3574,19 +3574,6 @@
    "us": 1
   },
   {
-   "id": "amazon-B09Y1C4J1K",
-   "category": "rugby",
-   "name": "Gilbert G-TR4000 Rugby Training Ball",
-   "price": "",
-   "image": "",
-   "brand": "Gilbert",
-   "icon": "rugbyball",
-   "gender": "",
-   "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B09Y1C4J1K?tag=veganathlet01-21&linkCode=ll2",
-   "us": 1
-  },
-  {
    "id": "gilbert-g-tr4000-training-ball",
    "category": "rugby",
    "name": "Gilbert G-TR4000 Training Ball",
@@ -3651,19 +3638,6 @@
    "retailer": "Gilbert Rugby",
    "url": "https://www.awin1.com/cread.php?awinmid=118479&awinaffid=3123983&ued=https%3A%2F%2Fwww.gilbertrugby.com%2Fproducts%2Frebounder-training-ball",
    "icon": "rugbyball"
-  },
-  {
-   "id": "amazon-B06XYPTWW6",
-   "category": "rugby",
-   "name": "Gilbert Reflex Catch Trainer Rugby Ball",
-   "price": "",
-   "image": "",
-   "brand": "Gilbert",
-   "gender": "",
-   "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B06XYPTWW6?tag=veganathlet01-21&linkCode=ll2",
-   "icon": "rugbyball",
-   "us": 1
   },
   {
    "id": "gilbert-reflex-trainer-ball",
@@ -3763,19 +3737,6 @@
    "icon": "rugbytee"
   },
   {
-   "id": "amazon-B0DRG1DG1B",
-   "category": "rugby",
-   "name": "Gilbert Precision 320 Rugby Kicking Tee",
-   "price": "",
-   "image": "",
-   "brand": "Gilbert",
-   "icon": "rugbytee",
-   "gender": "",
-   "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0DRG1DG1B?tag=veganathlet01-21&linkCode=ll2",
-   "us": 1
-  },
-  {
    "id": "gilbert-quicker-kicker-ii-kicking-tee",
    "category": "rugby",
    "name": "Gilbert Quicker Kicker II Kicking Tee",
@@ -3785,19 +3746,6 @@
    "retailer": "Gilbert Rugby",
    "url": "https://www.awin1.com/cread.php?awinmid=118479&awinaffid=3123983&ued=https%3A%2F%2Fwww.gilbertrugby.com%2Fproducts%2Fquicker-kicker-ii-kicking-tee",
    "icon": "rugbytee"
-  },
-  {
-   "id": "amazon-B0F5323B8N",
-   "category": "rugby",
-   "name": "Gilbert Quicker Kicker II Rugby Kicking Tee",
-   "price": "",
-   "image": "",
-   "brand": "Gilbert",
-   "icon": "rugbytee",
-   "gender": "",
-   "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0F5323B8N?tag=veganathlet01-21&linkCode=ll2",
-   "us": 1
   },
   {
    "id": "gilbert-telescopic-kicking-tee",
@@ -4953,19 +4901,6 @@
    "icon": "hockeystick"
   },
   {
-   "id": "amazon-B0FJGCH1PN",
-   "category": "hockey",
-   "name": "Grays AC1000 Dynabow-S Composite Hockey Stick",
-   "price": "",
-   "image": "",
-   "brand": "Grays",
-   "icon": "hockeystick",
-   "gender": "",
-   "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0FJGCH1PN?tag=veganathlet01-21&linkCode=ll2",
-   "us": 1
-  },
-  {
    "id": "grays-ac1000-dynabow-s-composite-hockey-stick",
    "category": "hockey",
    "name": "Grays AC1000 Dynabow-S Composite Hockey Stick",
@@ -5065,19 +5000,6 @@
    "icon": "hockeystick"
   },
   {
-   "id": "amazon-B0FJH2RRYT",
-   "category": "hockey",
-   "name": "Grays AC900 Probow-S Composite Hockey Stick",
-   "price": "",
-   "image": "",
-   "brand": "Grays",
-   "icon": "hockeystick",
-   "gender": "",
-   "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0FJH2RRYT?tag=veganathlet01-21&linkCode=ll2",
-   "us": 1
-  },
-  {
    "id": "grays-ac900-probow-s-composite-hockey-stick",
    "category": "hockey",
    "name": "Grays AC900 Probow-S Composite Hockey Stick",
@@ -5100,19 +5022,6 @@
    "icon": "hockeystick"
   },
   {
-   "id": "amazon-B0DG2ZD744",
-   "category": "hockey",
-   "name": "Grays Aftershock Ultrabow Junior Wooden Hockey Stick",
-   "price": "",
-   "image": "",
-   "brand": "Grays",
-   "icon": "hockeystick",
-   "gender": "",
-   "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0DG2ZD744?tag=veganathlet01-21&linkCode=ll2",
-   "us": 1
-  },
-  {
    "id": "grays-aura-gt-hockey-stick-pink",
    "category": "hockey",
    "name": "Grays Aura GT Hockey Stick",
@@ -5133,32 +5042,6 @@
    "retailer": "Grays Hockey",
    "url": "https://www.awin1.com/cread.php?awinmid=118481&awinaffid=3123983&ued=https%3A%2F%2Fwww.grays-hockey.com%2Fproducts%2Faura-gt-junior-hockey-stick-pink",
    "icon": "hockeystick"
-  },
-  {
-   "id": "amazon-B0H5LL949R",
-   "category": "hockey",
-   "name": "Grays Aura GT Junior Wooden Hockey Stick (Blue)",
-   "price": "",
-   "image": "",
-   "brand": "Grays",
-   "icon": "hockeystick",
-   "gender": "",
-   "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0H5LL949R?tag=veganathlet01-21&linkCode=ll2",
-   "us": 1
-  },
-  {
-   "id": "amazon-B0H5LDWGS8",
-   "category": "hockey",
-   "name": "Grays Aura GT Junior Wooden Hockey Stick (Pink Lilac)",
-   "price": "",
-   "image": "",
-   "brand": "Grays",
-   "icon": "hockeystick",
-   "gender": "",
-   "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0H5LDWGS8?tag=veganathlet01-21&linkCode=ll2",
-   "us": 1
   },
   {
    "id": "grays-db10-composite-hockey-stick-pink",
@@ -5988,19 +5871,6 @@
    "icon": "hockeystick"
   },
   {
-   "id": "amazon-B0FJS5FS3N",
-   "category": "hockey",
-   "name": "Grays GK6K Elite Composite Goalie Hockey Stick",
-   "price": "",
-   "image": "",
-   "brand": "Grays",
-   "icon": "hockeystick",
-   "gender": "",
-   "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0FJS5FS3N?tag=veganathlet01-21&linkCode=ll2",
-   "us": 1
-  },
-  {
    "id": "grays-gk6k-composite-goalie-hockey-stick",
    "category": "hockey",
    "name": "Grays GK6K Elite Composite Goalie Hockey Stick",
@@ -6179,19 +6049,6 @@
    "icon": "hockeyball"
   },
   {
-   "id": "amazon-B09KRZXXZ7",
-   "category": "hockey",
-   "name": "Grays Match Hockey Balls (Box of 6)",
-   "price": "",
-   "image": "",
-   "brand": "Grays",
-   "gender": "",
-   "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B09KRZXXZ7?tag=veganathlet01-21&linkCode=ll2",
-   "icon": "hockeyball",
-   "us": 1
-  },
-  {
    "id": "grays-nebula-ball",
    "category": "hockey",
    "name": "Grays Nebula Ball",
@@ -6280,19 +6137,6 @@
    "retailer": "Grays Hockey",
    "url": "https://www.awin1.com/cread.php?awinmid=118481&awinaffid=3123983&ued=https%3A%2F%2Fwww.grays-hockey.com%2Fproducts%2Fanatomic-pro-glove",
    "icon": "glove"
-  },
-  {
-   "id": "amazon-B0GZ5YGM9F",
-   "category": "hockey",
-   "name": "Grays Anatomic Pro Hockey Glove",
-   "price": "",
-   "image": "",
-   "brand": "Grays",
-   "icon": "glove",
-   "gender": "",
-   "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0GZ5YGM9F?tag=veganathlet01-21&linkCode=ll2",
-   "us": 1
   },
   {
    "id": "grays-apex-full-gloves",
@@ -6403,19 +6247,6 @@
    "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-pro-hockey-shin-pads.html"
   },
   {
-   "id": "amazon-B06WW67GQQ",
-   "category": "hockey",
-   "name": "Grays G600 Hockey Shinguards",
-   "price": "",
-   "image": "",
-   "brand": "Grays",
-   "icon": "shinpad",
-   "gender": "",
-   "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B06WW67GQQ?tag=veganathlet01-21&linkCode=ll2",
-   "us": 1
-  },
-  {
    "id": "grays-g600-shinguard",
    "category": "hockey",
    "name": "Grays G600 Shinguards",
@@ -6436,19 +6267,6 @@
    "retailer": "Grays Hockey",
    "url": "https://www.awin1.com/cread.php?awinmid=118481&awinaffid=3123983&ued=https%3A%2F%2Fwww.grays-hockey.com%2Fproducts%2Fg700-pro-shinguard",
    "icon": "shinpad"
-  },
-  {
-   "id": "amazon-B0FJYD1VRG",
-   "category": "hockey",
-   "name": "Grays G900 Hockey Shinguards",
-   "price": "",
-   "image": "",
-   "brand": "Grays",
-   "icon": "shinpad",
-   "gender": "",
-   "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0FJYD1VRG?tag=veganathlet01-21&linkCode=ll2",
-   "us": 1
   },
   {
    "id": "grays-g900-shinguard",
@@ -7009,19 +6827,6 @@
    "retailer": "Grays Hockey",
    "url": "https://www.awin1.com/cread.php?awinmid=118481&awinaffid=3123983&ued=https%3A%2F%2Fwww.grays-hockey.com%2Fproducts%2Fg200-stick-bag",
    "icon": "stickbag"
-  },
-  {
-   "id": "amazon-B0DB5J8BMS",
-   "category": "hockey",
-   "name": "Grays G50 Hockey Stick Bag",
-   "price": "",
-   "image": "",
-   "brand": "Grays",
-   "icon": "stickbag",
-   "gender": "",
-   "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0DB5J8BMS?tag=veganathlet01-21&linkCode=ll2",
-   "us": 1
   },
   {
    "id": "grays-g50-stick-bag",
