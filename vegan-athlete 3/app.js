@@ -15,7 +15,7 @@ const ICONS = {
   base: '<path d="M12 12h40v26L32 56 12 38z"/>',
   baseball: '<circle cx="32" cy="32" r="24"/><path d="M18 13c6 6 8 13 8 19s-2 13-8 19M46 13c-6 6-8 13-8 19s2 13 8 19"/><path d="M20 20l4-2M22 27l4-1M22 37l4 1M20 44l4 2M44 20l-4-2M42 27l-4-1M42 37l-4 1M44 44l-4 2" stroke-width="2.5"/>',
   bodyboard: '<path d="M14 10c0-4 4-6 8-6h20c4 0 8 2 8 6v38c0 6-6 10-18 10S14 54 14 48z"/><path d="M20 14h24M20 50h24"/><path d="M50 44c6 0 10 4 10 10"/>',
-  surfboard: '<g transform="translate(32 32) rotate(40) scale(0.88) translate(-32 -32)"><path d="M32 -7c5 9 8 23 8 37s-2 25-4 34h-8c-2-9-4-20-4-34s3-28 8-37z"/><path d="M32 0v54"/></g>',
+  surfboard: '<path d="M32 3c6 6 9 18 9 31 0 11-2 20-5 26h-8c-3-6-5-15-5-26 0-13 3-25 9-31z"/><path d="M32 10v44"/>',
   skimboard: '<path d="M8 36c0-6 10-11 24-13s24 1 24 7-10 11-24 13S8 42 8 36z" transform="rotate(-12 32 34)"/><path d="M18 36l28-6" /><path d="M4 54c5-4 9 4 14 0s9 4 14 0 9 4 14 0 9 4 14 0"/><path d="M50 44l4 3M46 47l3 4"/>',
   skiboot: '<path d="M16 4h20l2 24 12 6c6 3 10 6 10 12v4H6V38l6-8z"/><path d="M6 50h54v6H6z"/><path d="M30 12h10M31 22h10M36 32l8 4"/><path d="M40 10v4M41 20v4"/>',
   griptape: '<path d="M20 4h24v56H28l-8-8z"/><path d="M20 52h8v8"/><path d="M28 12h0M36 12h0M28 20h0M36 20h0M28 28h0M36 28h0M28 36h0M36 36h0M28 44h0M36 44h0M36 52h0"/>',
