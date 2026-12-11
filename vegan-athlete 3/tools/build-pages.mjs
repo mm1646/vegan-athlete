@@ -64,6 +64,8 @@ fs.writeFileSync(path.join(root, "index.html"), home);
 // Sitemap: sport pages instead of category.html?c=
 const today = new Date().toISOString().slice(0, 10);
 let sm = read("sitemap.xml").replace(/\s*<url><loc>https:\/\/vgnathlete\.com\/category\.html\?c=[^<]*<\/loc>[^\n]*<\/url>/g, "");
+// Drop existing sport-page entries so re-running the build doesn't duplicate them
+for (const s of listing) sm = sm.split(`\n  <url><loc>${SITE}/${s}/</loc>`).map((part, i) => i ? part.replace(/^[^\n]*<\/url>/, "") : part).join("");
 const add = listing.map(s => `  <url><loc>${SITE}/${s}/</loc><lastmod>${today}</lastmod></url>`).join("\n");
 sm = sm.replace(/(<url><loc>https:\/\/vgnathlete\.com\/<\/loc>[^\n]*<\/url>)/, `$1\n${add}`);
 fs.writeFileSync(path.join(root, "sitemap.xml"), sm);
