@@ -75,6 +75,7 @@ const ICONS = {
   goggles: '<path d="M2 32h7M55 32h7M28 31c2-3 6-3 8 0"/><rect x="9" y="21" width="19" height="21" rx="9"/><rect x="36" y="21" width="19" height="21" rx="9"/>',
   swimcap: '<path d="M8 46c0-18 11-31 24-31s24 13 24 31z"/><path d="M8 46h48M22 20c5 7 7 16 7 26"/>',
   swimsuit: '<path d="M22 6v11c0 5-4 9-4 15v5l9 19h10l9-19v-5c0-6-4-10-4-15V6"/><path d="M22 17c3 5 7 7 10 7s7-2 10-7"/>',
+  wetsuit: '<path d="M27 8l-11 5-4 25h6l3-15v11l2 28h8l1-21 1 21h8l2-28V23l3 15h6l-4-25-11-5c-2 3-8 3-10 0z"/><path d="M32 11v15"/>',
   briefs: '<path d="M8 22h48l-5 13c-7 2-12 8-13 15H26c-1-7-6-13-13-15z"/><path d="M8 28h48"/>',
   kickboard: '<path d="M14 58V22c0-10 8-16 18-16s18 6 18 16v36z"/><rect x="23" y="15" width="18" height="7" rx="3.5"/>',
   pullbuoy: '<rect x="12" y="6" width="40" height="20" rx="10"/><rect x="12" y="38" width="40" height="20" rx="10"/><path d="M26 26v12M38 26v12"/>',
