@@ -265,4 +265,6 @@ header.site .wrap > a.why-link + a.articles-link{margin-left:8px !important}
 /* Static sport pages */
 .cat-intro{max-width:70ch;color:var(--muted);margin:6px 0 0}
 .other-sports{margin:40px 0 8px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.other-sports h2{flex-basis:100%;font-size:1.2rem;margin:0 0 6px}
+.other-sports h2{flex-basis:100%;font-size:1.2rem;margin:0 0 6px;color:var(--lime);font-style:italic;font-stretch:125%;font-weight:900;text-transform:uppercase;letter-spacing:.05em}
+.other-sports a{font-family:"Archivo",system-ui,sans-serif;color:var(--lime);font-style:italic;font-stretch:125%;font-weight:600;text-transform:uppercase;letter-spacing:.05em;font-size:.9rem;text-decoration:none;margin-right:10px}
+.other-sports a:hover,.other-sports a:focus-visible{text-decoration:underline}
