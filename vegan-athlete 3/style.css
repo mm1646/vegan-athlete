@@ -282,3 +282,7 @@ header.site .wrap > a.why-link + a.articles-link{margin-left:8px !important}
 .tile p,.tile span{font-family:"Kode Mono",ui-monospace,monospace}
 .tile p{font-size:.92rem}
 .tile span{font-weight:600;font-size:.8rem}
+.tee-strip-text,.tee-strip-text *{font-family:"Kode Mono",ui-monospace,monospace}
+.other-sports a{font-family:"Kode Mono",ui-monospace,monospace;font-style:normal;font-stretch:100%;font-weight:600}
+.hero h1{font-family:"Kode Mono",ui-monospace,monospace;font-weight:700;font-stretch:100%;letter-spacing:-.02em}
+.hero h1 .line-2{letter-spacing:-.01em}
