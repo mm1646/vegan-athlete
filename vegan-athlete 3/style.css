@@ -284,6 +284,6 @@ header.site .wrap > a.why-link + a.articles-link{margin-left:8px !important}
 .tile span{font-weight:600;font-size:.8rem}
 .tee-strip-text,.tee-strip-text *{font-family:"Kode Mono",ui-monospace,monospace}
 .other-sports a{font-family:"Kode Mono",ui-monospace,monospace;font-style:normal;font-stretch:100%;font-weight:600}
-.hero h1{font-family:"Archivo",system-ui,sans-serif;font-style:italic;font-stretch:125%;font-weight:900;text-transform:uppercase;letter-spacing:.02em}
+.hero h1{font-family:"Archivo",system-ui,sans-serif;font-style:italic;font-stretch:125%;font-weight:900;text-transform:capitalize;letter-spacing:.01em}
 .hero h1 .line-2{letter-spacing:.03em}
 @media (max-width:760px){.hero h1{font-size:min(9vw,3rem)}}
