@@ -283,3 +283,8 @@ header.site .wrap > a.why-link + a.articles-link{margin-left:8px !important}
 .tile span{font-weight:600;font-size:.8rem}
 .tee-strip-text,.tee-strip-text *{font-family:"Kode Mono",ui-monospace,monospace}
 .other-sports a{font-family:"Kode Mono",ui-monospace,monospace;font-style:normal;font-stretch:100%;font-weight:600}
+/* Logo: Kode Mono, stacked */
+.logo{font-family:"Kode Mono",ui-monospace,monospace;font-style:normal;font-stretch:100%;flex-direction:column;align-items:flex-start;line-height:.95;letter-spacing:.02em;font-size:1.25rem}
+.logo-1{font-weight:400}
+.logo-2{font-weight:700;margin-left:0}
+@media (max-width:420px){header.site .logo{font-size:1.05rem}}
