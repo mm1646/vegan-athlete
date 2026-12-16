@@ -306,4 +306,4 @@ html body .merch-promo h2,html body .tile h3{font-family:"Kode Mono",ui-monospac
 .sv-t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 html body .tile h3 .sv,html body .tile h3 .sv-t,html body .tile:hover h3 .sv{font-size:inherit;padding:0;background:none;border-radius:0;color:inherit;font-weight:inherit}
 html body .tile h3 .sv{margin:0 .02em}
-html body .hero h1 .line:not(.line-2)::first-letter{text-transform:uppercase}
+html body .hero h1 .cap{text-transform:uppercase}
