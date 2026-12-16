@@ -321,3 +321,5 @@ html body .article .article-card h2{font-family:"Archivo",system-ui,sans-serif!i
 .brand-where{font-size:.95rem;padding:5px 14px}
 /* Privacy page headings: Archivo heading style */
 html body .article.privacy h1,html body .article.privacy h2{font-family:"Archivo",system-ui,sans-serif!important;font-weight:900!important;font-style:italic!important;font-stretch:125%;text-transform:uppercase;letter-spacing:.04em}
+/* Sport page titles: Archivo heading style */
+html body .page-head h1{font-family:"Archivo",system-ui,sans-serif!important}
