@@ -295,3 +295,5 @@ html body,html body *{font-family:"Kode Mono",ui-monospace,monospace!important}
 .logo .logo-mark{display:block;height:54px;width:auto;color:var(--lime)}
 @media (max-width:520px){.logo .logo-mark{height:44px}}
 @media (max-width:420px){.logo .logo-mark{height:38px}}
+/* Home slogan: original Archivo style */
+html body .hero h1,html body .hero h1 *{font-family:"Archivo",system-ui,sans-serif!important}
