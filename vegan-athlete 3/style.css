@@ -298,9 +298,9 @@ html body,html body *{font-family:"Kode Mono",ui-monospace,monospace!important}
 /* Home slogan: extra-bold lowercase Kode Mono */
 html body .hero h1,html body .hero h1 *{font-family:"Kode Mono",ui-monospace,monospace!important;font-weight:700;font-stretch:100%;text-transform:lowercase;letter-spacing:-.02em;-webkit-text-stroke:.035em currentColor;paint-order:stroke fill}
 /* Our Own Tee + home sport tile names: same font as home slogan */
-html body .merch-promo h2,html body .tile h3{font-family:"Archivo",system-ui,sans-serif!important;font-weight:900;font-style:normal;font-stretch:112%;text-transform:none;letter-spacing:-.02em}
+html body .tile h3{font-family:"Archivo",system-ui,sans-serif!important;font-weight:900;font-style:normal;font-stretch:112%;text-transform:none;letter-spacing:-.02em}
 /* Sport tile names + Our Own Tee: Kode Mono, leaning like the logo, with the sharp V */
-html body .merch-promo h2,html body .tile h3{font-family:"Kode Mono",ui-monospace,monospace!important;font-weight:700;font-style:normal;font-stretch:100%;text-transform:uppercase;letter-spacing:.01em;transform:skewX(-12.4deg);transform-origin:left bottom}
+html body .tile h3{font-family:"Kode Mono",ui-monospace,monospace!important;font-weight:700;font-style:normal;font-stretch:100%;text-transform:uppercase;letter-spacing:.01em;transform:skewX(-12.4deg);transform-origin:left bottom}
 .sv{display:inline-block;position:relative;width:.56em;height:.7em;margin:0 .02em;vertical-align:baseline}
 .sv svg{position:absolute;inset:0;width:100%;height:100%;fill:currentColor}
 .sv-t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -310,3 +310,5 @@ html body .hero h1 .cap{text-transform:uppercase}
 /* Product names and prices: original fonts */
 html body .card h3{font-family:"Archivo",system-ui,sans-serif!important}
 html body .card .price,html body .card .price span{font-family:"Source Sans 3",system-ui,sans-serif!important}
+/* Our Own Tee: original style */
+html body .merch-promo h2{font-family:"Archivo",system-ui,sans-serif!important}
