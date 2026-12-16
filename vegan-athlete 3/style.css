@@ -264,12 +264,16 @@ header.site .wrap > a.why-link + a.articles-link{margin-left:8px !important}
 
 /* Static sport pages */
 .cat-intro{max-width:70ch;color:var(--muted);margin:6px 0 0}
-.page-head p{font-family:"Major Mono Display",ui-monospace,monospace;text-transform:lowercase;font-size:.9rem;line-height:1.8;letter-spacing:0}
+.page-head p{font-family:"Kode Mono",ui-monospace,monospace;font-weight:500;font-size:.92rem;line-height:1.7;letter-spacing:0}
 .other-sports{margin:40px 0 8px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .other-sports h2{flex-basis:100%;font-size:1.2rem;margin:0 0 6px;color:var(--lime);font-style:italic;font-stretch:125%;font-weight:900;text-transform:uppercase;letter-spacing:.05em}
 .other-sports a{font-family:"Archivo",system-ui,sans-serif;color:var(--lime);font-style:italic;font-stretch:125%;font-weight:600;text-transform:uppercase;letter-spacing:.05em;font-size:.9rem;text-decoration:none;margin-right:16px}
 .other-sports a{display:inline-block;transform-origin:center;-webkit-text-stroke:0 var(--lime);transition:transform .35s cubic-bezier(.22,.8,.3,1),-webkit-text-stroke-width .35s ease;will-change:transform}.other-sports a:hover,.other-sports a:focus-visible{transform:scale(1.14);-webkit-text-stroke-width:.6px}@media (prefers-reduced-motion:reduce){.other-sports a{transition:none}}.other-sports a:focus-visible{outline:none}
 
-/* Articles and Why we exist: Major Mono Display (lowercase only, avoids its experimental capitals) */
-.article,.article *{font-family:"Major Mono Display",ui-monospace,monospace!important;text-transform:lowercase!important;font-weight:400!important;font-synthesis:none}
+/* Articles and Why we exist: Kode Mono throughout */
+.article,.article *{font-family:"Kode Mono",ui-monospace,monospace!important}
 .article p,.article li{font-size:.98rem;line-height:1.8;letter-spacing:.01em}
+
+/* Kode Mono on buttons, header nav, merch promo text and footer */
+.btn,header.site .wrap > a:not(.logo),.merch-promo-text p,footer,footer a,footer strong{font-family:"Kode Mono",ui-monospace,monospace}
+.merch-promo-text p{font-weight:500}
