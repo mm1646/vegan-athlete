@@ -277,7 +277,7 @@ header.site .wrap > a.why-link + a.articles-link{margin-left:8px !important}
 /* Kode Mono on buttons, header nav, merch promo text and footer */
 .btn,header.site .wrap > a:not(.logo),.merch-promo-text p,footer,footer a,footer strong{font-family:"Kode Mono",ui-monospace,monospace}
 .merch-promo-text p{font-weight:500}
-.grid .btn,.card .btn{font-size:.84rem;padding:12px 8px;letter-spacing:-.01em}
+.grid .btn,.card .btn{font-size:.93rem;padding:12px 8px;letter-spacing:-.02em}
 .tile p,.tile span{font-family:"Kode Mono",ui-monospace,monospace}
 .tile p{font-size:.92rem}
 .tile span{font-weight:600;font-size:.8rem}
