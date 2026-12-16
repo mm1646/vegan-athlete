@@ -268,7 +268,7 @@ header.site .wrap > a.why-link + a.articles-link{margin-left:8px !important}
 .other-sports{margin:40px 0 8px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .other-sports h2{flex-basis:100%;font-size:1.2rem;margin:0 0 6px;color:var(--lime);font-style:italic;font-stretch:125%;font-weight:900;text-transform:uppercase;letter-spacing:.05em}
 .other-sports a{font-family:"Archivo",system-ui,sans-serif;color:var(--lime);font-style:italic;font-stretch:125%;font-weight:600;text-transform:uppercase;letter-spacing:.05em;font-size:.9rem;text-decoration:none;margin-right:10px}
-.other-sports a{position:relative;padding-left:14px}.other-sports a::before{content:"";position:absolute;left:0;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:50%;background:var(--lime);opacity:0;transform:scale(.3);transition:opacity .15s ease,transform .15s ease}.other-sports a:hover::before,.other-sports a:focus-visible::before{opacity:1;transform:scale(1)}.other-sports a:focus-visible{outline:none}
+.other-sports a{display:inline-block;transform-origin:center;-webkit-text-stroke:0 var(--lime);transition:transform .35s cubic-bezier(.22,.8,.3,1),-webkit-text-stroke-width .35s ease;will-change:transform}.other-sports a:hover,.other-sports a:focus-visible{transform:scale(1.14);-webkit-text-stroke-width:.6px}@media (prefers-reduced-motion:reduce){.other-sports a{transition:none}}.other-sports a:focus-visible{outline:none}
 
 /* Articles and Why we exist: Audiowide throughout */
 .article,.article *{font-family:"Audiowide",system-ui,sans-serif!important;font-weight:400!important;font-synthesis:none}
