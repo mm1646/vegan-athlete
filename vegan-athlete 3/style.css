@@ -307,3 +307,6 @@ html body .merch-promo h2,html body .tile h3{font-family:"Kode Mono",ui-monospac
 html body .tile h3 .sv,html body .tile h3 .sv-t,html body .tile:hover h3 .sv{font-size:inherit;padding:0;background:none;border-radius:0;color:inherit;font-weight:inherit}
 html body .tile h3 .sv{margin:0 .02em}
 html body .hero h1 .cap{text-transform:uppercase}
+/* Product names and prices: original fonts */
+html body .card h3{font-family:"Archivo",system-ui,sans-serif!important}
+html body .card .price,html body .card .price span{font-family:"Source Sans 3",system-ui,sans-serif!important}
