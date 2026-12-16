@@ -295,8 +295,8 @@ html body,html body *{font-family:"Kode Mono",ui-monospace,monospace!important}
 .logo .logo-mark{display:block;height:54px;width:auto;color:var(--lime)}
 @media (max-width:520px){.logo .logo-mark{height:44px}}
 @media (max-width:420px){.logo .logo-mark{height:38px}}
-/* Home slogan: extra-bold lowercase Kode Mono */
-html body .hero h1,html body .hero h1 *{font-family:"Kode Mono",ui-monospace,monospace!important;font-weight:700;font-stretch:100%;text-transform:lowercase;letter-spacing:-.02em;-webkit-text-stroke:.035em currentColor;paint-order:stroke fill}
+/* Home slogan: original Archivo style */
+html body .hero h1,html body .hero h1 *{font-family:"Archivo",system-ui,sans-serif!important}
 /* Our Own Tee + home sport tile names: same font as home slogan */
 /* Sport tile names + Our Own Tee: Kode Mono, leaning like the logo, with the sharp V */
 .sv{display:inline-block;position:relative;width:.56em;height:.7em;margin:0 .02em;vertical-align:baseline}
