@@ -1,4 +1,3 @@
-const sharpV = s => s.replace(/[vV]/g, '<span class="sv"><svg viewBox="0 0 200 230" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,0 50.2,0 100,114.6 149.8,0 200,0 100,230"/></svg><span class="sv-t">V</span></span>');
 const PLACEHOLDER = "data:image/svg+xml;utf8," + encodeURIComponent(
   '<svg xmlns="http://www.w3.org/2000/svg" width="600" height="450"><rect width="100%" height="100%" fill="#e3eaff"/><text x="50%" y="50%" text-anchor="middle" fill="#0a2491" font-family="sans-serif" font-size="28">Image coming soon</text></svg>');
 
@@ -258,7 +257,7 @@ function productCard(p) {
     home.innerHTML = ordered.map(c => {
       const n = data.products.filter(p => p.category === c.slug).length;
       return `<a class="tile" href="/${c.slug}/">
-        <h3>${sharpV(esc(c.name))}</h3><p>${esc(c.blurb)}</p><span>${n ? `${n} product${n === 1 ? "" : "s"}` : "Coming soon"}</span></a>`;
+        <h3>${esc(c.name)}</h3><p>${esc(c.blurb)}</p><span>${n ? `${n} product${n === 1 ? "" : "s"}` : "Coming soon"}</span></a>`;
     }).join("");
   }
   const list = document.getElementById("products");
