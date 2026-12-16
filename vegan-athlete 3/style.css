@@ -289,3 +289,5 @@ header.site .wrap > a.why-link + a.articles-link{margin-left:8px !important}
 .logo-2{font-weight:700;margin-left:.3em}
 @media (max-width:520px){header.site .logo{font-size:1.4rem}}
 @media (max-width:420px){header.site .logo{font-size:1.25rem}}
+/* Whole site in Kode Mono */
+html body,html body *{font-family:"Kode Mono",ui-monospace,monospace!important}
