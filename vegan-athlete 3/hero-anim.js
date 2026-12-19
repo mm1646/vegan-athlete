@@ -109,7 +109,7 @@ function frame(now){var dt=last==null?0:Math.min((now-last)/1000,.05);last=now;c
  var idx=Math.floor(T/SCENE)%scenes.length,t=T%SCENE;
  scenes.forEach(function(s,i){var on=i===idx;var st=state[i];
   if(window.__T!=null){st.p=0;st.ps=0;var n=Math.round(t/.01);for(var j=0;j<n;j++){var r=rate(j*.01);st.p+=s.rate*r*.01*(window.__SPEED||1.7);st.ps+=r*.01*(window.__SPEED||1.7)}}
-  else if(on){var r=rate(t);st.p+=s.rate*r*dt;st.ps+=r*dt}
+  else if(on){var r=rate(t)*(window.__SPEED||1.7);st.p+=s.rate*r*dt;st.ps+=r*dt}
   if(on&&t<.05&&window.__T==null){st.p=0;st.ps=0}
   var op=on?Math.min(1,t/.25,(SCENE-t)/.3):0;s.g.setAttribute("opacity",op.toFixed(2));
   if(!on)return;
