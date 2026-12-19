@@ -323,3 +323,13 @@ html body .article .article-card h2{font-family:"Archivo",system-ui,sans-serif!i
 html body .article.privacy h1,html body .article.privacy h2{font-family:"Archivo",system-ui,sans-serif!important;font-weight:900!important;font-style:italic!important;font-stretch:125%;text-transform:uppercase;letter-spacing:.04em}
 /* Sport page titles: Archivo heading style */
 html body .page-head h1{font-family:"Archivo",system-ui,sans-serif!important}
+
+/* Article titles in the sport-title font (standard for new articles) */
+html body .article h1.sport-title{font-family:"Archivo",system-ui,sans-serif!important;font-style:italic;font-stretch:125%;font-weight:900;text-transform:uppercase;letter-spacing:.04em}
+/* Veganuary banner */
+.vgnuary{display:flex;align-items:center;justify-content:center;gap:14px;background:var(--lime);color:var(--navy);text-decoration:none;padding:13px 20px;font-weight:700;font-size:.98rem;line-height:1.35}
+html body .vgnuary-tag{font-family:"Archivo",sans-serif!important;font-style:italic;font-stretch:125%;font-weight:900;text-transform:uppercase;letter-spacing:.04em;background:var(--navy);color:var(--lime);padding:3px 10px;border-radius:4px;white-space:nowrap}
+.vgnuary-go{font-size:1.2rem;transition:transform .25s}
+.vgnuary:hover .vgnuary-go{transform:translateX(5px)}
+.vgnuary:hover .vgnuary-text{text-decoration:underline}
+@media(max-width:520px){.vgnuary{font-size:.86rem;gap:10px;padding:11px 14px;justify-content:flex-start}}
