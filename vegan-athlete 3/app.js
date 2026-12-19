@@ -188,6 +188,7 @@ const AMAZON = {
   ca: { label: "Canada", flag: "\u{1F1E8}\u{1F1E6}", host: "www.amazon.ca", tag: "vgnathlete-20" }
 };
 /* Canada Associates account vgnathlete-20 (joined Dec 2026). Uses the North American catalogue flag ("us": 1). */
+const CA_ENABLED = false; /* off: ~40% of sampled ASINs missing on amazon.ca */
 const CA_ZONES = /^America\/(Toronto|Montreal|Vancouver|Edmonton|Winnipeg|Halifax|St_Johns|Regina|Moncton|Glace_Bay|Goose_Bay|Whitehorse|Dawson|Dawson_Creek|Fort_Nelson|Creston|Iqaluit|Rankin_Inlet|Resolute|Cambridge_Bay|Inuvik|Swift_Current|Atikokan|Blanc-Sablon|Nipigon|Thunder_Bay|Rainy_River|Pangnirtung|Yellowknife|Coral_Harbour)$/;
 const US_ZONES = /^(America\/(New_York|Chicago|Denver|Phoenix|Los_Angeles|Anchorage|Adak|Boise|Detroit|Juneau|Sitka|Metlakatla|Nome|Yakutat|Menominee|Indiana\/.+|Kentucky\/.+|North_Dakota\/.+)|Pacific\/Honolulu)$/;
 /* US Associates account veganathlet02-20 (joined Dec 2026) */
@@ -195,7 +196,7 @@ const US_ENABLED = true;
 function guessRegion() {
   try {
     const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
-    if (CA_ZONES.test(tz)) return "ca";
+    if (CA_ENABLED && CA_ZONES.test(tz)) return "ca";
     if (US_ENABLED && US_ZONES.test(tz)) return "us";
   } catch (e) {}
   return "uk";
