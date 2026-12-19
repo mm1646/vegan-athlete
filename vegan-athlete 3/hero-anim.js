@@ -101,14 +101,14 @@ var scenes=[];
   drops.forEach(function(e,i){var u=(ps*.45+i/drops.length)%1,src=i%2?[258,SURF]:[56,SURF+4];e.setAttribute("cx",(src[0]-u*(36+i*6)).toFixed(1));e.setAttribute("cy",(src[1]-u*20+u*u*26).toFixed(1));e.setAttribute("opacity",(1-u).toFixed(2))})}});
 })();
 /* ---------- timeline: everything in slow motion ---------- */
-var SCENE=4.6,SLOW=.14;
+var SCENE=(window.__SCENE||4.6),SLOW=.14;
 function ease(x){return x<0?0:x>1?1:x*x*(3-2*x)}
 function rate(t){return 1}
 var state=scenes.map(function(){return{p:0,ps:0}}),last=null,reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches,clock=0;
 function frame(now){var dt=last==null?0:Math.min((now-last)/1000,.05);last=now;clock+=dt;var T=window.__T!=null?window.__T:clock;
  var idx=Math.floor(T/SCENE)%scenes.length,t=T%SCENE;
  scenes.forEach(function(s,i){var on=i===idx;var st=state[i];
-  if(window.__T!=null){st.p=0;st.ps=0;var n=Math.round(t/.01);for(var j=0;j<n;j++){var r=rate(j*.01);st.p+=s.rate*r*.01;st.ps+=r*.01}}
+  if(window.__T!=null){st.p=0;st.ps=0;var n=Math.round(t/.01);for(var j=0;j<n;j++){var r=rate(j*.01);st.p+=s.rate*r*.01*(window.__SPEED||1.7);st.ps+=r*.01*(window.__SPEED||1.7)}}
   else if(on){var r=rate(t);st.p+=s.rate*r*dt;st.ps+=r*dt}
   if(on&&t<.05&&window.__T==null){st.p=0;st.ps=0}
   var op=on?Math.min(1,t/.25,(SCENE-t)/.3):0;s.g.setAttribute("opacity",op.toFixed(2));
