@@ -184,14 +184,20 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt
    everyone else to amazon.co.uk. Only products checked to exist on amazon.com ("us": 1) switch. */
 const AMAZON = {
   uk: { label: "UK", flag: "\u{1F1EC}\u{1F1E7}", host: "www.amazon.co.uk", tag: "veganathlet01-21" },
-  us: { label: "US", flag: "\u{1F1FA}\u{1F1F8}", host: "www.amazon.com",   tag: "veganathlet02-20" }
+  us: { label: "US", flag: "\u{1F1FA}\u{1F1F8}", host: "www.amazon.com",   tag: "veganathlet02-20" },
+  ca: { label: "Canada", flag: "\u{1F1E8}\u{1F1E6}", host: "www.amazon.ca", tag: "vgnathlete-20" }
 };
+/* Canada Associates account vgnathlete-20 (joined Dec 2026). Uses the North American catalogue flag ("us": 1). */
+const CA_ZONES = /^America\/(Toronto|Montreal|Vancouver|Edmonton|Winnipeg|Halifax|St_Johns|Regina|Moncton|Glace_Bay|Goose_Bay|Whitehorse|Dawson|Dawson_Creek|Fort_Nelson|Creston|Iqaluit|Rankin_Inlet|Resolute|Cambridge_Bay|Inuvik|Swift_Current|Atikokan|Blanc-Sablon|Nipigon|Thunder_Bay|Rainy_River|Pangnirtung|Yellowknife|Coral_Harbour)$/;
 const US_ZONES = /^(America\/(New_York|Chicago|Denver|Phoenix|Los_Angeles|Anchorage|Adak|Boise|Detroit|Juneau|Sitka|Metlakatla|Nome|Yakutat|Menominee|Indiana\/.+|Kentucky\/.+|North_Dakota\/.+)|Pacific\/Honolulu)$/;
 /* US Associates account veganathlet02-20 (joined Dec 2026) */
 const US_ENABLED = true;
 function guessRegion() {
-  if (!US_ENABLED) return "uk";
-  try { if (US_ZONES.test(Intl.DateTimeFormat().resolvedOptions().timeZone || "")) return "us"; } catch (e) {}
+  try {
+    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
+    if (CA_ZONES.test(tz)) return "ca";
+    if (US_ENABLED && US_ZONES.test(tz)) return "us";
+  } catch (e) {}
   return "uk";
 }
 let REGION = guessRegion();
