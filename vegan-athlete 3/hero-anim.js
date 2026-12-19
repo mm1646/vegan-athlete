@@ -90,11 +90,11 @@ var scenes=[];
  function arm(S,p){var u=crK(UA,p,360)*Math.PI/180,f=crK(FA,p)*Math.PI/180,E=[S[0]+33*Math.cos(u),S[1]+33*Math.sin(u)],W=[E[0]+31*Math.cos(f),E[1]+31*Math.sin(f)];return[S,E,W,[W[0]+6*Math.cos(f),W[1]+6*Math.sin(f)]]}
  function leg(H,q){var w=2*Math.PI*q,a=Math.PI-.08+.13*Math.sin(w),K=[H[0]+52*Math.cos(a),H[1]+52*Math.sin(a)],b=a-.05-.2*Math.max(0,Math.sin(w+.9)),A=[K[0]+50*Math.cos(b),K[1]+50*Math.sin(b)],c=b+.25;return[H,K,A,[A[0]+15*Math.cos(c),A[1]+15*Math.sin(c)]]}
  function wv(ph){var d="";for(var x=10;x<=292;x+=7){d+=(d?" L":"M")+x+" "+(SURF+3.5*Math.sin(x/22+ph)).toFixed(1)}return d}
- scenes.push({g:g,zoom:zoom,lines:lines,rate:.3,draw:function(p,ps){var roll=2*Math.sin(2*Math.PI*p),H=[132,198+roll*.5],C=[170,196],S=[204,193-roll*.4],Hd=[228,187];
+ scenes.push({g:g,zoom:zoom,lines:lines,rate:.3,draw:function(p,ps){var roll=2*Math.sin(2*Math.PI*p),H=[132,198+roll*.5],C=[170,196],S=[204,193-roll*.4],Hd=[227,194];
   fArm(arm(S,p+.5),[7,5.5,4.5,5]);var lf=leg(H,p*3+.5),ln=leg(H,p*3);fLeg(lf,[10.5,8,5,3.5]);fJam([H,at(H,lf[1],.45)],[12,10.5]);torso([H,C,S],[12,13,12.5]);
   var x=Hd[0],y=Hd[1];head.setAttribute("cx",x);head.setAttribute("cy",y);
   capS.setAttribute("d","M"+(x+12.5)+" "+(y-5.5)+" A14.6 13.2 0 1 0 "+(x-8)+" "+(y+11)+" Q"+(x-1)+" "+(y+2)+" "+(x+3)+" "+(y-3)+" Q"+(x+8)+" "+(y-6.5)+" "+(x+12.5)+" "+(y-5.5)+" Z");
-  strap.setAttribute("d","M"+(x+9)+" "+(y-2)+" Q"+(x-2)+" "+(y-4)+" "+(x-13)+" "+(y+3));lensS.setAttribute("cx",x+10.5);lensS.setAttribute("cy",y-.5);glint.setAttribute("cx",x+11.5);glint.setAttribute("cy",y-1.5);
+  strap.setAttribute("d","M"+(x+9)+" "+(y-2)+" Q"+(x-2)+" "+(y-4)+" "+(x-13)+" "+(y+3));lensS.setAttribute("cx",x+10.5);lensS.setAttribute("cy",y-.5);glint.setAttribute("cx",x+11.5);glint.setAttribute("cy",y-1.5);var hr="rotate(68 "+x+" "+y+")";[head,capS,strap,lensS,glint].forEach(function(e){e.setAttribute("transform",hr)});
   nLeg(ln,[11,8.5,5.5,4]);jam([at(H,C,.25),H,at(H,ln[1],.45)],[12.5,13,11]);nArm(arm(S,p),[7.5,6,5,5.5]);
   var w=wv(ps*1.3);wave.setAttribute("d",w);water.setAttribute("d",w+" L292 300 L10 300 Z");
   drops.forEach(function(e,i){var u=(ps*.45+i/drops.length)%1,src=i%2?[246,SURF]:[52,SURF+4];e.setAttribute("cx",(src[0]-u*(36+i*6)).toFixed(1));e.setAttribute("cy",(src[1]-u*20+u*u*26).toFixed(1));e.setAttribute("opacity",(1-u).toFixed(2))})}});
