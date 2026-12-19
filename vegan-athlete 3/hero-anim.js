@@ -24,12 +24,12 @@ var scenes=[];
 (function(){
  var g=el("g",{}),zoom=el("g",{},g),lines=speed(zoom,[[0,88,112,10,46,26,80],[0,70,152,14,60,30,95],[14,80,192,8,36,24,70]]);
  var fLeg=Body(zoom,FAR,5),fArm=Body(zoom,FAR,4),torso=Body(zoom,LIME,3),neck=Body(zoom,LIME,2),head=el("ellipse",{rx:13,ry:15,fill:LIME},zoom),nLeg=Body(zoom,LIME,5,1),nArm=Body(zoom,LIME,4,1);
- var HIP=[[0,24],[.15,6],[.3,-14],[.42,-24],[.55,-8],[.7,18],[.82,34],[.94,30]],KNEE=[[0,12],[.15,40],[.3,26],[.42,16],[.55,72],[.66,108],[.8,64],[.92,18]],ANK=[[0,-6],[.15,-2],[.3,14],[.42,34],[.6,14],[.85,-4]];
- var LEAN=18,G=262;
+ var HIP=[[0,30],[.15,8],[.3,-20],[.42,-36],[.55,-14],[.7,28],[.82,50],[.94,42]],KNEE=[[0,12],[.15,42],[.3,26],[.42,14],[.55,82],[.66,124],[.8,76],[.92,20]],ANK=[[0,-8],[.15,-2],[.3,16],[.42,40],[.6,16],[.85,-6]];
+ var LEAN=22,G=262;
  function leg(H,p){var h=crK(HIP,p),kn=crK(KNEE,p),an=crK(ANK,p),K=add(H,h,56),A=add(K,h-kn,54),T=add(A,h-kn+90-an,17),C=add(K,h-kn,16);return[H,K,C,A,T]}
- function arm(S,p){var a=.95*crK(HIP,p),E=add(S,a,35),W=add(E,a+82+(a<0?14:0),31);return[S,E,W,add(W,a+82,5)]}
+ function arm(S,p){var a=6+1.4*crK(HIP,p),E=add(S,a,35),W=add(E,a+78+(a<0?18:0),31);return[S,E,W,add(W,a+82,5)]}
  scenes.push({g:g,zoom:zoom,lines:lines,rate:.42,draw:function(p){
-  var H=[132,G-114-4*Math.cos(4*Math.PI*(p-.12))];
+  var H=[128,G-112-6*Math.cos(4*Math.PI*(p-.12))];
   var Lf=leg(H,p+.5),Ln=leg(H,p),C=add(H,180-LEAN,34),S=add(H,180-LEAN,62),N=add(H,180-LEAN,74),Hd=add(H,180-LEAN-4,90);
   fLeg(Lf,[11,8.5,9,5.5,4]);fArm(arm(S,p),[7,5.5,4,4.5]);torso([H,C,S],[12.5,14,12]);neck([S,N],[6,5.5]);
   head.setAttribute("cx",Hd[0].toFixed(1));head.setAttribute("cy",Hd[1].toFixed(1));head.setAttribute("transform","rotate("+LEAN+" "+Hd[0].toFixed(1)+" "+Hd[1].toFixed(1)+")");
