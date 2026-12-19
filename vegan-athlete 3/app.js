@@ -196,7 +196,7 @@ const US_ENABLED = true;
 function guessRegion() {
   try {
     const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
-    if (CA_ENABLED && CA_ZONES.test(tz)) return "ca";
+    if (CA_ZONES.test(tz)) return CA_ENABLED ? "ca" : (US_ENABLED ? "us" : "uk"); /* Canada -> amazon.com until amazon.ca range is verified */
     if (US_ENABLED && US_ZONES.test(tz)) return "us";
   } catch (e) {}
   return "uk";
