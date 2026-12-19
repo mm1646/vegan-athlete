@@ -58,7 +58,7 @@ const pills = data.categories.map(c => `<a class="pill" href="/${c.slug}/">${esc
 home = home.replace(/<nav class="pills" id="sport-buttons"([^>]*)>[\s\S]*?<\/nav>/, `<nav class="pills" id="sport-buttons"$1>${pills}</nav>`);
 const ordered = [...data.categories.filter(c => count(c.slug)), ...data.categories.filter(c => !count(c.slug))];
 const tiles = ordered.map(c => { const n = count(c.slug); return `<a class="tile" href="/${c.slug}/"><h3>${esc(c.name)}</h3><p>${esc(c.blurb)}</p><span>${n ? `${n} product${n === 1 ? "" : "s"}` : "Coming soon"}</span></a>`; }).join("");
-home = home.replace(/<div class="grid" id="categories">[\s\S]*?<\/div><\/main>/, `<div class="grid" id="categories">${tiles}</div></main>`);
+home = home.replace(/<div class="grid" id="categories">[\s\S]*?<\/div>(?=<section class="merch-promo"|<\/main>)/, `<div class="grid" id="categories">${tiles}</div>`);
 fs.writeFileSync(path.join(root, "index.html"), home);
 
 // Sitemap: sport pages instead of category.html?c=

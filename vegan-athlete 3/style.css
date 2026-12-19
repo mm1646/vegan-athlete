@@ -334,3 +334,5 @@ html body .vgnuary-tag{font-family:"Archivo",sans-serif!important;font-style:ita
 .vgnuary:hover .vgnuary-text{text-decoration:underline}
 @media(max-width:520px){.vgnuary{font-size:.86rem;gap:10px;padding:11px 14px;justify-content:flex-start}}
 html body .article h1.sport-title{color:var(--lime)}
+#categories + .merch-promo{margin-top:0;margin-bottom:56px}
+#categories:has(+ .merch-promo){padding-bottom:32px}
