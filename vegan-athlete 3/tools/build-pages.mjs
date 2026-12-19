@@ -10,6 +10,10 @@ import { fileURLToPath } from "node:url";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = f => fs.readFileSync(path.join(root, f), "utf8");
 const data = JSON.parse(read("products.json"));
+// Keep similar products together in every sport (runs on every build)
+import { groupProducts } from "./group-products.mjs";
+data.products = groupProducts(data.products);
+fs.writeFileSync(path.join(root, "products.json"), JSON.stringify(data, null, 1) + "\n");
 
 // Reuse the card markup from app.js (everything before the page script runs)
 const app = read("app.js");
