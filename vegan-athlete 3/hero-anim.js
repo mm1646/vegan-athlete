@@ -43,7 +43,7 @@ var scenes=[];
   var bc=at(H,S,.45);bib.setAttribute("x",(bc[0]-4).toFixed(1));bib.setAttribute("y",(bc[1]-6).toFixed(1));bib.setAttribute("transform","rotate("+LEAN+" "+bc[0].toFixed(1)+" "+bc[1].toFixed(1)+")");neck([S,N],[6,5.5]);
   head.setAttribute("cx",Hd[0].toFixed(1));head.setAttribute("cy",Hd[1].toFixed(1));head.setAttribute("transform","rotate("+LEAN+" "+Hd[0].toFixed(1)+" "+Hd[1].toFixed(1)+")");
   cap.setAttribute("d","M"+(Hd[0]-14).toFixed(1)+" "+(Hd[1]-2).toFixed(1)+" a14 14 0 0 1 28 0 l8 1 q-2 3 -8 3 h-28 z");cap.setAttribute("transform","rotate("+LEAN+" "+Hd[0].toFixed(1)+" "+Hd[1].toFixed(1)+")");
-  pelvis([at(H,S,.1),H],[13.4,12.8]);nLeg(Ln,[11.5,9,9.5,6,4.5]);nShort([H,at(H,Ln[1],.42)],[12.8,11]);nShoe([Ln[3],Ln[4]],[7,6]);nArm(arm(S,p+.5),[7.5,6,4.5,5])}});
+  pelvis([at(H,S,.02),H],[13,12.8]);nLeg(Ln,[11.5,9,9.5,6,4.5]);nShort([H,at(H,Ln[1],.42)],[12.8,11]);nShoe([Ln[3],Ln[4]],[7,6]);nArm(arm(S,p+.5),[7.5,6,4.5,5])}});
 })();
 /* ---------- CYCLE ---------- */
 (function(){
