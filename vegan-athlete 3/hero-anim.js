@@ -115,7 +115,7 @@ function frame(now){var dt=last==null?0:Math.min((now-last)/1000,.05);last=now;c
   if(!on)return;
   var z=1+.06*ease(t/SCENE);s.zoom.setAttribute("transform","translate(150 200) scale("+z.toFixed(4)+") translate(-150 -200)");
   s.draw(st.p,st.ps,t);
-  s.lines.forEach(function(l){l.el.setAttribute("stroke-dashoffset",(-(T*l.v)%l.len).toFixed(1))})});
+  s.lines.forEach(function(l){l.el.setAttribute("stroke-dashoffset",((T*l.v)%l.len).toFixed(1))})});
  if(!reduce&&window.__T==null)requestAnimationFrame(frame)}
 if(reduce){window.__T=1.5;frame(0);window.__T=null}else requestAnimationFrame(frame);
 window.__speedAthlete=frame;
