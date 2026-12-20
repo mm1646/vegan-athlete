@@ -103,7 +103,7 @@ const cleanName = n => n.toLowerCase()
   .replace(/(\s(assorted|colours?|blister|single|pair|unisex|adult|adults|junior|senior|youth|kids|mens|womens|new|pro|plus|v\d+|\d+(\.\d+)?|ii|iii|iv|back zip))+$/, "");
 
 // Display order of the groups on a sport page.
-const ORDER = ["machine","ebike","bike","board","ski","racket","ball","shoe","top","jacket","bottom","socks","headwear","gloves","helmet","protect","eyewear","gear","set","nets","target","training","recovery","kit","bag","grip","electronics","bottle","parts","tools","nutrition","other"];
+const ORDER = ["machine","ebike","bike","board","ski","racket","ball","shoe","top","jacket","bottom","socks","headwear","gloves","helmet","protect","eyewear","gear","set","nets","target","w-dumbbell","w-kettlebell","w-bar","w-plate","w-collar","rack","bench","pullup","bands","rope","boxstep","balance","mat","sandbag","training","recovery","kit","bag","grip","electronics","bottle","parts","tools","nutrition","other"];
 
 const typeOf = name => {
   const n = name.toLowerCase();
@@ -139,7 +139,7 @@ const headType = (c, cat) => {
   }
   return null;
 };
-const typeOfP = p => {
+const typeOfP0 = p => {
   const full = stripBrand(p);
   for (const [t, rx] of SPECIAL) if (rx.test(full)) return SPECIAL_BIKE.test(full) ? "bike" : t;
   let c = cleanName(full);
@@ -150,6 +150,11 @@ const typeOfP = p => {
   if (/\(sizes? \d/.test(full) && ["basketball","football","netball","volleyball","rugby"].includes(cat) && !/shoe|boot|glove|short|shirt/.test(full)) h = "ball";
   if (cat === "nutrition" && h !== "bottle") h = "nutrition";
   if (h === "nutrition" && cat !== "nutrition" && /glue/.test(c)) h = "tools";
+  if (cat === "gym") {
+    if (/stopwatch|timer/.test(c)) h = "electronics";
+    else if (/balance|plyometric|jump box|slider|glider|hula hoop/.test(c)) h = "training";
+    else if (h === "nutrition" || h === "nets") h = "training";
+  }
   if (cat === "recovery" && (h === "training" || h === "ball")) h = "recovery";
   if (cat === "yoga-pilates" && (h === "ball" || h === "tools")) h = "training";
   const f = h;
@@ -174,4 +179,13 @@ export function groupProducts(products) {
   }
   return out;
 }
+const GYM = [["machine",/machine|rower|rowing|air bike|treadmill|cross trainer|exercise bike/],["w-collar",/collar/],["rack",/\brack|\btree\b|\bcage\b|\bstand\b|storage/],["bench",/bench/],["pullup",/doorway|pull ?-?up|chin ?-?up|\bdip\b|\brings?\b|parallette|push ?-?up|handstand|power tower/],["w-dumbbell",/dumbbell/],["w-kettlebell",/kettlebell/],["w-plate",/plate|bumper/],["w-bar",/barbell|\bbar\b|curl bar|body ?bar/],["bands",/\bbands?\b|tube|suspension|strap|loop/],["rope",/rope|skipping/],["boxstep",/plyo|jump box|\bstep\b|stepper|deck|platform/],["balance",/balance|wobble|bosu|slider|glider/],["mat",/\bmat\b|\bmats\b|floor|tile|track|connector/],["sandbag",/sandbag|power bag|bulgarian|weight bag|filler/]];
+const typeOfP = p => {
+  const h = typeOfP0(p);
+  if (p.category === "gym" && (h === "training" || h === "other")) {
+    const c = cleanName(stripBrand(p));
+    for (const [t, rx] of GYM) if (rx.test(c)) return t;
+  }
+  return h;
+};
 export { typeOf, typeOfP };

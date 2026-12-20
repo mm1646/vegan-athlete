@@ -19636,6 +19636,42 @@
    "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Fimpulse-fitness-rt700-treadmill%2F"
   },
   {
+   "id": "nws-power-cage",
+   "category": "gym",
+   "name": "FORZA Power Rack",
+   "price": "£249.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza-power-cage_11.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fpower-cage.html"
+  },
+  {
+   "id": "nws-fury-rowing-machine",
+   "category": "gym",
+   "name": "FORZA FURY Rowing Machine",
+   "price": "£449.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza-rowing-machine_01.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Ffury-rowing-machine.html"
+  },
+  {
+   "id": "nws-forza-air-bike",
+   "category": "gym",
+   "name": "FORZA Air Bike",
+   "price": "£499.99",
+   "image": "https://nwscdn.com/media/catalog/product/m/e/metisairbike-main01-new.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-air-bike.html"
+  },
+  {
+   "id": "nws-ski-exercise-machine",
+   "category": "gym",
+   "name": "FORZA Ski Exercise Machine",
+   "price": "£479.99",
+   "image": "https://nwscdn.com/media/catalog/product/m/e/metisskiexercisemachine-main01_1.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fski-exercise-machine.html"
+  },
+  {
    "id": "amazon-B0DP7R8F5W",
    "category": "gym",
    "name": "Amazon Basics Slam Medicine Ball",
@@ -19664,6 +19700,24 @@
    "image": "https://nwscdn.com/media/catalog/product/cache/hxw/f/o/forza_wall_ball_target_config_main.jpg",
    "retailer": "Net World Sports",
    "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fwall-ball-targets.html"
+  },
+  {
+   "id": "nws-gym-wall-balls",
+   "category": "gym",
+   "name": "FORZA Wall Balls [3kg-15kg]",
+   "price": "From £22.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza_wall_ball_kg_06_1.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fgym-wall-balls.html"
+  },
+  {
+   "id": "nws-metis-medicine-balls",
+   "category": "gym",
+   "name": "FORZA Medicine Balls [1kg-10kg]",
+   "price": "From £11.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza-medicine-ball-8kg.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fmetis-medicine-balls.html"
   },
   {
    "id": "wfl-reebok-5kg-medicine-ball",
@@ -20462,6 +20516,33 @@
    "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fgym-sled-pull-rope.html"
   },
   {
+   "id": "nws-adjustable-weighted-vest",
+   "category": "gym",
+   "name": "FORZA Adjustable Weighted Vest",
+   "price": "£29.99",
+   "image": "https://nwscdn.com/media/catalog/product/w/e/weighted-vest---main.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fadjustable-weighted-vest.html"
+  },
+  {
+   "id": "nws-tactical-weighted-vest",
+   "category": "gym",
+   "name": "FORZA Tactical Weighted Vest",
+   "price": "£59.99",
+   "image": "https://nwscdn.com/media/catalog/product/v/e/vest-image--25.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Ftactical-weighted-vest.html"
+  },
+  {
+   "id": "nws-weighted-vest-plates",
+   "category": "gym",
+   "name": "FORZA Weighted Vest Plates [1.75kg-5.5kg] - Pair",
+   "price": "From £19.99",
+   "image": "https://nwscdn.com/media/catalog/product/t/a/tactical-weighed-vest-singular-weight-main_1.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fweighted-vest-plates.html"
+  },
+  {
    "id": "amazon-B072Z2ZTLJ",
    "category": "gym",
    "name": "Amazon Basics Battle Rope",
@@ -20484,6 +20565,15 @@
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B0CCSWWLDQ?tag=veganathlet01-21&linkCode=ll2",
    "us": 1
+  },
+  {
+   "id": "nws-plastic-skipping-ropes-pack-of-6",
+   "category": "gym",
+   "name": "Plastic Skipping Ropes [Pack of 6]",
+   "price": "From £6.99",
+   "image": "https://nwscdn.com/media/catalog/product/p/l/plastic_skipping_ropes.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fplastic-skipping-ropes-pack-of-6.html"
   },
   {
    "id": "oceanbottle-original-3in1-giftbox",
@@ -20527,33 +20617,59 @@
    "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Fbrute-junior-boxing-starter-kit-1.5ft-3434.html"
   },
   {
-   "id": "johnparrott-3316",
+   "id": "nws-adjustable-dumbbells-set",
    "category": "gym",
-   "name": "Urban Fitness Weighted Hula Hoop",
-   "price": "£30.90",
-   "image": "https://www.johnparrottsports.com/images/products/magnify/ufa260.jpg",
-   "brand": "",
-   "retailer": "John Parrott Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Furban-fitness-weighted-hula-hoop-3316.html"
+   "name": "FORZA Adjustable Dumbbell Set",
+   "price": "£39.99",
+   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/a/d/adjustable-dumbbell---main.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fadjustable-dumbbells-set.html"
   },
   {
-   "id": "johnparrott-3298",
+   "id": "nws-metis-hex-dumbbell-weights",
    "category": "gym",
-   "name": "Evo-X Trampoline With Safety Zip Netted Enclosure",
-   "price": "£132.90",
-   "image": "https://www.johnparrottsports.com/images/products/magnify/evt1006-1.jpg",
-   "brand": "",
-   "retailer": "John Parrott Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Fevo-x-trampoline-with-safety-zip-netted-enclosure-3298.html"
+   "name": "FORZA Hex Dumbbells (Pair)",
+   "price": "From £7.99",
+   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/f/o/forza-hex-dumbbells-main.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fmetis-hex-dumbbell-weights.html"
   },
   {
-   "id": "wfl-york-20kg-kettlebell-set",
+   "id": "nws-neoprene-hex-dumbbells-x2",
    "category": "gym",
-   "name": "York Vinyl Kettlebell Set 2,4,6,8kg",
-   "price": "£29.99",
-   "image": "https://cdn.shopify.com/s/files/1/0023/1319/1470/files/york-20kg-vinyl-kettlebell-set-1.jpg?width=600",
-   "retailer": "Workout For Less",
-   "url": "https://www.awin1.com/cread.php?awinmid=25564&awinaffid=3123983&ued=https%3A%2F%2Fwww.workoutforless.co.uk%2Fproducts%2Fyork-20kg-kettlebell-set"
+   "name": "FORZA Neoprene Hex Dumbbells",
+   "price": "From £3.49",
+   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/f/o/forza-neoprene-hex-dumbell--complete-set_3.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fneoprene-hex-dumbbells-x2.html"
+  },
+  {
+   "id": "johnparrott-3309",
+   "category": "gym",
+   "name": "Urban Fitness 20kg Dumbbell Set",
+   "price": "£80.90",
+   "image": "https://www.johnparrottsports.com/images/products/magnify/ufw060.jpg",
+   "brand": "",
+   "retailer": "John Parrott Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Furban-fitness-20kg-dumbbell-set-3309.html"
+  },
+  {
+   "id": "sportsafe-58973",
+   "category": "gym",
+   "name": "Urban Fitness Hex Dumbbells – 2 Kilograms",
+   "price": "£20.04",
+   "image": "https://sportsafeuk.com/wp-content/uploads/2025/02/HE1869202_1433456-DAV-SPT-P01.jpg",
+   "retailer": "Sportsafe",
+   "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Furban-fitness-hex-dumbbells-2-kilograms%2F"
+  },
+  {
+   "id": "nws-metis-chrome-gym-dumbbells",
+   "category": "gym",
+   "name": "METIS Commercial Chrome Dumbbells",
+   "price": "From £3.99",
+   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/1/0/10kgmain2_3_2.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fmetis-chrome-gym-dumbbells.html"
   },
   {
    "id": "wfl-york-50kg-cast-iron-barbell-dumbbell-weight-set",
@@ -20565,33 +20681,6 @@
    "url": "https://www.awin1.com/cread.php?awinmid=25564&awinaffid=3123983&ued=https%3A%2F%2Fwww.workoutforless.co.uk%2Fproducts%2Fyork-50kg-cast-iron-barbell-dumbbell-weight-set"
   },
   {
-   "id": "wfl-york-barbell-20-52kg-power-band",
-   "category": "gym",
-   "name": "York Barbell 20-52kg Power Band",
-   "price": "£23.99",
-   "image": "https://cdn.shopify.com/s/files/1/0023/1319/1470/files/york-barbell-power-band-black-1.png?width=600",
-   "retailer": "Workout For Less",
-   "url": "https://www.awin1.com/cread.php?awinmid=25564&awinaffid=3123983&ued=https%3A%2F%2Fwww.workoutforless.co.uk%2Fproducts%2Fyork-barbell-20-52kg-power-band"
-  },
-  {
-   "id": "wfl-york-7ft-olympic-barbell-20kg",
-   "category": "gym",
-   "name": "York 7ft Olympic Barbell - 20kg",
-   "price": "£95.99",
-   "image": "https://cdn.shopify.com/s/files/1/0023/1319/1470/products/york-7ft-olympic-barbell.jpg?width=600",
-   "retailer": "Workout For Less",
-   "url": "https://www.awin1.com/cread.php?awinmid=25564&awinaffid=3123983&ued=https%3A%2F%2Fwww.workoutforless.co.uk%2Fproducts%2Fyork-7ft-olympic-barbell-20kg"
-  },
-  {
-   "id": "wfl-york-olympic-rubber-bumper-plate-1-x-20kg",
-   "category": "gym",
-   "name": "York Olympic Rubber Bumper Plate 1 x 20kg",
-   "price": "£49.99",
-   "image": "https://cdn.shopify.com/s/files/1/0023/1319/1470/files/york-20kg-rubber-bumper-plate-blue.jpg?width=600",
-   "retailer": "Workout For Less",
-   "url": "https://www.awin1.com/cread.php?awinmid=25564&awinaffid=3123983&ued=https%3A%2F%2Fwww.workoutforless.co.uk%2Fproducts%2Fyork-olympic-rubber-bumper-plate-1-x-20kg"
-  },
-  {
    "id": "wfl-york-neoprene-hex-dumbbells-2-x-10kg",
    "category": "gym",
    "name": "York Neoprene Hex Dumbbells 2 x 10kg",
@@ -20599,96 +20688,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0023/1319/1470/files/york-10kg-neoprene-hex-dumbbells.jpg?width=600",
    "retailer": "Workout For Less",
    "url": "https://www.awin1.com/cread.php?awinmid=25564&awinaffid=3123983&ued=https%3A%2F%2Fwww.workoutforless.co.uk%2Fproducts%2Fyork-neoprene-hex-dumbbells-2-x-10kg"
-  },
-  {
-   "id": "boogie-1475",
-   "category": "gym",
-   "name": "Boogie Bounce Strength & Tone Resistance Band Set",
-   "price": "£19.99",
-   "image": "https://www.boogiebounce.com/wp-content/uploads/2022/03/Strength-and-tone-all-items.jpg",
-   "retailer": "Boogie Bounce",
-   "url": "https://www.awin1.com/cread.php?awinmid=38676&awinaffid=3123983&ued=https%3A%2F%2Fwww.boogiebounce.com%2Fshop%2Ffitness-equipment%2Fstrength-tone-bands%2F"
-  },
-  {
-   "id": "boogie-1738",
-   "category": "gym",
-   "name": "Boogie Bounce Elite Rebounder Trampoline Bundle",
-   "price": "£124.00",
-   "image": "https://www.boogiebounce.com/wp-content/uploads/2021/07/Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-Yellow-Modern-Zumba-Class-Instagram-Post.png",
-   "retailer": "Boogie Bounce",
-   "url": "https://www.awin1.com/cread.php?awinmid=38676&awinaffid=3123983&ued=https%3A%2F%2Fwww.boogiebounce.com%2Fshop%2Frebounders%2Felite-rebounder-trampoline%2F"
-  },
-  {
-   "id": "boogie-34241",
-   "category": "gym",
-   "name": "Boogie Bounce Studio Rebounder Trampoline Bundle",
-   "price": "£79.00",
-   "image": "https://www.boogiebounce.com/wp-content/uploads/2022/11/Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-Yellow-Modern-Zumba-Class-Instagram-Post-1.png",
-   "retailer": "Boogie Bounce",
-   "url": "https://www.awin1.com/cread.php?awinmid=38676&awinaffid=3123983&ued=https%3A%2F%2Fwww.boogiebounce.com%2Fshop%2Frebounders%2Fstudio-rebounder-bundle%2F"
-  },
-  {
-   "id": "boogie-47945",
-   "category": "gym",
-   "name": "Boogie Bounce Boogie Band Resistance Band",
-   "price": "£7.99",
-   "image": "https://www.boogiebounce.com/wp-content/uploads/2024/12/untitled-1648-Edit-Edit.png",
-   "retailer": "Boogie Bounce",
-   "url": "https://www.awin1.com/cread.php?awinmid=38676&awinaffid=3123983&ued=https%3A%2F%2Fwww.boogiebounce.com%2Fshop%2Ffitness-equipment%2Fboogie-band-single%2F"
-  },
-  {
-   "id": "jtx-resistance-bands",
-   "category": "gym",
-   "name": "JTX Resistance Band Set",
-   "price": "£5",
-   "image": "https://cdn.shopify.com/s/files/1/0981/6863/5724/files/resistance-bands.jpg?width=600",
-   "retailer": "JTX Fitness",
-   "url": "https://www.awin1.com/cread.php?awinmid=5606&awinaffid=3123983&ued=https%3A%2F%2Fwww.jtxfitness.com%2Fproducts%2Fresistance-bands"
-  },
-  {
-   "id": "jtx-power-band",
-   "category": "gym",
-   "name": "JTX Power Band",
-   "price": "£10",
-   "image": "https://cdn.shopify.com/s/files/1/0981/6863/5724/files/power-band.jpg?width=600",
-   "retailer": "JTX Fitness",
-   "url": "https://www.awin1.com/cread.php?awinmid=5606&awinaffid=3123983&ued=https%3A%2F%2Fwww.jtxfitness.com%2Fproducts%2Fpower-band"
-  },
-  {
-   "id": "jtx-adjustable-dumbbell-stand-14kg-adjustable-dumbbells",
-   "category": "gym",
-   "name": "JTX 14.4kg Adjustable Dumbbells with Stand",
-   "price": "£233",
-   "image": "https://cdn.shopify.com/s/files/1/0981/6863/5724/files/14kg-dumbbells-with-stand.png?width=600",
-   "retailer": "JTX Fitness",
-   "url": "https://www.awin1.com/cread.php?awinmid=5606&awinaffid=3123983&ued=https%3A%2F%2Fwww.jtxfitness.com%2Fproducts%2Fjtx-adjustable-dumbbell-stand-14kg-adjustable-dumbbells"
-  },
-  {
-   "id": "jtx-22-5kg-adjustable-dumbbells-with-stand",
-   "category": "gym",
-   "name": "JTX 22.5kg Adjustable Dumbbells with Stand",
-   "price": "£313",
-   "image": "https://cdn.shopify.com/s/files/1/0981/6863/5724/files/22.5kg-dumbbells-with-stand.png?width=600",
-   "retailer": "JTX Fitness",
-   "url": "https://www.awin1.com/cread.php?awinmid=5606&awinaffid=3123983&ued=https%3A%2F%2Fwww.jtxfitness.com%2Fproducts%2Fjtx-22-5kg-adjustable-dumbbells-with-stand"
-  },
-  {
-   "id": "jtx-14kg-adjustable-dumbbells",
-   "category": "gym",
-   "name": "JTX Adjustable Dumbbells 14.4kg (Pair)",
-   "price": "£169",
-   "image": "https://cdn.shopify.com/s/files/1/0981/6863/5724/files/14kg-adjustable-dumbbells-jtx.png?width=600",
-   "retailer": "JTX Fitness",
-   "url": "https://www.awin1.com/cread.php?awinmid=5606&awinaffid=3123983&ued=https%3A%2F%2Fwww.jtxfitness.com%2Fproducts%2Fjtx-14kg-adjustable-dumbbells"
-  },
-  {
-   "id": "jtx-22-5kg-adjustable-dumbbells",
-   "category": "gym",
-   "name": "JTX Adjustable Dumbbells 22.5kg (Pair)",
-   "price": "£254",
-   "image": "https://cdn.shopify.com/s/files/1/0981/6863/5724/files/22.5kg-adjustable-dumbbells-pair.png?width=600",
-   "retailer": "JTX Fitness",
-   "url": "https://www.awin1.com/cread.php?awinmid=5606&awinaffid=3123983&ued=https%3A%2F%2Fwww.jtxfitness.com%2Fproducts%2Fjtx-22-5kg-adjustable-dumbbells"
   },
   {
    "id": "amazon-B0CHYTSFTD",
@@ -22311,6 +22310,24 @@
    "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Ffoam-roller.html"
   },
   {
+   "id": "nws-acupressure-mat",
+   "category": "recovery",
+   "name": "FORZA Acupressure Mat & Pillow",
+   "price": "£8.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza_acupressure_mat_pillow_01.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Facupressure-mat.html"
+  },
+  {
+   "id": "nws-forza-cork-massage-ball",
+   "category": "recovery",
+   "name": "FORZA Cork Massage Ball [5cm]",
+   "price": "From £3.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forzacorkmassageball-main.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-cork-massage-ball.html"
+  },
+  {
    "id": "amazon-B07C45GC2Z",
    "category": "recovery",
    "name": "TriggerPoint GRID Massage Ball (5 inch)",
@@ -22706,32 +22723,6 @@
    "retailer": "Workout For Less",
    "url": "https://www.awin1.com/cread.php?awinmid=25564&awinaffid=3123983&ued=https%3A%2F%2Fwww.workoutforless.co.uk%2Fproducts%2Ffitness-mad-trigger-point-massage-balls-set-of-3",
    "icon": "ball"
-  },
-  {
-   "id": "amazon-B0DCC53QVS",
-   "category": "recovery",
-   "name": "Polar Recovery 2.0 Ice Bath (370L)",
-   "price": "",
-   "image": "",
-   "brand": "Polar Recovery",
-   "icon": "bath",
-   "gender": "",
-   "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0DCC53QVS?tag=veganathlet01-21&linkCode=ll2",
-   "us": 1
-  },
-  {
-   "id": "amazon-B0DCC5R6NG",
-   "category": "recovery",
-   "name": "Polar Recovery Elite Ice Bath (450L)",
-   "price": "",
-   "image": "",
-   "brand": "Polar Recovery",
-   "icon": "bath",
-   "gender": "",
-   "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0DCC5R6NG?tag=veganathlet01-21&linkCode=ll2",
-   "us": 1
   },
   {
    "id": "johnparrott-4311",
@@ -27585,40 +27576,40 @@
    "url": "https://www.awin1.com/cread.php?awinmid=32539&awinaffid=3123983&ued=https%3A%2F%2Fwww.sweatybetty.com%2Fshop%2Fbottoms%2Fleggings%2Ftherma-7-8-walk-leggings-SB04599_AutumnBrown_78Length.html"
   },
   {
-   "id": "jtx-dumbbells",
+   "id": "jtx-adjustable-dumbbell-stand-14kg-adjustable-dumbbells",
    "category": "gym",
-   "name": "JTX Hex Rubber Dumbbells",
-   "price": "From £35",
-   "image": "https://cdn.shopify.com/s/files/1/0981/6863/5724/files/hex-rubber-dumbbell-range.jpg?width=600",
+   "name": "JTX 14.4kg Adjustable Dumbbells with Stand",
+   "price": "£233",
+   "image": "https://cdn.shopify.com/s/files/1/0981/6863/5724/files/14kg-dumbbells-with-stand.png?width=600",
    "retailer": "JTX Fitness",
-   "url": "https://www.awin1.com/cread.php?awinmid=5606&awinaffid=3123983&ued=https%3A%2F%2Fwww.jtxfitness.com%2Fproducts%2Fdumbbells"
+   "url": "https://www.awin1.com/cread.php?awinmid=5606&awinaffid=3123983&ued=https%3A%2F%2Fwww.jtxfitness.com%2Fproducts%2Fjtx-adjustable-dumbbell-stand-14kg-adjustable-dumbbells"
   },
   {
-   "id": "jtx-adjustable-kettlebell",
+   "id": "jtx-22-5kg-adjustable-dumbbells-with-stand",
    "category": "gym",
-   "name": "JTX Adjustable Kettlebell 13.6kg",
-   "price": "£89",
-   "image": "https://cdn.shopify.com/s/files/1/0981/6863/5724/files/jtx-adjustable-kettlebell.png?width=600",
+   "name": "JTX 22.5kg Adjustable Dumbbells with Stand",
+   "price": "£313",
+   "image": "https://cdn.shopify.com/s/files/1/0981/6863/5724/files/22.5kg-dumbbells-with-stand.png?width=600",
    "retailer": "JTX Fitness",
-   "url": "https://www.awin1.com/cread.php?awinmid=5606&awinaffid=3123983&ued=https%3A%2F%2Fwww.jtxfitness.com%2Fproducts%2Fjtx-adjustable-kettlebell"
+   "url": "https://www.awin1.com/cread.php?awinmid=5606&awinaffid=3123983&ued=https%3A%2F%2Fwww.jtxfitness.com%2Fproducts%2Fjtx-22-5kg-adjustable-dumbbells-with-stand"
   },
   {
-   "id": "jtx-floor-mat",
+   "id": "jtx-14kg-adjustable-dumbbells",
    "category": "gym",
-   "name": "JTX Equipment Floor Mats",
-   "price": "From £29",
-   "image": "https://cdn.shopify.com/s/files/1/0981/6863/5724/files/floor-mats-fitness-equipment.jpg?width=600",
+   "name": "JTX Adjustable Dumbbells 14.4kg (Pair)",
+   "price": "£169",
+   "image": "https://cdn.shopify.com/s/files/1/0981/6863/5724/files/14kg-adjustable-dumbbells-jtx.png?width=600",
    "retailer": "JTX Fitness",
-   "url": "https://www.awin1.com/cread.php?awinmid=5606&awinaffid=3123983&ued=https%3A%2F%2Fwww.jtxfitness.com%2Fproducts%2Ffloor-mat"
+   "url": "https://www.awin1.com/cread.php?awinmid=5606&awinaffid=3123983&ued=https%3A%2F%2Fwww.jtxfitness.com%2Fproducts%2Fjtx-14kg-adjustable-dumbbells"
   },
   {
-   "id": "proiron-resistance-band-set-handles",
+   "id": "jtx-22-5kg-adjustable-dumbbells",
    "category": "gym",
-   "name": "PROIRON Resistance Band Set with Handles, Ankle Straps and Door Anchor",
-   "price": "£19.95",
-   "image": "https://www.sportandleisureuk.com/wp-content/uploads/2021/07/products-resistance-band-set-main.png",
-   "retailer": "Sport and Leisure UK",
-   "url": "https://www.awin1.com/cread.php?awinmid=1463&awinaffid=3123983&ued=https%3A%2F%2Fwww.sportandleisureuk.com%2Fproduct%2Fproiron-resistance-band-set-with-handles-ankle-straps-and-door-anchor%2F"
+   "name": "JTX Adjustable Dumbbells 22.5kg (Pair)",
+   "price": "£254",
+   "image": "https://cdn.shopify.com/s/files/1/0981/6863/5724/files/22.5kg-adjustable-dumbbells-pair.png?width=600",
+   "retailer": "JTX Fitness",
+   "url": "https://www.awin1.com/cread.php?awinmid=5606&awinaffid=3123983&ued=https%3A%2F%2Fwww.jtxfitness.com%2Fproducts%2Fjtx-22-5kg-adjustable-dumbbells"
   },
   {
    "id": "salomon-lc2950700",
@@ -28471,31 +28462,13 @@
    "us": 1
   },
   {
-   "id": "proiron-resistance-loop-bands",
+   "id": "jtx-dumbbells",
    "category": "gym",
-   "name": "PROIRON Resistance Loop Band Set – 5 Exercise Bands",
-   "price": "£12.95",
-   "image": "https://www.sportandleisureuk.com/wp-content/uploads/2021/07/products-pro-iron-resistance-bands.png",
-   "retailer": "Sport and Leisure UK",
-   "url": "https://www.awin1.com/cread.php?awinmid=1463&awinaffid=3123983&ued=https%3A%2F%2Fwww.sportandleisureuk.com%2Fproduct%2Fproiron-resistance-loop-band-set-5-exercise-bands%2F"
-  },
-  {
-   "id": "proiron-ab-roller",
-   "category": "gym",
-   "name": "PROIRON Ab Roller Wheel with Free Knee Pad Mat",
-   "price": "£15.95",
-   "image": "https://www.sportandleisureuk.com/wp-content/uploads/2021/07/products-ab-roller-main.png",
-   "retailer": "Sport and Leisure UK",
-   "url": "https://www.awin1.com/cread.php?awinmid=1463&awinaffid=3123983&ued=https%3A%2F%2Fwww.sportandleisureuk.com%2Fproduct%2Fproiron-ab-roller-wheel-with-free-extra-thick-knee-pad-mat%2F"
-  },
-  {
-   "id": "wfl-hxgn-20kg-adjustable-barbell-weight-set",
-   "category": "gym",
-   "name": "HXGN 20kg Adjustable Barbell Weight Set",
-   "price": "£36.99",
-   "image": "https://cdn.shopify.com/s/files/1/0023/1319/1470/files/hxgn-20kg-barbell-set-main_4f92c698-d913-4e08-8ab6-d308d33434c6.jpg?width=600",
-   "retailer": "Workout For Less",
-   "url": "https://www.awin1.com/cread.php?awinmid=25564&awinaffid=3123983&ued=https%3A%2F%2Fwww.workoutforless.co.uk%2Fproducts%2Fhxgn-20kg-adjustable-barbell-weight-set"
+   "name": "JTX Hex Rubber Dumbbells",
+   "price": "From £35",
+   "image": "https://cdn.shopify.com/s/files/1/0981/6863/5724/files/hex-rubber-dumbbell-range.jpg?width=600",
+   "retailer": "JTX Fitness",
+   "url": "https://www.awin1.com/cread.php?awinmid=5606&awinaffid=3123983&ued=https%3A%2F%2Fwww.jtxfitness.com%2Fproducts%2Fdumbbells"
   },
   {
    "id": "wfl-hxgn-20kg-cast-iron-dumbbell-weight-set",
@@ -28505,6 +28478,27 @@
    "image": "https://cdn.shopify.com/s/files/1/0023/1319/1470/files/hxgn-20kg-cast-iron-weight-set-2.jpg?width=600",
    "retailer": "Workout For Less",
    "url": "https://www.awin1.com/cread.php?awinmid=25564&awinaffid=3123983&ued=https%3A%2F%2Fwww.workoutforless.co.uk%2Fproducts%2Fhxgn-20kg-cast-iron-dumbbell-weight-set"
+  },
+  {
+   "id": "wfl-hxgn-pro-hex-dumbbells-2-x-10kg",
+   "category": "gym",
+   "name": "HXGN Pro Hex Dumbbells 2 x 10kg",
+   "price": "£39.99",
+   "image": "https://cdn.shopify.com/s/files/1/0023/1319/1470/files/HXGN-Hex-DB-10kg_2ec261a6-51f1-4552-84ab-371c459671fe.jpg?width=600",
+   "retailer": "Workout For Less",
+   "url": "https://www.awin1.com/cread.php?awinmid=25564&awinaffid=3123983&ued=https%3A%2F%2Fwww.workoutforless.co.uk%2Fproducts%2Fhxgn-pro-hex-dumbbells-2-x-10kg"
+  },
+  {
+   "id": "amazon-B078HDGG7H",
+   "category": "gym",
+   "name": "Bowflex SelectTech 52 Adjustable Dumbbell",
+   "price": "",
+   "image": "",
+   "brand": "Bowflex",
+   "icon": "dumbbell",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B078HDGG7H?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "runnr-no-option-performance-running-cap",
@@ -28517,31 +28511,34 @@
    "icon": "cap"
   },
   {
-   "id": "wfl-hxgn-pro-hex-dumbbells-2-x-10kg",
+   "id": "amazon-B0DST8X519",
    "category": "gym",
-   "name": "HXGN Pro Hex Dumbbells 2 x 10kg",
-   "price": "£39.99",
-   "image": "https://cdn.shopify.com/s/files/1/0023/1319/1470/files/HXGN-Hex-DB-10kg_2ec261a6-51f1-4552-84ab-371c459671fe.jpg?width=600",
-   "retailer": "Workout For Less",
-   "url": "https://www.awin1.com/cread.php?awinmid=25564&awinaffid=3123983&ued=https%3A%2F%2Fwww.workoutforless.co.uk%2Fproducts%2Fhxgn-pro-hex-dumbbells-2-x-10kg"
+   "name": "Chase Fitness Rubber Hex Dumbbells",
+   "price": "",
+   "image": "",
+   "brand": "Chase Fitness",
+   "icon": "dumbbell",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B0DST8X519?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
-   "id": "wfl-hxgn-adjustable-pull-up-bar",
+   "id": "sportsafe-56523",
    "category": "gym",
-   "name": "HXGN Adjustable Pull Up Bar",
-   "price": "£14.99",
-   "image": "https://cdn.shopify.com/s/files/1/0023/1319/1470/products/hxgn-adjustable-pull-up-bar-with-fittings.jpg?width=600",
-   "retailer": "Workout For Less",
-   "url": "https://www.awin1.com/cread.php?awinmid=25564&awinaffid=3123983&ued=https%3A%2F%2Fwww.workoutforless.co.uk%2Fproducts%2Fhxgn-adjustable-pull-up-bar"
+   "name": "Polyurethane Covered Dumbbells",
+   "price": "From £39.60",
+   "image": "https://sportsafeuk.com/wp-content/uploads/2025/02/Polyurethane-Covered-Dumbbells-Main.webp",
+   "retailer": "Sportsafe",
+   "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Fpolyurethane-covered-dumbbells%2F"
   },
   {
-   "id": "nws-adjustable-dumbbells-set",
+   "id": "nws-neoprene-kettlebells",
    "category": "gym",
-   "name": "FORZA Adjustable Dumbbell Set",
-   "price": "£39.99",
-   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/a/d/adjustable-dumbbell---main.jpg",
+   "name": "FORZA Neoprene Kettlebells [4kg-28kg]",
+   "price": "From £7.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza-neoprene-kettlebells_01_4.jpg",
    "retailer": "Net World Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fadjustable-dumbbells-set.html"
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fneoprene-kettlebells.html"
   },
   {
    "id": "amazon-B0G4LWRR8L",
@@ -28568,13 +28565,13 @@
    "url": "https://www.awin1.com/cread.php?awinmid=32539&awinaffid=3123983&ued=https%3A%2F%2Fwww.sweatybetty.com%2Fshop%2Fbottoms%2Fleggings%2Fpower-hike-7-8-leggings-SB10784_Black_78Length.html"
   },
   {
-   "id": "nws-hyrox-mens-weight-set",
+   "id": "nws-metis-pro-cast-iron-kettlebells",
    "category": "gym",
-   "name": "FORZA HYROX Men’s Weight Set",
-   "price": "From £149.99",
-   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/f/o/forza-mens-pro-package-new.jpg",
+   "name": "FORZA Pro Cast Iron Kettlebells [4kg-48kg]",
+   "price": "From £7.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza-pro-cast-iron-kettlebell-family_10.jpg",
    "retailer": "Net World Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fhyrox-mens-weight-set.html"
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fmetis-pro-cast-iron-kettlebells.html"
   },
   {
    "id": "amazon-B08LGY593Z",
@@ -28601,13 +28598,14 @@
    "url": "https://www.awin1.com/cread.php?awinmid=86037&awinaffid=3123983&ued=https%3A%2F%2Fwww.runderwear.co.uk%2Fproducts%2Fperforated-running-cap-black"
   },
   {
-   "id": "nws-hyrox-womens-weight-set",
+   "id": "johnparrott-3920",
    "category": "gym",
-   "name": "FORZA HYROX Women’s Weight Set",
-   "price": "From £119.99",
-   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/f/o/forza-womens-pro-bundle_new.jpg",
-   "retailer": "Net World Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fhyrox-womens-weight-set.html"
+   "name": "Urban Fitness Fabric Kettlebell",
+   "price": "£19.90",
+   "image": "https://www.johnparrottsports.com/images/products/magnify/ufw00401.jpg",
+   "brand": "",
+   "retailer": "John Parrott Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Furban-fitness-fabric-kettlebell-3920.html"
   },
   {
    "id": "runderwear-perforated-running-cap-volt",
@@ -28632,40 +28630,40 @@
    "url": "https://www.awin1.com/cread.php?awinmid=86037&awinaffid=3123983&ued=https%3A%2F%2Fwww.runderwear.co.uk%2Fproducts%2Frunderwear-neckwarmer"
   },
   {
-   "id": "nws-competition-olympic-bumper-plates",
+   "id": "wfl-york-20kg-kettlebell-set",
    "category": "gym",
-   "name": "FORZA Competition Olympic Bumper Plates",
-   "price": "From £49.99",
-   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/2/5/25kg_red_01.jpg",
-   "retailer": "Net World Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fcompetition-olympic-bumper-plates.html"
+   "name": "York Vinyl Kettlebell Set 2,4,6,8kg",
+   "price": "£29.99",
+   "image": "https://cdn.shopify.com/s/files/1/0023/1319/1470/files/york-20kg-vinyl-kettlebell-set-1.jpg?width=600",
+   "retailer": "Workout For Less",
+   "url": "https://www.awin1.com/cread.php?awinmid=25564&awinaffid=3123983&ued=https%3A%2F%2Fwww.workoutforless.co.uk%2Fproducts%2Fyork-20kg-kettlebell-set"
   },
   {
-   "id": "nws-metis-hex-dumbbell-weights",
+   "id": "jtx-adjustable-kettlebell",
    "category": "gym",
-   "name": "FORZA Hex Dumbbells (Pair)",
-   "price": "From £7.99",
-   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/f/o/forza-hex-dumbbells-main.jpg",
-   "retailer": "Net World Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fmetis-hex-dumbbell-weights.html"
+   "name": "JTX Adjustable Kettlebell 13.6kg",
+   "price": "£89",
+   "image": "https://cdn.shopify.com/s/files/1/0981/6863/5724/files/jtx-adjustable-kettlebell.png?width=600",
+   "retailer": "JTX Fitness",
+   "url": "https://www.awin1.com/cread.php?awinmid=5606&awinaffid=3123983&ued=https%3A%2F%2Fwww.jtxfitness.com%2Fproducts%2Fjtx-adjustable-kettlebell"
   },
   {
-   "id": "nws-neoprene-hex-dumbbells-x2",
+   "id": "ironman-kettlebell-set-4-6-8",
    "category": "gym",
-   "name": "FORZA Neoprene Hex Dumbbells",
-   "price": "From £3.49",
-   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/f/o/forza-neoprene-hex-dumbell--complete-set_3.jpg",
-   "retailer": "Net World Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fneoprene-hex-dumbbells-x2.html"
+   "name": "Ironman Cast Iron Coated Kettlebell Set (4kg, 6kg, 8kg)",
+   "price": "£49.95",
+   "image": "https://www.sportandleisureuk.com/wp-content/uploads/2026/01/products-4-6-8kg-set.jpg",
+   "retailer": "Sport and Leisure UK",
+   "url": "https://www.awin1.com/cread.php?awinmid=1463&awinaffid=3123983&ued=https%3A%2F%2Fwww.sportandleisureuk.com%2Fproduct%2Fironman-cast-iron-coated-kettlebell-set-4kg-6kg-8kg%2F"
   },
   {
-   "id": "nws-competition-weight-sled",
+   "id": "ironman-kettlebell-set-8-10-12",
    "category": "gym",
-   "name": "FORZA Competition Weight Sled",
-   "price": "From £169.99",
-   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/w/e/weighted-sled-and-attachments-main.jpg",
-   "retailer": "Net World Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fcompetition-weight-sled.html"
+   "name": "Ironman Cast Iron Coated Kettlebell Set (8kg, 10kg, 12kg)",
+   "price": "£69.95",
+   "image": "https://www.sportandleisureuk.com/wp-content/uploads/2026/01/products-8-10-12kg.jpg",
+   "retailer": "Sport and Leisure UK",
+   "url": "https://www.awin1.com/cread.php?awinmid=1463&awinaffid=3123983&ued=https%3A%2F%2Fwww.sportandleisureuk.com%2Fproduct%2Fironman-cast-iron-coated-kettlebell-set-8kg-10kg-12kg%2F"
   },
   {
    "id": "runderwear-teal-neck-warmer",
@@ -28690,13 +28688,13 @@
    "url": "https://www.awin1.com/cread.php?awinmid=32539&awinaffid=3123983&ued=https%3A%2F%2Fwww.sweatybetty.com%2Fsale%2Fsale-accessories%2Fsale-hats-headbands%2Fswiftie-pace-cap-SB9705_DesertBeigeReflective.html"
   },
   {
-   "id": "nws-50cm-gym-flooring-tiles",
+   "id": "ironman-30kg-kettlebell",
    "category": "gym",
-   "name": "FORZA Rubber Gym Flooring Mats (Pack of 4)",
-   "price": "From £16.99",
-   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/f/o/forza-rubber-gym-flooring-mats-main.jpg",
-   "retailer": "Net World Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2F50cm-gym-flooring-tiles.html"
+   "name": "Ironman 30kg Cast Iron Coated Kettlebell",
+   "price": "From £79.95",
+   "image": "https://www.sportandleisureuk.com/wp-content/uploads/2026/07/products-30kg-_1_.jpg",
+   "retailer": "Sport and Leisure UK",
+   "url": "https://www.awin1.com/cread.php?awinmid=1463&awinaffid=3123983&ued=https%3A%2F%2Fwww.sportandleisureuk.com%2Fproduct%2Fironman-30kg-cast-iron-coated-kettlebell%2F"
   },
   {
    "id": "amazon-B0FHKMLHHK",
@@ -28788,22 +28786,22 @@
    "url": "https://www.awin1.com/cread.php?awinmid=86037&awinaffid=3123983&ued=https%3A%2F%2Fwww.runderwear.co.uk%2Fproducts%2Frun-gloves-black"
   },
   {
-   "id": "nws-forza-strongman-sandbags",
+   "id": "wfl-adidas-12kg-cast-iron-kettlebell",
    "category": "gym",
-   "name": "FORZA Strongman Sandbags",
-   "price": "From £19.99",
-   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/f/o/forza-strongman-sandbag-kg_main-new.jpg",
-   "retailer": "Net World Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-strongman-sandbags.html"
+   "name": "Adidas 12kg Cast Iron Kettlebell",
+   "price": "£49.99",
+   "image": "https://cdn.shopify.com/s/files/1/0023/1319/1470/files/adidas-12kg-kettlebell-vector.jpg?width=600",
+   "retailer": "Workout For Less",
+   "url": "https://www.awin1.com/cread.php?awinmid=25564&awinaffid=3123983&ued=https%3A%2F%2Fwww.workoutforless.co.uk%2Fproducts%2Fadidas-12kg-cast-iron-kettlebell"
   },
   {
-   "id": "nws-metis-dumbbell-rack-sets-3-tier",
+   "id": "sportsafe-92456",
    "category": "gym",
-   "name": "METIS Dumbbell Rack Sets (3 Tier)",
-   "price": "From £109.99",
-   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/f/o/forza-hex-dumbbells-rack-option_01_4.jpg",
-   "retailer": "Net World Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fmetis-dumbbell-rack-sets-3-tier.html"
+   "name": "Origin Rubber Kettlebell",
+   "price": "From £18.44",
+   "image": "https://sportsafeuk.com/wp-content/uploads/2026/09/OriginKettlebells-RubberKettlebell4_14650f0c-8e57-4f1c-acc4-5d0843fded5f.webp",
+   "retailer": "Sportsafe",
+   "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Forigin-rubber-kettlebell%2F"
   },
   {
    "id": "salomon-lc2464300",
@@ -28828,49 +28826,49 @@
    "url": "https://www.awin1.com/cread.php?awinmid=86257&awinaffid=3123983&ued=https%3A%2F%2Fwww.salomon.com%2Fen-gb%2Fproduct%2Factive-skin-8-lc12604%2FLC2862500"
   },
   {
-   "id": "nws-metis-chrome-gym-dumbbells",
+   "id": "sportsafe-56616",
    "category": "gym",
-   "name": "METIS Commercial Chrome Dumbbells",
-   "price": "From £3.99",
-   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/1/0/10kgmain2_3_2.jpg",
+   "name": "Neoprene Covered Kettlebell",
+   "price": "From £30.12",
+   "image": "https://sportsafeuk.com/wp-content/uploads/2025/02/Neoprene-Covered-Kettlebell-Main.webp",
+   "retailer": "Sportsafe",
+   "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Fneoprene-covered-kettlebell%2F"
+  },
+  {
+   "id": "nws-forza-swiss-bar",
+   "category": "gym",
+   "name": "FORZA Olympic Swiss Bar [25kg]",
+   "price": "From £89.99",
+   "image": "https://nwscdn.com/media/catalog/product/s/w/swissbar-loaded.jpg",
    "retailer": "Net World Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fmetis-chrome-gym-dumbbells.html"
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-swiss-bar.html"
   },
   {
-   "id": "ironman-kettlebell-set-4-6-8",
+   "id": "nws-metis-olympic-hex-bar",
    "category": "gym",
-   "name": "Ironman Cast Iron Coated Kettlebell Set (4kg, 6kg, 8kg)",
-   "price": "£49.95",
-   "image": "https://www.sportandleisureuk.com/wp-content/uploads/2026/01/products-4-6-8kg-set.jpg",
-   "retailer": "Sport and Leisure UK",
-   "url": "https://www.awin1.com/cread.php?awinmid=1463&awinaffid=3123983&ued=https%3A%2F%2Fwww.sportandleisureuk.com%2Fproduct%2Fironman-cast-iron-coated-kettlebell-set-4kg-6kg-8kg%2F"
+   "name": "FORZA Olympic Hex Bar [25kg]",
+   "price": "From £119.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza-olymic-hex-bar_01.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fmetis-olympic-hex-bar.html"
   },
   {
-   "id": "ironman-kettlebell-set-8-10-12",
+   "id": "nws-forza-olympic-tricep-bar-9kg",
    "category": "gym",
-   "name": "Ironman Cast Iron Coated Kettlebell Set (8kg, 10kg, 12kg)",
-   "price": "£69.95",
-   "image": "https://www.sportandleisureuk.com/wp-content/uploads/2026/01/products-8-10-12kg.jpg",
-   "retailer": "Sport and Leisure UK",
-   "url": "https://www.awin1.com/cread.php?awinmid=1463&awinaffid=3123983&ued=https%3A%2F%2Fwww.sportandleisureuk.com%2Fproduct%2Fironman-cast-iron-coated-kettlebell-set-8kg-10kg-12kg%2F"
+   "name": "FORZA Olympic Tricep Bar [9kg]",
+   "price": "From £39.99",
+   "image": "https://nwscdn.com/media/catalog/product/t/r/tricepbar-main-loaded_1.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-olympic-tricep-bar-9kg.html"
   },
   {
-   "id": "ironman-100kg-bumper-set",
+   "id": "nws-metis-aerobic-weight-bar-2kg-10kg",
    "category": "gym",
-   "name": "Ironman 100kg Olympic Bumper Weight Set with 7ft Olympic Bar",
-   "price": "£229.95",
-   "image": "https://www.sportandleisureuk.com/wp-content/uploads/2023/02/products-100kg_2_1.jpg",
-   "retailer": "Sport and Leisure UK",
-   "url": "https://www.awin1.com/cread.php?awinmid=1463&awinaffid=3123983&ued=https%3A%2F%2Fwww.sportandleisureuk.com%2Fproduct%2Fironman-100kg-olympic-bumper-weight-set-with-72-olympic-weight-bar%2F"
-  },
-  {
-   "id": "ironman-30kg-kettlebell",
-   "category": "gym",
-   "name": "Ironman 30kg Cast Iron Coated Kettlebell",
-   "price": "From £79.95",
-   "image": "https://www.sportandleisureuk.com/wp-content/uploads/2026/07/products-30kg-_1_.jpg",
-   "retailer": "Sport and Leisure UK",
-   "url": "https://www.awin1.com/cread.php?awinmid=1463&awinaffid=3123983&ued=https%3A%2F%2Fwww.sportandleisureuk.com%2Fproduct%2Fironman-30kg-cast-iron-coated-kettlebell%2F"
+   "name": "FORZA Aerobic Weight Bar [2kg-10kg]",
+   "price": "From £18.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/a/family---body-bars.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fmetis-aerobic-weight-bar-2kg-10kg.html"
   },
   {
    "id": "sweatybetty-all-day-cropped-wrap-tank-sb10307",
@@ -28896,13 +28894,13 @@
    "us": 1
   },
   {
-   "id": "ironman-three-tier-kettlebell-rack",
+   "id": "nws-metis-15kg-olympic-barbell",
    "category": "gym",
-   "name": "IronMan Three-Tier Kettlebell Storage Rack",
-   "price": "£89.95",
-   "image": "https://www.sportandleisureuk.com/wp-content/uploads/2025/12/products-ow2657.-1.jpg",
-   "retailer": "Sport and Leisure UK",
-   "url": "https://www.awin1.com/cread.php?awinmid=1463&awinaffid=3123983&ued=https%3A%2F%2Fwww.sportandleisureuk.com%2Fproduct%2Fironman-three-tier-kettlebell-storage-rack%2F"
+   "name": "METIS 15kg Olympic Barbell [6ft] - 220kg Load Capacity",
+   "price": "From £106.99",
+   "image": "https://nwscdn.com/media/catalog/product/s/m/smlmain1_8.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fmetis-15kg-olympic-barbell.html"
   },
   {
    "id": "nws-forza-cork-recovery-bundle",
@@ -28948,13 +28946,13 @@
    "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-running-vest.html"
   },
   {
-   "id": "ironman-two-tier-kettlebell-rack",
+   "id": "nws-metis-ez-curl-bar",
    "category": "gym",
-   "name": "IronMan Two-Tier Kettlebell Storage Rack",
-   "price": "£99.95",
-   "image": "https://www.sportandleisureuk.com/wp-content/uploads/2025/12/products-ow2656-2.jpg",
-   "retailer": "Sport and Leisure UK",
-   "url": "https://www.awin1.com/cread.php?awinmid=1463&awinaffid=3123983&ued=https%3A%2F%2Fwww.sportandleisureuk.com%2Fproduct%2Fironman-two-tier-kettlebell-storage-rack%2F"
+   "name": "METIS EZ Curl Bar [9kg] - 180kg Load Capacity",
+   "price": "From £22.99",
+   "image": "https://nwscdn.com/media/catalog/product/m/a/main2_5_22.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fmetis-ez-curl-bar.html"
   },
   {
    "id": "nws-forza-running-belt",
@@ -28966,14 +28964,13 @@
    "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-running-belt.html"
   },
   {
-   "id": "johnparrott-3309",
+   "id": "wfl-york-barbell-20-52kg-power-band",
    "category": "gym",
-   "name": "Urban Fitness 20kg Dumbbell Set",
-   "price": "£80.90",
-   "image": "https://www.johnparrottsports.com/images/products/magnify/ufw060.jpg",
-   "brand": "",
-   "retailer": "John Parrott Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Furban-fitness-20kg-dumbbell-set-3309.html"
+   "name": "York Barbell 20-52kg Power Band",
+   "price": "£23.99",
+   "image": "https://cdn.shopify.com/s/files/1/0023/1319/1470/files/york-barbell-power-band-black-1.png?width=600",
+   "retailer": "Workout For Less",
+   "url": "https://www.awin1.com/cread.php?awinmid=25564&awinaffid=3123983&ued=https%3A%2F%2Fwww.workoutforless.co.uk%2Fproducts%2Fyork-barbell-20-52kg-power-band"
   },
   {
    "id": "sweatybetty-therma-wide-leg-walk-trouser-sb04633",
@@ -28998,23 +28995,22 @@
    "url": "https://www.awin1.com/cread.php?awinmid=32539&awinaffid=3123983&ued=https%3A%2F%2Fwww.sweatybetty.com%2Fsale%2Fsale-bottoms%2Fsale-pants%2Fperformance-trek-pant-SB04630_MalbecRed.html"
   },
   {
-   "id": "sportsafe-58973",
+   "id": "wfl-york-7ft-olympic-barbell-20kg",
    "category": "gym",
-   "name": "Urban Fitness Hex Dumbbells – 2 Kilograms",
-   "price": "£20.04",
-   "image": "https://sportsafeuk.com/wp-content/uploads/2025/02/HE1869202_1433456-DAV-SPT-P01.jpg",
-   "retailer": "Sportsafe",
-   "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Furban-fitness-hex-dumbbells-2-kilograms%2F"
+   "name": "York 7ft Olympic Barbell - 20kg",
+   "price": "£95.99",
+   "image": "https://cdn.shopify.com/s/files/1/0023/1319/1470/products/york-7ft-olympic-barbell.jpg?width=600",
+   "retailer": "Workout For Less",
+   "url": "https://www.awin1.com/cread.php?awinmid=25564&awinaffid=3123983&ued=https%3A%2F%2Fwww.workoutforless.co.uk%2Fproducts%2Fyork-7ft-olympic-barbell-20kg"
   },
   {
-   "id": "johnparrott-3267",
+   "id": "wfl-hxgn-20kg-adjustable-barbell-weight-set",
    "category": "gym",
-   "name": "Urban Fitness 4mm Yoga Mat (Pink)",
-   "price": "£24.90",
-   "image": "https://www.johnparrottsports.com/images/products/magnify/ufm100i-pink.jpg",
-   "brand": "",
-   "retailer": "John Parrott Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Furban-fitness-4mm-yoga-mat-pink-3267.html"
+   "name": "HXGN 20kg Adjustable Barbell Weight Set",
+   "price": "£36.99",
+   "image": "https://cdn.shopify.com/s/files/1/0023/1319/1470/files/hxgn-20kg-barbell-set-main_4f92c698-d913-4e08-8ab6-d308d33434c6.jpg?width=600",
+   "retailer": "Workout For Less",
+   "url": "https://www.awin1.com/cread.php?awinmid=25564&awinaffid=3123983&ued=https%3A%2F%2Fwww.workoutforless.co.uk%2Fproducts%2Fhxgn-20kg-adjustable-barbell-weight-set"
   },
   {
    "id": "sweatybetty-explore-more-adjustable-cuff-wide-leg-trouser-sb04728",
@@ -29037,14 +29033,13 @@
    "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-running-armband.html"
   },
   {
-   "id": "johnparrott-3266",
+   "id": "sportsafe-92904",
    "category": "gym",
-   "name": "Urban Fitness 4mm Yoga Mat (Blue)",
-   "price": "£24.90",
-   "image": "https://www.johnparrottsports.com/images/products/magnify/ufm100r-blue.jpg",
-   "brand": "",
-   "retailer": "John Parrott Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Furban-fitness-4mm-yoga-mat-blue-3266.html"
+   "name": "Origin 15kg Olympic Barbell",
+   "price": "£166.14",
+   "image": "https://sportsafeuk.com/wp-content/uploads/2026/09/OF-WLB15-V2-1.webp",
+   "retailer": "Sportsafe",
+   "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Forigin-15kg-olympic-barbell%2F"
   },
   {
    "id": "amazon-B00JF9DWWU",
@@ -29059,34 +29054,34 @@
    "us": 1
   },
   {
-   "id": "johnparrott-3275",
+   "id": "sportsafe-92955",
    "category": "gym",
-   "name": "Urban Fitness Resistance Band Loop (Set of 5) 10 Inch",
-   "price": "£19.90",
-   "image": "https://www.johnparrottsports.com/images/products/magnify/ufa195.jpg",
-   "brand": "",
-   "retailer": "John Parrott Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Furban-fitness-resistance-band-loop-set-of-5-10-inch-3275.html"
+   "name": "Origin 25kg Trap Bar",
+   "price": "£129.23",
+   "image": "https://sportsafeuk.com/wp-content/uploads/2026/09/OF-WLB-HT-25-V2-1.webp",
+   "retailer": "Sportsafe",
+   "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Forigin-25kg-trap-bar%2F"
   },
   {
-   "id": "johnparrott-3310",
+   "id": "sportsafe-92912",
    "category": "gym",
-   "name": "Urban Fitness Adjustable Aerobic Step",
-   "price": "£45.90",
-   "image": "https://www.johnparrottsports.com/images/products/magnify/ufa248.jpg",
-   "brand": "",
-   "retailer": "John Parrott Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Furban-fitness-adjustable-aerobic-step-3310.html"
+   "name": "Origin EZ Curl Bar",
+   "price": "£92.30",
+   "image": "https://sportsafeuk.com/wp-content/uploads/2026/09/OF-EZCB-10-V2-1.webp",
+   "retailer": "Sportsafe",
+   "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Forigin-ez-curl-bar%2F"
   },
   {
-   "id": "johnparrott-3920",
+   "id": "amazon-B0CZR6SKQT",
    "category": "gym",
-   "name": "Urban Fitness Fabric Kettlebell",
-   "price": "£19.90",
-   "image": "https://www.johnparrottsports.com/images/products/magnify/ufw00401.jpg",
-   "brand": "",
-   "retailer": "John Parrott Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Furban-fitness-fabric-kettlebell-3920.html"
+   "name": "PhysKcal 7ft Olympic Barbell 20kg",
+   "price": "",
+   "image": "",
+   "brand": "PhysKcal",
+   "icon": "barbell",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B0CZR6SKQT?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
   },
   {
    "id": "amazon-B07H4K2QPP",
@@ -29101,24 +29096,22 @@
    "us": 1
   },
   {
-   "id": "johnparrott-4207",
+   "id": "nws-competition-olympic-bumper-plates",
    "category": "gym",
-   "name": "Urban Fitness Multi-Functional Pilates Reformer Board",
-   "price": "£55.90",
-   "image": "https://www.johnparrottsports.com/images/products/magnify/ufa24901.jpg",
-   "brand": "",
-   "retailer": "John Parrott Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Furban-fitness-multi-functional-pilates-reformer-board-4207.html"
+   "name": "FORZA Competition Olympic Bumper Plates",
+   "price": "From £49.99",
+   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/2/5/25kg_red_01.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fcompetition-olympic-bumper-plates.html"
   },
   {
-   "id": "johnparrott-3315",
+   "id": "nws-metis-pu-pro-olympic-weight-plates",
    "category": "gym",
-   "name": "Urban Fitness Deep Massage Roller",
-   "price": "£27.90",
-   "image": "https://www.johnparrottsports.com/images/products/magnify/ufa030.jpg",
-   "brand": "",
-   "retailer": "John Parrott Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Furban-fitness-deep-massage-roller-3315.html"
+   "name": "FORZA PU Pro Olympic Weight Plates [1.25kg-25kg]",
+   "price": "From £6.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza-pu-pro-weights_10.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fmetis-pu-pro-olympic-weight-plates.html"
   },
   {
    "id": "amazon-B0CT3SGHXL",
@@ -29144,14 +29137,13 @@
    "url": "https://www.awin1.com/cread.php?awinmid=32539&awinaffid=3123983&ued=https%3A%2F%2Fwww.sweatybetty.com%2Fsale%2Fsale-bottoms%2Fsale-pants%2Fcargo-straight-leg-trouser-SB10862_EspressoBrown.html"
   },
   {
-   "id": "johnparrott-3314",
+   "id": "nws-pu-pro-fractional-weight-plates",
    "category": "gym",
-   "name": "Urban Fitness Chin Up Bar",
-   "price": "£30.90",
-   "image": "https://www.johnparrottsports.com/images/products/magnify/ufb107.jpg",
-   "brand": "",
-   "retailer": "John Parrott Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Furban-fitness-chin-up-bar-3314.html"
+   "name": "FORZA PU Pro Fractional Weight Plates [1.25kg-2.5kg]",
+   "price": "From £6.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza-pu-pro-weights-1.25kg_6.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fpu-pro-fractional-weight-plates.html"
   },
   {
    "id": "amazon-B002VYB4QC",
@@ -29178,13 +29170,13 @@
    "us": 1
   },
   {
-   "id": "wfl-adidas-12kg-cast-iron-kettlebell",
+   "id": "wfl-york-olympic-rubber-bumper-plate-1-x-20kg",
    "category": "gym",
-   "name": "Adidas 12kg Cast Iron Kettlebell",
+   "name": "York Olympic Rubber Bumper Plate 1 x 20kg",
    "price": "£49.99",
-   "image": "https://cdn.shopify.com/s/files/1/0023/1319/1470/files/adidas-12kg-kettlebell-vector.jpg?width=600",
+   "image": "https://cdn.shopify.com/s/files/1/0023/1319/1470/files/york-20kg-rubber-bumper-plate-blue.jpg?width=600",
    "retailer": "Workout For Less",
-   "url": "https://www.awin1.com/cread.php?awinmid=25564&awinaffid=3123983&ued=https%3A%2F%2Fwww.workoutforless.co.uk%2Fproducts%2Fadidas-12kg-cast-iron-kettlebell"
+   "url": "https://www.awin1.com/cread.php?awinmid=25564&awinaffid=3123983&ued=https%3A%2F%2Fwww.workoutforless.co.uk%2Fproducts%2Fyork-olympic-rubber-bumper-plate-1-x-20kg"
   },
   {
    "id": "amazon-B0D2HKCMBP",
@@ -29199,31 +29191,31 @@
    "us": 1
   },
   {
-   "id": "wfl-adidas-step",
+   "id": "ironman-100kg-bumper-set",
    "category": "gym",
-   "name": "Adidas Step",
-   "price": "£69.99",
-   "image": "https://cdn.shopify.com/s/files/1/0023/1319/1470/files/adidas-step.jpg?width=600",
-   "retailer": "Workout For Less",
-   "url": "https://www.awin1.com/cread.php?awinmid=25564&awinaffid=3123983&ued=https%3A%2F%2Fwww.workoutforless.co.uk%2Fproducts%2Fadidas-step"
+   "name": "Ironman 100kg Olympic Bumper Weight Set with 7ft Olympic Bar",
+   "price": "£229.95",
+   "image": "https://www.sportandleisureuk.com/wp-content/uploads/2023/02/products-100kg_2_1.jpg",
+   "retailer": "Sport and Leisure UK",
+   "url": "https://www.awin1.com/cread.php?awinmid=1463&awinaffid=3123983&ued=https%3A%2F%2Fwww.sportandleisureuk.com%2Fproduct%2Fironman-100kg-olympic-bumper-weight-set-with-72-olympic-weight-bar%2F"
   },
   {
-   "id": "wfl-adidas-door-gym",
+   "id": "nws-barbell-spring-collars",
    "category": "gym",
-   "name": "Adidas Door Gym",
-   "price": "£35.99",
-   "image": "https://cdn.shopify.com/s/files/1/0023/1319/1470/files/adidas-door-gym.jpg?width=600",
-   "retailer": "Workout For Less",
-   "url": "https://www.awin1.com/cread.php?awinmid=25564&awinaffid=3123983&ued=https%3A%2F%2Fwww.workoutforless.co.uk%2Fproducts%2Fadidas-door-gym"
+   "name": "FORZA Barbell Spring Collars [1in/2in]",
+   "price": "From £2.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza-spring-collar-main.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fbarbell-spring-collars.html"
   },
   {
-   "id": "wfl-adidas-premium-push-up-bars",
+   "id": "sportsafe-93653",
    "category": "gym",
-   "name": "Adidas Premium Push Up Bars",
-   "price": "£19.99",
-   "image": "https://cdn.shopify.com/s/files/1/0023/1319/1470/files/adidas-premium-push-up-bars.jpg?width=600",
-   "retailer": "Workout For Less",
-   "url": "https://www.awin1.com/cread.php?awinmid=25564&awinaffid=3123983&ued=https%3A%2F%2Fwww.workoutforless.co.uk%2Fproducts%2Fadidas-premium-push-up-bars"
+   "name": "Origin Olympic Spring Collars",
+   "price": "£5.52",
+   "image": "https://sportsafeuk.com/wp-content/uploads/2026/09/OriginOlympicSpringCollars-WEB.webp",
+   "retailer": "Sportsafe",
+   "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Forigin-olympic-spring-collars%2F"
   },
   {
    "id": "amazon-B0C9ZQMVNT",
@@ -29260,25 +29252,31 @@
    "url": "https://www.awin1.com/cread.php?awinmid=86037&awinaffid=3123983&ued=https%3A%2F%2Fwww.runderwear.co.uk%2Fproducts%2Frunderwear-soft-flask-frosted-500ml"
   },
   {
-   "id": "wfl-reebok-ab-mat",
+   "id": "nws-portable-dumbbell-rack",
    "category": "gym",
-   "name": "Reebok Ab Mat",
-   "price": "£19.99",
-   "image": "https://cdn.shopify.com/s/files/1/0023/1319/1470/files/reebok-ab-wedge-1.jpg?width=600",
-   "retailer": "Workout For Less",
-   "url": "https://www.awin1.com/cread.php?awinmid=25564&awinaffid=3123983&ued=https%3A%2F%2Fwww.workoutforless.co.uk%2Fproducts%2Freebok-ab-mat"
+   "name": "FORZA Portable Dumbbell Rack",
+   "price": "£9.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza-portable-dumbbell-rack-new_01.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fportable-dumbbell-rack.html"
   },
   {
-   "id": "amazon-B08TP13QW7",
+   "id": "nws-metis-3-tier-kettlebell-rack",
    "category": "gym",
-   "name": "Reebok Aerobic Step",
-   "price": "",
-   "image": "",
-   "brand": "Reebok",
-   "icon": "aerostep",
-   "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B08TP13QW7?tag=veganathlet01-21&linkCode=ll2",
-   "us": 1
+   "name": "FORZA 3-Tier Kettlebell Rack",
+   "price": "£139.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza_3_tier_kettlebell_stand_full__main.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fmetis-3-tier-kettlebell-rack.html"
+  },
+  {
+   "id": "nws-forza-yoga-essentials-bundle",
+   "category": "yoga-pilates",
+   "name": "FORZA Yoga Essentials Bundle",
+   "price": "£29.99",
+   "image": "https://nwscdn.com/media/catalog/product/y/o/yogaessentialsbundle-main-new-swatch.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-yoga-essentials-bundle.html"
   },
   {
    "id": "fold-jumpboard-box",
@@ -29531,6 +29529,24 @@
    "icon": "yogablock"
   },
   {
+   "id": "nws-forza-yoga-mat-carry-strap",
+   "category": "yoga-pilates",
+   "name": "FORZA Yoga Mat Carry Strap",
+   "price": "£3.99",
+   "image": "https://nwscdn.com/media/catalog/product/y/o/yogapumatandstrap-main-new-swatch.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-yoga-mat-carry-strap.html"
+  },
+  {
+   "id": "nws-forza-pilates-ball",
+   "category": "yoga-pilates",
+   "name": "FORZA Pilates Ball [25cm]",
+   "price": "From £3.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forzapilatesball-main-new-swatch.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-pilates-ball.html"
+  },
+  {
    "id": "amazon-B0722KDK4B",
    "category": "yoga-pilates",
    "name": "Boshiho Cork & TPE Yoga Mat 5mm",
@@ -29732,43 +29748,6 @@
    "retailer": "Amazon",
    "url": "https://www.amazon.co.uk/dp/B085GB6YQS?tag=veganathlet01-21&linkCode=ll2",
    "us": 1
-  },
-  {
-   "id": "amazon-B078TKWLCF",
-   "category": "yoga-pilates",
-   "name": "Yoga Studio Organic Buckwheat Bolster",
-   "price": "",
-   "image": "",
-   "brand": "Yoga Studio",
-   "icon": "bolster",
-   "gender": "",
-   "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B078TKWLCF?tag=veganathlet01-21&linkCode=ll2",
-   "us": 1
-  },
-  {
-   "id": "amazon-B0B14Y71NZ",
-   "category": "yoga-pilates",
-   "name": "Yoga Studio Round Zafu Meditation Cushion",
-   "price": "",
-   "image": "",
-   "brand": "Yoga Studio",
-   "icon": "bolster",
-   "gender": "",
-   "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0B14Y71NZ?tag=veganathlet01-21&linkCode=ll2",
-   "us": 1
-  },
-  {
-   "id": "sweatybetty-glow-studio-wrap-cardigan-sb04603",
-   "category": "yoga-pilates",
-   "name": "Sweaty Betty Glow Studio Wrap Cardigan",
-   "price": "£27.50",
-   "image": "https://cdn.media.amplience.net/i/SweatyBetty/sb04603_sootgreymarl.jpg?w=600",
-   "brand": "Sweaty Betty",
-   "icon": "top",
-   "retailer": "Sweaty Betty",
-   "url": "https://www.awin1.com/cread.php?awinmid=32539&awinaffid=3123983&ued=https%3A%2F%2Fwww.sweatybetty.com%2Fsale%2Fsale-tops%2Fsale-long-sleeve-tops%2Fglow-studio-wrap-cardigan-SB04603_SootGreyMarl.html"
   },
   {
    "id": "runderwear-hydration-soft-flask-500ml",
@@ -39273,40 +39252,76 @@
    "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Fwilson-nfl-micro-2534.html"
   },
   {
-   "id": "sportsafe-55724",
+   "id": "nws-metis-wall-mounted-barbell-rack",
    "category": "gym",
-   "name": "Reebok Studio Step",
-   "price": "£149.60",
-   "image": "https://sportsafeuk.com/wp-content/uploads/2025/02/Reebok-Studio-Step-Main.webp",
-   "retailer": "Sportsafe",
-   "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Freebok-studio-step%2F"
+   "name": "FORZA Wall Mounted Barbell Rack",
+   "price": "£69.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza_barebell_mounted_rack_01.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fmetis-wall-mounted-barbell-rack.html"
   },
   {
-   "id": "wfl-reebok-15mm-training-mat",
+   "id": "nws-adjustable-squat-rack",
    "category": "gym",
-   "name": "Reebok 15mm Training Mat",
-   "price": "£24.99",
-   "image": "https://cdn.shopify.com/s/files/1/0023/1319/1470/products/reebok-15mm-training-mat-colours.jpg?width=600",
-   "retailer": "Workout For Less",
-   "url": "https://www.awin1.com/cread.php?awinmid=25564&awinaffid=3123983&ued=https%3A%2F%2Fwww.workoutforless.co.uk%2Fproducts%2Freebok-15mm-training-mat"
+   "name": "FORZA Adjustable Squat Rack",
+   "price": "£79.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza-adjustable-squat-rack_01.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fadjustable-squat-rack.html"
   },
   {
-   "id": "bodytrain-gym-mat",
+   "id": "nws-metis-dumbbell-rack-sets-3-tier",
    "category": "gym",
-   "name": "BodyTrain Gym Mat 180 x 60 x 1.5cm",
-   "price": "£9.95",
-   "image": "https://www.sportandleisureuk.com/wp-content/uploads/2020/05/products-85611-gym-mat_1.png",
+   "name": "METIS Dumbbell Rack Sets (3 Tier)",
+   "price": "From £109.99",
+   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/f/o/forza-hex-dumbbells-rack-option_01_4.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fmetis-dumbbell-rack-sets-3-tier.html"
+  },
+  {
+   "id": "nws-metis-weight-plate-storage-rack",
+   "category": "gym",
+   "name": "METIS Weight Plate Storage Rack [10x Plate Capacity]",
+   "price": "From £69.99",
+   "image": "https://nwscdn.com/media/catalog/product/m/e/metis-weight-plate-toaster-rack_main.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fmetis-weight-plate-storage-rack.html"
+  },
+  {
+   "id": "nws-metis-pump-set-rack",
+   "category": "gym",
+   "name": "METIS Pump Set Rack [10/15/20 Weight Sets]",
+   "price": "From £189.99",
+   "image": "https://nwscdn.com/media/catalog/product/m/e/metis_pump_set_rack_home_03.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fmetis-pump-set-rack.html"
+  },
+  {
+   "id": "nws-metis-medicine-ball-slam-ball-storage-rack",
+   "category": "gym",
+   "name": "METIS Medicine Ball/Slam Ball Storage Rack",
+   "price": "£99.99",
+   "image": "https://nwscdn.com/media/catalog/product/s/l/slamballsandrack-heavyset-main.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fmetis-medicine-ball-slam-ball-storage-rack.html"
+  },
+  {
+   "id": "ironman-three-tier-kettlebell-rack",
+   "category": "gym",
+   "name": "IronMan Three-Tier Kettlebell Storage Rack",
+   "price": "£89.95",
+   "image": "https://www.sportandleisureuk.com/wp-content/uploads/2025/12/products-ow2657.-1.jpg",
    "retailer": "Sport and Leisure UK",
-   "url": "https://www.awin1.com/cread.php?awinmid=1463&awinaffid=3123983&ued=https%3A%2F%2Fwww.sportandleisureuk.com%2Fproduct%2Fbodytrain-gym-mat-180-x-60-x-1-5cm%2F"
+   "url": "https://www.awin1.com/cread.php?awinmid=1463&awinaffid=3123983&ued=https%3A%2F%2Fwww.sportandleisureuk.com%2Fproduct%2Fironman-three-tier-kettlebell-storage-rack%2F"
   },
   {
-   "id": "bodytrain-interlocking-floor-mats",
+   "id": "ironman-two-tier-kettlebell-rack",
    "category": "gym",
-   "name": "BodyTrain Interlocking Floor Protection Mats – 16 sq ft",
-   "price": "From £24.95",
-   "image": "https://www.sportandleisureuk.com/wp-content/uploads/2025/03/products-img_2562.jpg",
+   "name": "IronMan Two-Tier Kettlebell Storage Rack",
+   "price": "£99.95",
+   "image": "https://www.sportandleisureuk.com/wp-content/uploads/2025/12/products-ow2656-2.jpg",
    "retailer": "Sport and Leisure UK",
-   "url": "https://www.awin1.com/cread.php?awinmid=1463&awinaffid=3123983&ued=https%3A%2F%2Fwww.sportandleisureuk.com%2Fproduct%2Fbodytrain-interlocking-floor-protection-mats-16-square-foot-1-2m-square%2F"
+   "url": "https://www.awin1.com/cread.php?awinmid=1463&awinaffid=3123983&ued=https%3A%2F%2Fwww.sportandleisureuk.com%2Fproduct%2Fironman-two-tier-kettlebell-storage-rack%2F"
   },
   {
    "id": "amazon-B08HGJDTC8",
@@ -39321,218 +39336,14 @@
    "us": 1
   },
   {
-   "id": "sportsafe-92904",
+   "id": "johnparrott-3300",
    "category": "gym",
-   "name": "Origin 15kg Olympic Barbell",
-   "price": "£166.14",
-   "image": "https://sportsafeuk.com/wp-content/uploads/2026/09/OF-WLB15-V2-1.webp",
-   "retailer": "Sportsafe",
-   "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Forigin-15kg-olympic-barbell%2F"
-  },
-  {
-   "id": "sportsafe-92456",
-   "category": "gym",
-   "name": "Origin Rubber Kettlebell",
-   "price": "From £18.44",
-   "image": "https://sportsafeuk.com/wp-content/uploads/2026/09/OriginKettlebells-RubberKettlebell4_14650f0c-8e57-4f1c-acc4-5d0843fded5f.webp",
-   "retailer": "Sportsafe",
-   "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Forigin-rubber-kettlebell%2F"
-  },
-  {
-   "id": "sportsafe-93653",
-   "category": "gym",
-   "name": "Origin Olympic Spring Collars",
-   "price": "£5.52",
-   "image": "https://sportsafeuk.com/wp-content/uploads/2026/09/OriginOlympicSpringCollars-WEB.webp",
-   "retailer": "Sportsafe",
-   "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Forigin-olympic-spring-collars%2F"
-  },
-  {
-   "id": "sportsafe-92451",
-   "category": "gym",
-   "name": "Origin Sandbags",
-   "price": "From £55.37",
-   "image": "https://sportsafeuk.com/wp-content/uploads/2026/09/10kg-sandbag.webp",
-   "retailer": "Sportsafe",
-   "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Forigin-sandbags%2F"
-  },
-  {
-   "id": "sportsafe-92955",
-   "category": "gym",
-   "name": "Origin 25kg Trap Bar",
-   "price": "£129.23",
-   "image": "https://sportsafeuk.com/wp-content/uploads/2026/09/OF-WLB-HT-25-V2-1.webp",
-   "retailer": "Sportsafe",
-   "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Forigin-25kg-trap-bar%2F"
-  },
-  {
-   "id": "sportsafe-92912",
-   "category": "gym",
-   "name": "Origin EZ Curl Bar",
-   "price": "£92.30",
-   "image": "https://sportsafeuk.com/wp-content/uploads/2026/09/OF-EZCB-10-V2-1.webp",
-   "retailer": "Sportsafe",
-   "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Forigin-ez-curl-bar%2F"
-  },
-  {
-   "id": "sportsafe-93219",
-   "category": "gym",
-   "name": "Origin Multi Sided Plyo Box",
-   "price": "£275.39",
-   "image": "https://sportsafeuk.com/wp-content/uploads/2026/09/MultiSidedPlyoBox_NTS-MPLYOB-V2.webp",
-   "retailer": "Sportsafe",
-   "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Forigin-multi-sided-plyo-box-black%2F"
-  },
-  {
-   "id": "amazon-B0CZR6SKQT",
-   "category": "gym",
-   "name": "PhysKcal 7ft Olympic Barbell 20kg",
-   "price": "",
-   "image": "",
-   "brand": "PhysKcal",
-   "icon": "barbell",
-   "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0CZR6SKQT?tag=veganathlet01-21&linkCode=ll2",
-   "us": 1
-  },
-  {
-   "id": "amazon-B078HDGG7H",
-   "category": "gym",
-   "name": "Bowflex SelectTech 52 Adjustable Dumbbell",
-   "price": "",
-   "image": "",
-   "brand": "Bowflex",
-   "icon": "dumbbell",
-   "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B078HDGG7H?tag=veganathlet01-21&linkCode=ll2",
-   "us": 1
-  },
-  {
-   "id": "amazon-B0DST8X519",
-   "category": "gym",
-   "name": "Chase Fitness Rubber Hex Dumbbells",
-   "price": "",
-   "image": "",
-   "brand": "Chase Fitness",
-   "icon": "dumbbell",
-   "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0DST8X519?tag=veganathlet01-21&linkCode=ll2",
-   "us": 1
-  },
-  {
-   "id": "sportsafe-56523",
-   "category": "gym",
-   "name": "Polyurethane Covered Dumbbells",
-   "price": "From £39.60",
-   "image": "https://sportsafeuk.com/wp-content/uploads/2025/02/Polyurethane-Covered-Dumbbells-Main.webp",
-   "retailer": "Sportsafe",
-   "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Fpolyurethane-covered-dumbbells%2F"
-  },
-  {
-   "id": "sportsafe-56616",
-   "category": "gym",
-   "name": "Neoprene Covered Kettlebell",
-   "price": "From £30.12",
-   "image": "https://sportsafeuk.com/wp-content/uploads/2025/02/Neoprene-Covered-Kettlebell-Main.webp",
-   "retailer": "Sportsafe",
-   "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Fneoprene-covered-kettlebell%2F"
-  },
-  {
-   "id": "wfl-fitness-mad-neoprene-ankle-wrist-weights-2-x-1kg",
-   "category": "gym",
-   "name": "Fitness Mad Neoprene Ankle Wrist Weights 2 x 1kg",
-   "price": "£14.99",
-   "image": "https://cdn.shopify.com/s/files/1/0023/1319/1470/products/FANKLEB2_2.jpg?width=600",
-   "retailer": "Workout For Less",
-   "url": "https://www.awin1.com/cread.php?awinmid=25564&awinaffid=3123983&ued=https%3A%2F%2Fwww.workoutforless.co.uk%2Fproducts%2Ffitness-mad-neoprene-ankle-wrist-weights-2-x-1kg"
-  },
-  {
-   "id": "sportsafe-57829",
-   "category": "gym",
-   "name": "Fitness Mad Studio Pro Aerobic Mat – 10mm",
-   "price": "£26.21",
-   "image": "https://sportsafeuk.com/wp-content/uploads/2024/11/Fitness_Mad_Studio_Aerobic_Mat_kTgwW0Fvm0.webp",
-   "retailer": "Sportsafe",
-   "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Ffitness-mad-studio-pro-aerobic-mat-10-millimeters%2F"
-  },
-  {
-   "id": "wfl-fitness-mad-mini-power-loops-set-of-3",
-   "category": "gym",
-   "name": "Fitness Mad Mini Power Loops - Set of 3",
-   "price": "£9.99",
-   "image": "https://cdn.shopify.com/s/files/1/0023/1319/1470/files/fitness-mad-mini-power-loops-set-of-3.jpg?width=600",
-   "retailer": "Workout For Less",
-   "url": "https://www.awin1.com/cread.php?awinmid=25564&awinaffid=3123983&ued=https%3A%2F%2Fwww.workoutforless.co.uk%2Fproducts%2Ffitness-mad-mini-power-loops-set-of-3"
-  },
-  {
-   "id": "johnparrott-3273",
-   "category": "gym",
-   "name": "Fitness-Mad Warrior II Plus Mat (6mm)",
-   "price": "£34.90",
-   "image": "https://www.johnparrottsports.com/images/products/magnify/ywarriorii6-dblu.jpg",
+   "name": "Fitness-Mad Deluxe Doorway Gym Bar",
+   "price": "£30.90",
+   "image": "https://www.johnparrottsports.com/images/products/magnify/kfa216.jpg",
    "brand": "",
    "retailer": "John Parrott Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Ffitness-mad-warrior-ii-plus-mat-6mm-3273.html"
-  },
-  {
-   "id": "johnparrott-3272",
-   "category": "gym",
-   "name": "Fitness-Mad Warrior II Mat (4mm)",
-   "price": "£27.90",
-   "image": "https://www.johnparrottsports.com/images/products/magnify/kfm108-all-colours.jpg",
-   "brand": "",
-   "retailer": "John Parrott Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Ffitness-mad-warrior-ii-mat-4mm-3272.html"
-  },
-  {
-   "id": "johnparrott-3305",
-   "category": "gym",
-   "name": "Fitness-Mad Squat Band (Set of Three)",
-   "price": "£31.90",
-   "image": "https://www.johnparrottsports.com/images/products/magnify/fsquatbandset.jpg",
-   "brand": "",
-   "retailer": "John Parrott Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Ffitness-mad-squat-band-set-of-three-3305.html"
-  },
-  {
-   "id": "johnparrott-3307",
-   "category": "gym",
-   "name": "Fitness-Mad Tread Roller (Blue)",
-   "price": "£27.90",
-   "image": "https://www.johnparrottsports.com/images/products/magnify/kra263blue-blue.jpg",
-   "brand": "",
-   "retailer": "John Parrott Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Ffitness-mad-tread-roller-blue-3307.html"
-  },
-  {
-   "id": "johnparrott-3306",
-   "category": "gym",
-   "name": "Fitness-Mad Tread Roller (Black)",
-   "price": "£27.90",
-   "image": "https://www.johnparrottsports.com/images/products/magnify/kfa263b-black.jpg",
-   "brand": "",
-   "retailer": "John Parrott Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Ffitness-mad-tread-roller-black-3306.html"
-  },
-  {
-   "id": "johnparrott-3271",
-   "category": "gym",
-   "name": "Fitness-Mad Hi-density Yoga Brick (Purple)",
-   "price": "£18.90",
-   "image": "https://www.johnparrottsports.com/images/products/magnify/kfm213p-purple.jpg",
-   "brand": "",
-   "retailer": "John Parrott Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Ffitness-mad-hi-density-yoga-brick-purple-3271.html"
-  },
-  {
-   "id": "johnparrott-3270",
-   "category": "gym",
-   "name": "Fitness-Mad Hi-density Yoga Brick (Blue)",
-   "price": "£18.90",
-   "image": "https://www.johnparrottsports.com/images/products/magnify/kfm213r-blue.jpg",
-   "brand": "",
-   "retailer": "John Parrott Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Ffitness-mad-hi-density-yoga-brick-blue-3270.html"
+   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Ffitness-mad-deluxe-doorway-gym-bar-3300.html"
   },
   {
    "id": "johnparrott-3302",
@@ -39545,63 +39356,67 @@
    "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Ffitness-mad-pilates-ring-double-handle-3302.html"
   },
   {
-   "id": "johnparrott-3308",
+   "id": "nws-gym-rings",
    "category": "gym",
-   "name": "Fitness-Mad Vari-Massage Roller",
-   "price": "£36.90",
-   "image": "https://www.johnparrottsports.com/images/products/magnify/kfa248b.jpg",
-   "brand": "",
-   "retailer": "John Parrott Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Ffitness-mad-vari-massage-roller-3308.html"
+   "name": "FORZA Wooden Gym Rings",
+   "price": "£23.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza-wooden-gym-rings_01.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fgym-rings.html"
   },
   {
-   "id": "johnparrott-3301",
+   "id": "nws-metis-parallettes-bars",
    "category": "gym",
-   "name": "Fitness-Mad Foot Massage Roller",
-   "price": "£21.90",
-   "image": "https://www.johnparrottsports.com/images/products/magnify/kfa261.jpg",
-   "brand": "",
-   "retailer": "John Parrott Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Ffitness-mad-foot-massage-roller-3301.html"
+   "name": "FORZA Adjustable Parallettes Bars [Pair]",
+   "price": "From £89.99",
+   "image": "https://nwscdn.com/media/catalog/product/p/a/parralletes-bar-main_1.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fmetis-parallettes-bars.html"
   },
   {
-   "id": "johnparrott-3269",
+   "id": "nws-forza-handstand-bars",
    "category": "gym",
-   "name": "Fitness-Mad Full Yoga Block (Purple)",
-   "price": "£18.90",
-   "image": "https://www.johnparrottsports.com/images/products/magnify/kfm212p-purple.jpg",
-   "brand": "",
-   "retailer": "John Parrott Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Ffitness-mad-full-yoga-block-purple-3269.html"
+   "name": "FORZA Handstand Bars",
+   "price": "£79.99",
+   "image": "https://nwscdn.com/media/catalog/product/h/a/handstand-bar-main_1_1.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-handstand-bars.html"
   },
   {
-   "id": "johnparrott-3268",
+   "id": "nws-metis-wall-mounted-pull-up-bar",
    "category": "gym",
-   "name": "Fitness-Mad Full Yoga Block (Blue)",
-   "price": "£18.90",
-   "image": "https://www.johnparrottsports.com/images/products/magnify/kfm212r-blue.jpg",
-   "brand": "",
-   "retailer": "John Parrott Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Ffitness-mad-full-yoga-block-blue-3268.html"
+   "name": "FORZA Adjustable Wall Mounted Pull Up Bar",
+   "price": "£49.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza_wall_mounted_pull_up_bar_02.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fmetis-wall-mounted-pull-up-bar.html"
   },
   {
-   "id": "johnparrott-3300",
+   "id": "nws-adjustable-pull-up-bar",
    "category": "gym",
-   "name": "Fitness-Mad Deluxe Doorway Gym Bar",
-   "price": "£30.90",
-   "image": "https://www.johnparrottsports.com/images/products/magnify/kfa216.jpg",
-   "brand": "",
-   "retailer": "John Parrott Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Ffitness-mad-deluxe-doorway-gym-bar-3300.html"
+   "name": "FORZA Adjustable Doorway Pull Up Bar",
+   "price": "£19.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza-adjustable-doorway-pull-up-bar_main_1_3.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fadjustable-pull-up-bar.html"
   },
   {
-   "id": "runnr-runnr-multi-loop-stretch-strap",
+   "id": "nws-metis-multi-grip-pull-up-bar",
    "category": "gym",
-   "name": "RUNNR Multi-Loop Stretch Strap",
-   "price": "£34.95",
-   "image": "https://cdn.shopify.com/s/files/1/0959/4260/7170/files/940_5.png",
-   "retailer": "RUNNR",
-   "url": "https://www.awin1.com/cread.php?awinmid=127957&awinaffid=3123983&ued=https%3A%2F%2Frunnractive.com%2Fproducts%2Frunnr-multi-loop-stretch-strap"
+   "name": "FORZA Multi Grip Pull Up Bar [Bar Only]",
+   "price": "From £49.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza_wall_mounted_pull_up_bar_main.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fmetis-multi-grip-pull-up-bar.html"
+  },
+  {
+   "id": "nws-rotating-push-up-bars",
+   "category": "gym",
+   "name": "FORZA 360° Rotating Push Up Bars",
+   "price": "£7.99",
+   "image": "https://nwscdn.com/media/catalog/product/r/o/rotatingpushupbars-main.jpeg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Frotating-push-up-bars.html"
   },
   {
    "id": "amazon-B07SZ89M7F",
@@ -39628,16 +39443,32 @@
    "us": 1
   },
   {
-   "id": "amazon-B0011861UI",
+   "id": "johnparrott-3314",
    "category": "gym",
-   "name": "Harbinger Padded Cotton Lifting Straps",
-   "price": "",
-   "image": "",
-   "brand": "Harbinger",
-   "icon": "sleeve",
-   "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0011861UI?tag=veganathlet01-21&linkCode=ll2",
-   "us": 1
+   "name": "Urban Fitness Chin Up Bar",
+   "price": "£30.90",
+   "image": "https://www.johnparrottsports.com/images/products/magnify/ufb107.jpg",
+   "brand": "",
+   "retailer": "John Parrott Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Furban-fitness-chin-up-bar-3314.html"
+  },
+  {
+   "id": "wfl-hxgn-adjustable-pull-up-bar",
+   "category": "gym",
+   "name": "HXGN Adjustable Pull Up Bar",
+   "price": "£14.99",
+   "image": "https://cdn.shopify.com/s/files/1/0023/1319/1470/products/hxgn-adjustable-pull-up-bar-with-fittings.jpg?width=600",
+   "retailer": "Workout For Less",
+   "url": "https://www.awin1.com/cread.php?awinmid=25564&awinaffid=3123983&ued=https%3A%2F%2Fwww.workoutforless.co.uk%2Fproducts%2Fhxgn-adjustable-pull-up-bar"
+  },
+  {
+   "id": "wfl-adidas-premium-push-up-bars",
+   "category": "gym",
+   "name": "Adidas Premium Push Up Bars",
+   "price": "£19.99",
+   "image": "https://cdn.shopify.com/s/files/1/0023/1319/1470/files/adidas-premium-push-up-bars.jpg?width=600",
+   "retailer": "Workout For Less",
+   "url": "https://www.awin1.com/cread.php?awinmid=25564&awinaffid=3123983&ued=https%3A%2F%2Fwww.workoutforless.co.uk%2Fproducts%2Fadidas-premium-push-up-bars"
   },
   {
    "id": "amazon-B09JC86WNK",
@@ -39652,181 +39483,292 @@
    "us": 1
   },
   {
-   "id": "amazon-B00V8SZSDC",
+   "id": "nws-resistance-bands-pack-of-4",
    "category": "gym",
-   "name": "Firstaid4sport Gym Chalk Block",
-   "price": "",
-   "image": "",
-   "brand": "Firstaid4sport",
-   "icon": "chalk",
-   "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B00V8SZSDC?tag=veganathlet01-21&linkCode=ll2",
-   "us": 1
-  },
-  {
-   "id": "johnparrott-3527",
-   "category": "gym",
-   "name": "Urban Fitness Massage Gun",
-   "price": "£79.90",
-   "image": "https://www.johnparrottsports.com/images/products/magnify/ufa620.jpg",
-   "brand": "",
-   "retailer": "John Parrott Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Furban-fitness-massage-gun-3527.html"
-  },
-  {
-   "id": "johnparrott-3528",
-   "category": "gym",
-   "name": "Urban Fitness Mini Massage Gun",
-   "price": "£72.90",
-   "image": "https://www.johnparrottsports.com/images/products/magnify/ufa621.jpg",
-   "brand": "",
-   "retailer": "John Parrott Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Furban-fitness-mini-massage-gun-3528.html"
-  },
-  {
-   "id": "johnparrott-3503",
-   "category": "gym",
-   "name": "Urban Fitness Recovery Home Sauna",
-   "price": "£244.90",
-   "image": "https://www.johnparrottsports.com/images/products/magnify/ufr00201.jpg",
-   "brand": "",
-   "retailer": "John Parrott Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Furban-fitness-recovery-home-sauna-3503.html"
-  },
-  {
-   "id": "johnparrott-3433",
-   "category": "gym",
-   "name": "Urban Fitness Recovery Ice Bath",
-   "price": "£73.90",
-   "image": "https://www.johnparrottsports.com/images/products/magnify/ufr00101.jpg",
-   "brand": "",
-   "retailer": "John Parrott Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Furban-fitness-recovery-ice-bath-3433.html"
-  },
-  {
-   "id": "nws-water-weight-bag",
-   "category": "gym",
-   "name": "FORZA Water Weight Power Bag",
-   "price": "From £29.99",
-   "image": "https://nwscdn.com/media/catalog/product/f/o/forza--aqua-bags-main.jpg",
+   "name": "FORZA Resistance Bands [Pack of 4]",
+   "price": "From £2.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza-rubber-resistance-bands-new-order_04.jpg",
    "retailer": "Net World Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fwater-weight-bag.html"
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fresistance-bands-pack-of-4.html"
   },
   {
-   "id": "johnparrott-3287",
+   "id": "nws-exercise-resistance-bands",
    "category": "gym",
-   "name": "Urban Fitness Punch Bag Kit",
-   "price": "£68.90",
-   "image": "https://www.johnparrottsports.com/images/products/magnify/ufc0001b.jpg",
+   "name": "FORZA Power Bands",
+   "price": "£4.99",
+   "image": "https://nwscdn.com/media/catalog/product/r/e/resistance_band_set_-_family-main.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fexercise-resistance-bands.html"
+  },
+  {
+   "id": "nws-pulley-resistance-bands-with-handles",
+   "category": "gym",
+   "name": "FORZA Resistance Band Set With Handles",
+   "price": "£9.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza-pulley-resistance-bands_01.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fpulley-resistance-bands-with-handles.html"
+  },
+  {
+   "id": "nws-forza-multi-use-agility-fitness-bands",
+   "category": "gym",
+   "name": "FORZA Multi-Use Training & Fitness Resistance Bands [4x Sizes]",
+   "price": "From £6.99",
+   "image": "https://nwscdn.com/media/catalog/product/m/u/multiusetrainingbands-swatchmain.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-multi-use-agility-fitness-bands.html"
+  },
+  {
+   "id": "nws-metis-suspension-training-straps",
+   "category": "gym",
+   "name": "FORZA Suspension Training Straps",
+   "price": "£29.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza-suspension-training-straps_main.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fmetis-suspension-training-straps.html"
+  },
+  {
+   "id": "johnparrott-3275",
+   "category": "gym",
+   "name": "Urban Fitness Resistance Band Loop (Set of 5) 10 Inch",
+   "price": "£19.90",
+   "image": "https://www.johnparrottsports.com/images/products/magnify/ufa195.jpg",
    "brand": "",
    "retailer": "John Parrott Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Furban-fitness-punch-bag-kit-3287.html"
+   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Furban-fitness-resistance-band-loop-set-of-5-10-inch-3275.html"
   },
   {
-   "id": "johnparrott-3318",
+   "id": "boogie-1475",
    "category": "gym",
-   "name": "Urban Fitness Small Holdall Bag",
-   "price": "£27.90",
-   "image": "https://www.johnparrottsports.com/images/products/magnify/ufl950.jpg",
-   "brand": "",
-   "retailer": "John Parrott Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Furban-fitness-small-holdall-bag-3318.html"
+   "name": "Boogie Bounce Strength & Tone Resistance Band Set",
+   "price": "£19.99",
+   "image": "https://www.boogiebounce.com/wp-content/uploads/2022/03/Strength-and-tone-all-items.jpg",
+   "retailer": "Boogie Bounce",
+   "url": "https://www.awin1.com/cread.php?awinmid=38676&awinaffid=3123983&ued=https%3A%2F%2Fwww.boogiebounce.com%2Fshop%2Ffitness-equipment%2Fstrength-tone-bands%2F"
   },
   {
-   "id": "johnparrott-3761",
+   "id": "boogie-47945",
    "category": "gym",
-   "name": "Toyfinity Interactive Light Up Electronic Punching Bag",
-   "price": "£37.90",
-   "image": "https://www.johnparrottsports.com/images/products/magnify/tfc000101.jpg",
-   "brand": "",
-   "retailer": "John Parrott Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Ftoyfinity-interactive-light-up-electronic-punching-bag-3761.html"
+   "name": "Boogie Bounce Boogie Band Resistance Band",
+   "price": "£7.99",
+   "image": "https://www.boogiebounce.com/wp-content/uploads/2024/12/untitled-1648-Edit-Edit.png",
+   "retailer": "Boogie Bounce",
+   "url": "https://www.awin1.com/cread.php?awinmid=38676&awinaffid=3123983&ued=https%3A%2F%2Fwww.boogiebounce.com%2Fshop%2Ffitness-equipment%2Fboogie-band-single%2F"
   },
   {
-   "id": "amazon-B074KK9928",
+   "id": "jtx-resistance-bands",
    "category": "gym",
-   "name": "Element 26 Nylon Self-Locking Lifting Belt",
-   "price": "",
-   "image": "",
-   "brand": "Element 26",
-   "icon": "belt",
-   "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B074KK9928?tag=veganathlet01-21&linkCode=ll2",
-   "us": 1
-  },
-  {
-   "id": "amazon-B0CKJS8L46",
-   "category": "gym",
-   "name": "Gymreapers Quick Locking Lifting Belt",
-   "price": "",
-   "image": "",
-   "brand": "Gymreapers",
-   "icon": "belt",
-   "retailer": "Amazon",
-   "url": "https://www.amazon.co.uk/dp/B0CKJS8L46?tag=veganathlet01-21&linkCode=ll2",
-   "us": 1
-  },
-  {
-   "id": "johnparrott-3522",
-   "category": "gym",
-   "name": "Six Peaks LED Dog Lead Running Belt",
-   "price": "£25.90",
-   "image": "https://www.johnparrottsports.com/images/products/magnify/sia0301b.jpg",
-   "brand": "",
-   "retailer": "John Parrott Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Fsix-peaks-led-dog-lead-running-belt-3522.html"
-  },
-  {
-   "id": "johnparrott-3907",
-   "category": "gym",
-   "name": "McDavid Neoprene Adjustable Wrist Wrap",
-   "price": "£28.90",
-   "image": "https://www.johnparrottsports.com/images/products/magnify/451r.jpg",
-   "brand": "",
-   "retailer": "John Parrott Sports",
-   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Fmcdavid-neoprene-adjustable-wrist-wrap-3907.html"
-  },
-  {
-   "id": "jtx-polar-h10-heart-rate-sensor",
-   "category": "gym",
-   "name": "Polar H10 Heart Rate Sensor",
-   "price": "£80",
-   "image": "https://cdn.shopify.com/s/files/1/0981/6863/5724/files/polar-h10-chest-strap.jpg?width=600",
+   "name": "JTX Resistance Band Set",
+   "price": "£5",
+   "image": "https://cdn.shopify.com/s/files/1/0981/6863/5724/files/resistance-bands.jpg?width=600",
    "retailer": "JTX Fitness",
-   "url": "https://www.awin1.com/cread.php?awinmid=5606&awinaffid=3123983&ued=https%3A%2F%2Fwww.jtxfitness.com%2Fproducts%2Fpolar-h10-heart-rate-sensor"
+   "url": "https://www.awin1.com/cread.php?awinmid=5606&awinaffid=3123983&ued=https%3A%2F%2Fwww.jtxfitness.com%2Fproducts%2Fresistance-bands"
   },
   {
-   "id": "oceanbottle-original-bottle",
+   "id": "jtx-power-band",
    "category": "gym",
-   "name": "Ocean Bottle Original Insulated Bottle",
-   "price": "£35",
-   "image": "https://cdn.shopify.com/s/files/1/0251/9410/2837/files/Frame_81_new.webp?v=1787314710&width=600",
-   "brand": "Ocean Bottle",
-   "icon": "bottle",
-   "retailer": "Ocean Bottle",
-   "url": "https://www.awin1.com/cread.php?awinmid=39288&awinaffid=3123983&ued=https%3A%2F%2Foceanbottle.co%2Fproducts%2Foriginal-bottle"
+   "name": "JTX Power Band",
+   "price": "£10",
+   "image": "https://cdn.shopify.com/s/files/1/0981/6863/5724/files/power-band.jpg?width=600",
+   "retailer": "JTX Fitness",
+   "url": "https://www.awin1.com/cread.php?awinmid=5606&awinaffid=3123983&ued=https%3A%2F%2Fwww.jtxfitness.com%2Fproducts%2Fpower-band"
   },
   {
-   "id": "oceanbottle-go-bottle",
+   "id": "proiron-resistance-band-set-handles",
    "category": "gym",
-   "name": "Ocean Bottle Original Go Bottle with Straw",
-   "price": "£38",
-   "image": "https://cdn.shopify.com/s/files/1/0251/9410/2837/files/GO500ml_LagoonBlue_Front_Large_25102735-0125-4d76-b950-ed0c58355052_new.webp?v=1787314794&width=600",
-   "brand": "Ocean Bottle",
-   "icon": "bottle",
-   "retailer": "Ocean Bottle",
-   "url": "https://www.awin1.com/cread.php?awinmid=39288&awinaffid=3123983&ued=https%3A%2F%2Foceanbottle.co%2Fproducts%2Fgo-bottle"
+   "name": "PROIRON Resistance Band Set with Handles, Ankle Straps and Door Anchor",
+   "price": "£19.95",
+   "image": "https://www.sportandleisureuk.com/wp-content/uploads/2021/07/products-resistance-band-set-main.png",
+   "retailer": "Sport and Leisure UK",
+   "url": "https://www.awin1.com/cread.php?awinmid=1463&awinaffid=3123983&ued=https%3A%2F%2Fwww.sportandleisureuk.com%2Fproduct%2Fproiron-resistance-band-set-with-handles-ankle-straps-and-door-anchor%2F"
   },
   {
-   "id": "oceanbottle-go-clear-bottle",
+   "id": "proiron-resistance-loop-bands",
    "category": "gym",
-   "name": "Ocean Bottle Clear Go Bottle",
-   "price": "£28",
-   "image": "https://cdn.shopify.com/s/files/1/0251/9410/2837/files/GOClear_RockGrey_Back-1_new.webp?v=1787315010&width=600",
-   "brand": "Ocean Bottle",
-   "icon": "bottle",
-   "retailer": "Ocean Bottle",
-   "url": "https://www.awin1.com/cread.php?awinmid=39288&awinaffid=3123983&ued=https%3A%2F%2Foceanbottle.co%2Fproducts%2Fgo-clear-bottle"
+   "name": "PROIRON Resistance Loop Band Set – 5 Exercise Bands",
+   "price": "£12.95",
+   "image": "https://www.sportandleisureuk.com/wp-content/uploads/2021/07/products-pro-iron-resistance-bands.png",
+   "retailer": "Sport and Leisure UK",
+   "url": "https://www.awin1.com/cread.php?awinmid=1463&awinaffid=3123983&ued=https%3A%2F%2Fwww.sportandleisureuk.com%2Fproduct%2Fproiron-resistance-loop-band-set-5-exercise-bands%2F"
+  },
+  {
+   "id": "johnparrott-3305",
+   "category": "gym",
+   "name": "Fitness-Mad Squat Band (Set of Three)",
+   "price": "£31.90",
+   "image": "https://www.johnparrottsports.com/images/products/magnify/fsquatbandset.jpg",
+   "brand": "",
+   "retailer": "John Parrott Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Ffitness-mad-squat-band-set-of-three-3305.html"
+  },
+  {
+   "id": "runnr-runnr-multi-loop-stretch-strap",
+   "category": "gym",
+   "name": "RUNNR Multi-Loop Stretch Strap",
+   "price": "£34.95",
+   "image": "https://cdn.shopify.com/s/files/1/0959/4260/7170/files/940_5.png",
+   "retailer": "RUNNR",
+   "url": "https://www.awin1.com/cread.php?awinmid=127957&awinaffid=3123983&ued=https%3A%2F%2Frunnractive.com%2Fproducts%2Frunnr-multi-loop-stretch-strap"
+  },
+  {
+   "id": "amazon-B0011861UI",
+   "category": "gym",
+   "name": "Harbinger Padded Cotton Lifting Straps",
+   "price": "",
+   "image": "",
+   "brand": "Harbinger",
+   "icon": "sleeve",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B0011861UI?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
+  },
+  {
+   "id": "wfl-fitness-mad-mini-power-loops-set-of-3",
+   "category": "gym",
+   "name": "Fitness Mad Mini Power Loops - Set of 3",
+   "price": "£9.99",
+   "image": "https://cdn.shopify.com/s/files/1/0023/1319/1470/files/fitness-mad-mini-power-loops-set-of-3.jpg?width=600",
+   "retailer": "Workout For Less",
+   "url": "https://www.awin1.com/cread.php?awinmid=25564&awinaffid=3123983&ued=https%3A%2F%2Fwww.workoutforless.co.uk%2Fproducts%2Ffitness-mad-mini-power-loops-set-of-3"
+  },
+  {
+   "id": "nws-soft-foam-plyometric-jump-boxes",
+   "category": "gym",
+   "name": "FORZA Soft Foam Plyometric Jump Box Sets",
+   "price": "£69.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza-plyo-boxes_05.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fsoft-foam-plyometric-jump-boxes.html"
+  },
+  {
+   "id": "nws-forza-adjustable-aerobic-stepper",
+   "category": "gym",
+   "name": "FORZA Adjustable Aerobic Step",
+   "price": "£9.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza_adjustbale_aerobic_stepper_main.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-adjustable-aerobic-stepper.html"
+  },
+  {
+   "id": "nws-forza-fitness-step",
+   "category": "gym",
+   "name": "FORZA Pro Adjustable Aerobic Step",
+   "price": "£44.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza_professional_adjustable_aerobic_stepper_01.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-fitness-step.html"
+  },
+  {
+   "id": "nws-forza-multi-functional-fitness-deck",
+   "category": "gym",
+   "name": "FORZA Multi-Functional Fitness Deck",
+   "price": "£104.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza_multi_functional_fitness_deck_mainx.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-multi-functional-fitness-deck.html"
+  },
+  {
+   "id": "nws-forza-5-level-aerobic-stepper",
+   "category": "gym",
+   "name": "FORZA 5-Level Aerobic Step",
+   "price": "£22.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza_5_level_mini_stepper_main.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-5-level-aerobic-stepper.html"
+  },
+  {
+   "id": "nws-3-in-1-plyometric-jump-box",
+   "category": "gym",
+   "name": "FORZA 3-in-1 Wooden Plyometric Jump Box [20\"/24\"/30\"]",
+   "price": "From £46.99",
+   "image": "https://nwscdn.com/media/catalog/product/w/o/woodenplyometricjumpbox-main_2.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2F3-in-1-plyometric-jump-box.html"
+  },
+  {
+   "id": "johnparrott-3310",
+   "category": "gym",
+   "name": "Urban Fitness Adjustable Aerobic Step",
+   "price": "£45.90",
+   "image": "https://www.johnparrottsports.com/images/products/magnify/ufa248.jpg",
+   "brand": "",
+   "retailer": "John Parrott Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Furban-fitness-adjustable-aerobic-step-3310.html"
+  },
+  {
+   "id": "wfl-adidas-step",
+   "category": "gym",
+   "name": "Adidas Step",
+   "price": "£69.99",
+   "image": "https://cdn.shopify.com/s/files/1/0023/1319/1470/files/adidas-step.jpg?width=600",
+   "retailer": "Workout For Less",
+   "url": "https://www.awin1.com/cread.php?awinmid=25564&awinaffid=3123983&ued=https%3A%2F%2Fwww.workoutforless.co.uk%2Fproducts%2Fadidas-step"
+  },
+  {
+   "id": "amazon-B08TP13QW7",
+   "category": "gym",
+   "name": "Reebok Aerobic Step",
+   "price": "",
+   "image": "",
+   "brand": "Reebok",
+   "icon": "aerostep",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B08TP13QW7?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
+  },
+  {
+   "id": "sportsafe-55724",
+   "category": "gym",
+   "name": "Reebok Studio Step",
+   "price": "£149.60",
+   "image": "https://sportsafeuk.com/wp-content/uploads/2025/02/Reebok-Studio-Step-Main.webp",
+   "retailer": "Sportsafe",
+   "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Freebok-studio-step%2F"
+  },
+  {
+   "id": "sportsafe-93219",
+   "category": "gym",
+   "name": "Origin Multi Sided Plyo Box",
+   "price": "£275.39",
+   "image": "https://sportsafeuk.com/wp-content/uploads/2026/09/MultiSidedPlyoBox_NTS-MPLYOB-V2.webp",
+   "retailer": "Sportsafe",
+   "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Forigin-multi-sided-plyo-box-black%2F"
+  },
+  {
+   "id": "nws-metis-balance-ball-trainer",
+   "category": "gym",
+   "name": "FORZA Half Balance Ball [With Resistance Bands & Pump]",
+   "price": "From £54.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza_balance_ball_main.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fmetis-balance-ball-trainer.html"
+  },
+  {
+   "id": "nws-forza-balance-pad",
+   "category": "gym",
+   "name": "FORZA Balance Pad [2x Sizes]",
+   "price": "From £8.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza-balance-pad_main.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-balance-pad.html"
+  },
+  {
+   "id": "nws-wobble-balance-board",
+   "category": "gym",
+   "name": "FORZA Wobble/Balance Board",
+   "price": "£5.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza_balance_board_new_01_custom_.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fwobble-balance-board.html"
+  },
+  {
+   "id": "nws-forza-wooden-balance-board",
+   "category": "gym",
+   "name": "FORZA Wooden Balance Board",
+   "price": "£9.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza_wooden_balance_board_main.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-wooden-balance-board.html"
   },
   {
    "id": "johnparrott-2853",
@@ -43379,6 +43321,730 @@
    "brand": "",
    "retailer": "John Parrott Sports",
    "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Faramith-2-1-4inch-tournament-black-tv-edition-1821.html"
+  },
+  {
+   "id": "nws-dual-sided-fitness-gliders-pair",
+   "category": "gym",
+   "name": "Dual-Sided Fitness Sliders [Pair]",
+   "price": "From £2.99",
+   "image": "https://nwscdn.com/media/catalog/product/d/u/dual-sided-gliders-targeting-new-main.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fdual-sided-fitness-gliders-pair.html"
+  },
+  {
+   "id": "nws-50cm-gym-flooring-tiles",
+   "category": "gym",
+   "name": "FORZA Rubber Gym Flooring Mats (Pack of 4)",
+   "price": "From £16.99",
+   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/f/o/forza-rubber-gym-flooring-mats-main.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2F50cm-gym-flooring-tiles.html"
+  },
+  {
+   "id": "nws-metis-rubber-gym-flooring-mats",
+   "category": "gym",
+   "name": "FORZA Rubber Gym Flooring Mats [1m x 1m]",
+   "price": "From £17.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza-rubber-gym-flooring-mats-main_1.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fmetis-rubber-gym-flooring-mats.html"
+  },
+  {
+   "id": "nws-metis-rubber-gym-flooring-mats-connectors",
+   "category": "gym",
+   "name": "FORZA Rubber Gym Flooring Mats & Connectors [20mm/30mm]",
+   "price": "From £99.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza-rubber-gym-flooring-mats-main_1_1.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fmetis-rubber-gym-flooring-mats-connectors.html"
+  },
+  {
+   "id": "nws-ab-mat",
+   "category": "gym",
+   "name": "FORZA Ab Mat [4 Difficulty Angles]",
+   "price": "From £9.99",
+   "image": "https://nwscdn.com/media/catalog/product/a/b/ab-pad-1.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fab-mat.html"
+  },
+  {
+   "id": "nws-interlocking-gym-flooring",
+   "category": "gym",
+   "name": "FORZA Foam Interlocking Gym Floor Mats [60cm x 60cm Tile]",
+   "price": "From £9.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza-interlocking-tiles-main-swatch.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Finterlocking-gym-flooring.html"
+  },
+  {
+   "id": "nws-forza-sprint-sled-track",
+   "category": "gym",
+   "name": "FORZA Sprint/Sled Track [2x Colours] - 10m x 1m",
+   "price": "From £299.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza-sled-track-no-marking-new-main_2.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-sprint-sled-track.html"
+  },
+  {
+   "id": "nws-forza-sprint-sled-track-with-lanes",
+   "category": "gym",
+   "name": "FORZA Sprint/Sled Track with Lanes [3x Sizes]",
+   "price": "From £499.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza-sled-track-with-lane-new-main.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-sprint-sled-track-with-lanes.html"
+  },
+  {
+   "id": "nws-competition-sled-track",
+   "category": "gym",
+   "name": "FORZA Official Competition Sled Track [16m x 2m]",
+   "price": "From £1,049.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza_2mx16_sled_track_01.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fcompetition-sled-track.html"
+  },
+  {
+   "id": "nws-forza-numbered-sprint-sled-track",
+   "category": "gym",
+   "name": "FORZA Numbered Sprint/Sled Track [4x Sizes]",
+   "price": "From £599.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza-2m-numbered-lanes-main_1.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-numbered-sprint-sled-track.html"
+  },
+  {
+   "id": "nws-metis-gym-flooring-tile-connectors",
+   "category": "gym",
+   "name": "FORZA Gym Flooring Tile Connectors [4 Pack / 100 Pack]",
+   "price": "From £1.99",
+   "image": "https://nwscdn.com/media/catalog/product/m/e/metisrubbergymflooringmats---clipimage.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fmetis-gym-flooring-tile-connectors.html"
+  },
+  {
+   "id": "johnparrott-3267",
+   "category": "gym",
+   "name": "Urban Fitness 4mm Yoga Mat (Pink)",
+   "price": "£24.90",
+   "image": "https://www.johnparrottsports.com/images/products/magnify/ufm100i-pink.jpg",
+   "brand": "",
+   "retailer": "John Parrott Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Furban-fitness-4mm-yoga-mat-pink-3267.html"
+  },
+  {
+   "id": "johnparrott-3266",
+   "category": "gym",
+   "name": "Urban Fitness 4mm Yoga Mat (Blue)",
+   "price": "£24.90",
+   "image": "https://www.johnparrottsports.com/images/products/magnify/ufm100r-blue.jpg",
+   "brand": "",
+   "retailer": "John Parrott Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Furban-fitness-4mm-yoga-mat-blue-3266.html"
+  },
+  {
+   "id": "jtx-floor-mat",
+   "category": "gym",
+   "name": "JTX Equipment Floor Mats",
+   "price": "From £29",
+   "image": "https://cdn.shopify.com/s/files/1/0981/6863/5724/files/floor-mats-fitness-equipment.jpg?width=600",
+   "retailer": "JTX Fitness",
+   "url": "https://www.awin1.com/cread.php?awinmid=5606&awinaffid=3123983&ued=https%3A%2F%2Fwww.jtxfitness.com%2Fproducts%2Ffloor-mat"
+  },
+  {
+   "id": "wfl-reebok-ab-mat",
+   "category": "gym",
+   "name": "Reebok Ab Mat",
+   "price": "£19.99",
+   "image": "https://cdn.shopify.com/s/files/1/0023/1319/1470/files/reebok-ab-wedge-1.jpg?width=600",
+   "retailer": "Workout For Less",
+   "url": "https://www.awin1.com/cread.php?awinmid=25564&awinaffid=3123983&ued=https%3A%2F%2Fwww.workoutforless.co.uk%2Fproducts%2Freebok-ab-mat"
+  },
+  {
+   "id": "wfl-reebok-15mm-training-mat",
+   "category": "gym",
+   "name": "Reebok 15mm Training Mat",
+   "price": "£24.99",
+   "image": "https://cdn.shopify.com/s/files/1/0023/1319/1470/products/reebok-15mm-training-mat-colours.jpg?width=600",
+   "retailer": "Workout For Less",
+   "url": "https://www.awin1.com/cread.php?awinmid=25564&awinaffid=3123983&ued=https%3A%2F%2Fwww.workoutforless.co.uk%2Fproducts%2Freebok-15mm-training-mat"
+  },
+  {
+   "id": "amazon-B078TKWLCF",
+   "category": "yoga-pilates",
+   "name": "Yoga Studio Organic Buckwheat Bolster",
+   "price": "",
+   "image": "",
+   "brand": "Yoga Studio",
+   "icon": "bolster",
+   "gender": "",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B078TKWLCF?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
+  },
+  {
+   "id": "bodytrain-gym-mat",
+   "category": "gym",
+   "name": "BodyTrain Gym Mat 180 x 60 x 1.5cm",
+   "price": "£9.95",
+   "image": "https://www.sportandleisureuk.com/wp-content/uploads/2020/05/products-85611-gym-mat_1.png",
+   "retailer": "Sport and Leisure UK",
+   "url": "https://www.awin1.com/cread.php?awinmid=1463&awinaffid=3123983&ued=https%3A%2F%2Fwww.sportandleisureuk.com%2Fproduct%2Fbodytrain-gym-mat-180-x-60-x-1-5cm%2F"
+  },
+  {
+   "id": "amazon-B0B14Y71NZ",
+   "category": "yoga-pilates",
+   "name": "Yoga Studio Round Zafu Meditation Cushion",
+   "price": "",
+   "image": "",
+   "brand": "Yoga Studio",
+   "icon": "bolster",
+   "gender": "",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B0B14Y71NZ?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
+  },
+  {
+   "id": "amazon-B0DCC53QVS",
+   "category": "recovery",
+   "name": "Polar Recovery 2.0 Ice Bath (370L)",
+   "price": "",
+   "image": "",
+   "brand": "Polar Recovery",
+   "icon": "bath",
+   "gender": "",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B0DCC53QVS?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
+  },
+  {
+   "id": "bodytrain-interlocking-floor-mats",
+   "category": "gym",
+   "name": "BodyTrain Interlocking Floor Protection Mats – 16 sq ft",
+   "price": "From £24.95",
+   "image": "https://www.sportandleisureuk.com/wp-content/uploads/2025/03/products-img_2562.jpg",
+   "retailer": "Sport and Leisure UK",
+   "url": "https://www.awin1.com/cread.php?awinmid=1463&awinaffid=3123983&ued=https%3A%2F%2Fwww.sportandleisureuk.com%2Fproduct%2Fbodytrain-interlocking-floor-protection-mats-16-square-foot-1-2m-square%2F"
+  },
+  {
+   "id": "sportsafe-57829",
+   "category": "gym",
+   "name": "Fitness Mad Studio Pro Aerobic Mat – 10mm",
+   "price": "£26.21",
+   "image": "https://sportsafeuk.com/wp-content/uploads/2024/11/Fitness_Mad_Studio_Aerobic_Mat_kTgwW0Fvm0.webp",
+   "retailer": "Sportsafe",
+   "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Ffitness-mad-studio-pro-aerobic-mat-10-millimeters%2F"
+  },
+  {
+   "id": "johnparrott-3273",
+   "category": "gym",
+   "name": "Fitness-Mad Warrior II Plus Mat (6mm)",
+   "price": "£34.90",
+   "image": "https://www.johnparrottsports.com/images/products/magnify/ywarriorii6-dblu.jpg",
+   "brand": "",
+   "retailer": "John Parrott Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Ffitness-mad-warrior-ii-plus-mat-6mm-3273.html"
+  },
+  {
+   "id": "johnparrott-3272",
+   "category": "gym",
+   "name": "Fitness-Mad Warrior II Mat (4mm)",
+   "price": "£27.90",
+   "image": "https://www.johnparrottsports.com/images/products/magnify/kfm108-all-colours.jpg",
+   "brand": "",
+   "retailer": "John Parrott Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Ffitness-mad-warrior-ii-mat-4mm-3272.html"
+  },
+  {
+   "id": "nws-forza-strongman-sandbags",
+   "category": "gym",
+   "name": "FORZA Strongman Sandbags",
+   "price": "From £19.99",
+   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/f/o/forza-strongman-sandbag-kg_main-new.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fforza-strongman-sandbags.html"
+  },
+  {
+   "id": "nws-competition-sandbags",
+   "category": "gym",
+   "name": "FORZA Competition Sandbags [10-30kg]",
+   "price": "From £26.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza_competition_sandbag_main.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fcompetition-sandbags.html"
+  },
+  {
+   "id": "sportsafe-92451",
+   "category": "gym",
+   "name": "Origin Sandbags",
+   "price": "From £55.37",
+   "image": "https://sportsafeuk.com/wp-content/uploads/2026/09/10kg-sandbag.webp",
+   "retailer": "Sportsafe",
+   "url": "https://www.awin1.com/cread.php?awinmid=118941&awinaffid=3123983&ued=https%3A%2F%2Fsportsafeuk.com%2Fshop%2Forigin-sandbags%2F"
+  },
+  {
+   "id": "nws-hyrox-mens-weight-set",
+   "category": "gym",
+   "name": "FORZA HYROX Men’s Weight Set",
+   "price": "From £149.99",
+   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/f/o/forza-mens-pro-package-new.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fhyrox-mens-weight-set.html"
+  },
+  {
+   "id": "nws-hyrox-womens-weight-set",
+   "category": "gym",
+   "name": "FORZA HYROX Women’s Weight Set",
+   "price": "From £119.99",
+   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/f/o/forza-womens-pro-bundle_new.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fhyrox-womens-weight-set.html"
+  },
+  {
+   "id": "nws-competition-weight-sled",
+   "category": "gym",
+   "name": "FORZA Competition Weight Sled",
+   "price": "From £169.99",
+   "image": "https://nwscdn.com/media/catalog/product/cache/hxw/w/e/weighted-sled-and-attachments-main.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fcompetition-weight-sled.html"
+  },
+  {
+   "id": "nws-speed-agility-training-ladder",
+   "category": "gym",
+   "name": "FORZA Speed & Agility Training Ladder",
+   "price": "£5.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza_speed_agility_training_ladder_con_fig_main.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fspeed-agility-training-ladder.html"
+  },
+  {
+   "id": "johnparrott-3316",
+   "category": "gym",
+   "name": "Urban Fitness Weighted Hula Hoop",
+   "price": "£30.90",
+   "image": "https://www.johnparrottsports.com/images/products/magnify/ufa260.jpg",
+   "brand": "",
+   "retailer": "John Parrott Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Furban-fitness-weighted-hula-hoop-3316.html"
+  },
+  {
+   "id": "johnparrott-4207",
+   "category": "gym",
+   "name": "Urban Fitness Multi-Functional Pilates Reformer Board",
+   "price": "£55.90",
+   "image": "https://www.johnparrottsports.com/images/products/magnify/ufa24901.jpg",
+   "brand": "",
+   "retailer": "John Parrott Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Furban-fitness-multi-functional-pilates-reformer-board-4207.html"
+  },
+  {
+   "id": "johnparrott-3315",
+   "category": "gym",
+   "name": "Urban Fitness Deep Massage Roller",
+   "price": "£27.90",
+   "image": "https://www.johnparrottsports.com/images/products/magnify/ufa030.jpg",
+   "brand": "",
+   "retailer": "John Parrott Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Furban-fitness-deep-massage-roller-3315.html"
+  },
+  {
+   "id": "johnparrott-3298",
+   "category": "gym",
+   "name": "Evo-X Trampoline With Safety Zip Netted Enclosure",
+   "price": "£132.90",
+   "image": "https://www.johnparrottsports.com/images/products/magnify/evt1006-1.jpg",
+   "brand": "",
+   "retailer": "John Parrott Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Fevo-x-trampoline-with-safety-zip-netted-enclosure-3298.html"
+  },
+  {
+   "id": "nws-metis-weighted-hula-hoop",
+   "category": "gym",
+   "name": "METIS Weighted Hula Hoop [1kg]",
+   "price": "From £7.99",
+   "image": "https://nwscdn.com/media/catalog/product/w/e/weighted_hula_hoop_main.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fmetis-weighted-hula-hoop.html"
+  },
+  {
+   "id": "boogie-1738",
+   "category": "gym",
+   "name": "Boogie Bounce Elite Rebounder Trampoline Bundle",
+   "price": "£124.00",
+   "image": "https://www.boogiebounce.com/wp-content/uploads/2021/07/Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-Yellow-Modern-Zumba-Class-Instagram-Post.png",
+   "retailer": "Boogie Bounce",
+   "url": "https://www.awin1.com/cread.php?awinmid=38676&awinaffid=3123983&ued=https%3A%2F%2Fwww.boogiebounce.com%2Fshop%2Frebounders%2Felite-rebounder-trampoline%2F"
+  },
+  {
+   "id": "boogie-34241",
+   "category": "gym",
+   "name": "Boogie Bounce Studio Rebounder Trampoline Bundle",
+   "price": "£79.00",
+   "image": "https://www.boogiebounce.com/wp-content/uploads/2022/11/Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-Copy-of-Yellow-Modern-Zumba-Class-Instagram-Post-1.png",
+   "retailer": "Boogie Bounce",
+   "url": "https://www.awin1.com/cread.php?awinmid=38676&awinaffid=3123983&ued=https%3A%2F%2Fwww.boogiebounce.com%2Fshop%2Frebounders%2Fstudio-rebounder-bundle%2F"
+  },
+  {
+   "id": "proiron-ab-roller",
+   "category": "gym",
+   "name": "PROIRON Ab Roller Wheel with Free Knee Pad Mat",
+   "price": "£15.95",
+   "image": "https://www.sportandleisureuk.com/wp-content/uploads/2021/07/products-ab-roller-main.png",
+   "retailer": "Sport and Leisure UK",
+   "url": "https://www.awin1.com/cread.php?awinmid=1463&awinaffid=3123983&ued=https%3A%2F%2Fwww.sportandleisureuk.com%2Fproduct%2Fproiron-ab-roller-wheel-with-free-extra-thick-knee-pad-mat%2F"
+  },
+  {
+   "id": "wfl-adidas-door-gym",
+   "category": "gym",
+   "name": "Adidas Door Gym",
+   "price": "£35.99",
+   "image": "https://cdn.shopify.com/s/files/1/0023/1319/1470/files/adidas-door-gym.jpg?width=600",
+   "retailer": "Workout For Less",
+   "url": "https://www.awin1.com/cread.php?awinmid=25564&awinaffid=3123983&ued=https%3A%2F%2Fwww.workoutforless.co.uk%2Fproducts%2Fadidas-door-gym"
+  },
+  {
+   "id": "wfl-fitness-mad-neoprene-ankle-wrist-weights-2-x-1kg",
+   "category": "gym",
+   "name": "Fitness Mad Neoprene Ankle Wrist Weights 2 x 1kg",
+   "price": "£14.99",
+   "image": "https://cdn.shopify.com/s/files/1/0023/1319/1470/products/FANKLEB2_2.jpg?width=600",
+   "retailer": "Workout For Less",
+   "url": "https://www.awin1.com/cread.php?awinmid=25564&awinaffid=3123983&ued=https%3A%2F%2Fwww.workoutforless.co.uk%2Fproducts%2Ffitness-mad-neoprene-ankle-wrist-weights-2-x-1kg"
+  },
+  {
+   "id": "sweatybetty-glow-studio-wrap-cardigan-sb04603",
+   "category": "yoga-pilates",
+   "name": "Sweaty Betty Glow Studio Wrap Cardigan",
+   "price": "£27.50",
+   "image": "https://cdn.media.amplience.net/i/SweatyBetty/sb04603_sootgreymarl.jpg?w=600",
+   "brand": "Sweaty Betty",
+   "icon": "top",
+   "retailer": "Sweaty Betty",
+   "url": "https://www.awin1.com/cread.php?awinmid=32539&awinaffid=3123983&ued=https%3A%2F%2Fwww.sweatybetty.com%2Fsale%2Fsale-tops%2Fsale-long-sleeve-tops%2Fglow-studio-wrap-cardigan-SB04603_SootGreyMarl.html"
+  },
+  {
+   "id": "amazon-B0DCC5R6NG",
+   "category": "recovery",
+   "name": "Polar Recovery Elite Ice Bath (450L)",
+   "price": "",
+   "image": "",
+   "brand": "Polar Recovery",
+   "icon": "bath",
+   "gender": "",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B0DCC5R6NG?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
+  },
+  {
+   "id": "johnparrott-3307",
+   "category": "gym",
+   "name": "Fitness-Mad Tread Roller (Blue)",
+   "price": "£27.90",
+   "image": "https://www.johnparrottsports.com/images/products/magnify/kra263blue-blue.jpg",
+   "brand": "",
+   "retailer": "John Parrott Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Ffitness-mad-tread-roller-blue-3307.html"
+  },
+  {
+   "id": "johnparrott-3306",
+   "category": "gym",
+   "name": "Fitness-Mad Tread Roller (Black)",
+   "price": "£27.90",
+   "image": "https://www.johnparrottsports.com/images/products/magnify/kfa263b-black.jpg",
+   "brand": "",
+   "retailer": "John Parrott Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Ffitness-mad-tread-roller-black-3306.html"
+  },
+  {
+   "id": "johnparrott-3271",
+   "category": "gym",
+   "name": "Fitness-Mad Hi-density Yoga Brick (Purple)",
+   "price": "£18.90",
+   "image": "https://www.johnparrottsports.com/images/products/magnify/kfm213p-purple.jpg",
+   "brand": "",
+   "retailer": "John Parrott Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Ffitness-mad-hi-density-yoga-brick-purple-3271.html"
+  },
+  {
+   "id": "johnparrott-3270",
+   "category": "gym",
+   "name": "Fitness-Mad Hi-density Yoga Brick (Blue)",
+   "price": "£18.90",
+   "image": "https://www.johnparrottsports.com/images/products/magnify/kfm213r-blue.jpg",
+   "brand": "",
+   "retailer": "John Parrott Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Ffitness-mad-hi-density-yoga-brick-blue-3270.html"
+  },
+  {
+   "id": "johnparrott-3308",
+   "category": "gym",
+   "name": "Fitness-Mad Vari-Massage Roller",
+   "price": "£36.90",
+   "image": "https://www.johnparrottsports.com/images/products/magnify/kfa248b.jpg",
+   "brand": "",
+   "retailer": "John Parrott Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Ffitness-mad-vari-massage-roller-3308.html"
+  },
+  {
+   "id": "johnparrott-3301",
+   "category": "gym",
+   "name": "Fitness-Mad Foot Massage Roller",
+   "price": "£21.90",
+   "image": "https://www.johnparrottsports.com/images/products/magnify/kfa261.jpg",
+   "brand": "",
+   "retailer": "John Parrott Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Ffitness-mad-foot-massage-roller-3301.html"
+  },
+  {
+   "id": "johnparrott-3269",
+   "category": "gym",
+   "name": "Fitness-Mad Full Yoga Block (Purple)",
+   "price": "£18.90",
+   "image": "https://www.johnparrottsports.com/images/products/magnify/kfm212p-purple.jpg",
+   "brand": "",
+   "retailer": "John Parrott Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Ffitness-mad-full-yoga-block-purple-3269.html"
+  },
+  {
+   "id": "johnparrott-3268",
+   "category": "gym",
+   "name": "Fitness-Mad Full Yoga Block (Blue)",
+   "price": "£18.90",
+   "image": "https://www.johnparrottsports.com/images/products/magnify/kfm212r-blue.jpg",
+   "brand": "",
+   "retailer": "John Parrott Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Ffitness-mad-full-yoga-block-blue-3268.html"
+  },
+  {
+   "id": "amazon-B00V8SZSDC",
+   "category": "gym",
+   "name": "Firstaid4sport Gym Chalk Block",
+   "price": "",
+   "image": "",
+   "brand": "Firstaid4sport",
+   "icon": "chalk",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B00V8SZSDC?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
+  },
+  {
+   "id": "johnparrott-3527",
+   "category": "gym",
+   "name": "Urban Fitness Massage Gun",
+   "price": "£79.90",
+   "image": "https://www.johnparrottsports.com/images/products/magnify/ufa620.jpg",
+   "brand": "",
+   "retailer": "John Parrott Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Furban-fitness-massage-gun-3527.html"
+  },
+  {
+   "id": "johnparrott-3528",
+   "category": "gym",
+   "name": "Urban Fitness Mini Massage Gun",
+   "price": "£72.90",
+   "image": "https://www.johnparrottsports.com/images/products/magnify/ufa621.jpg",
+   "brand": "",
+   "retailer": "John Parrott Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Furban-fitness-mini-massage-gun-3528.html"
+  },
+  {
+   "id": "johnparrott-3503",
+   "category": "gym",
+   "name": "Urban Fitness Recovery Home Sauna",
+   "price": "£244.90",
+   "image": "https://www.johnparrottsports.com/images/products/magnify/ufr00201.jpg",
+   "brand": "",
+   "retailer": "John Parrott Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Furban-fitness-recovery-home-sauna-3503.html"
+  },
+  {
+   "id": "johnparrott-3433",
+   "category": "gym",
+   "name": "Urban Fitness Recovery Ice Bath",
+   "price": "£73.90",
+   "image": "https://www.johnparrottsports.com/images/products/magnify/ufr00101.jpg",
+   "brand": "",
+   "retailer": "John Parrott Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Furban-fitness-recovery-ice-bath-3433.html"
+  },
+  {
+   "id": "nws-water-weight-bag",
+   "category": "gym",
+   "name": "FORZA Water Weight Power Bag",
+   "price": "From £29.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza--aqua-bags-main.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fwater-weight-bag.html"
+  },
+  {
+   "id": "nws-competition-sandbag-filler-bags",
+   "category": "gym",
+   "name": "FORZA Competition Sandbag Filler Bags [5kg Capacity]",
+   "price": "From £4.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza-sandbag-refill_main.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fcompetition-sandbag-filler-bags.html"
+  },
+  {
+   "id": "nws-metis-bulgarian-power-bags",
+   "category": "gym",
+   "name": "FORZA Bulgarian Bags [5-30kg]",
+   "price": "From £26.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza_bulgarian_bags_green_new_01.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fmetis-bulgarian-power-bags.html"
+  },
+  {
+   "id": "nws-power-bags",
+   "category": "gym",
+   "name": "FORZA Power Weight Bags [5-30kg]",
+   "price": "From £19.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza-power-weight-bag-main.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fpower-bags.html"
+  },
+  {
+   "id": "johnparrott-3287",
+   "category": "gym",
+   "name": "Urban Fitness Punch Bag Kit",
+   "price": "£68.90",
+   "image": "https://www.johnparrottsports.com/images/products/magnify/ufc0001b.jpg",
+   "brand": "",
+   "retailer": "John Parrott Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Furban-fitness-punch-bag-kit-3287.html"
+  },
+  {
+   "id": "johnparrott-3318",
+   "category": "gym",
+   "name": "Urban Fitness Small Holdall Bag",
+   "price": "£27.90",
+   "image": "https://www.johnparrottsports.com/images/products/magnify/ufl950.jpg",
+   "brand": "",
+   "retailer": "John Parrott Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Furban-fitness-small-holdall-bag-3318.html"
+  },
+  {
+   "id": "johnparrott-3761",
+   "category": "gym",
+   "name": "Toyfinity Interactive Light Up Electronic Punching Bag",
+   "price": "£37.90",
+   "image": "https://www.johnparrottsports.com/images/products/magnify/tfc000101.jpg",
+   "brand": "",
+   "retailer": "John Parrott Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Ftoyfinity-interactive-light-up-electronic-punching-bag-3761.html"
+  },
+  {
+   "id": "amazon-B074KK9928",
+   "category": "gym",
+   "name": "Element 26 Nylon Self-Locking Lifting Belt",
+   "price": "",
+   "image": "",
+   "brand": "Element 26",
+   "icon": "belt",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B074KK9928?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
+  },
+  {
+   "id": "amazon-B0CKJS8L46",
+   "category": "gym",
+   "name": "Gymreapers Quick Locking Lifting Belt",
+   "price": "",
+   "image": "",
+   "brand": "Gymreapers",
+   "icon": "belt",
+   "retailer": "Amazon",
+   "url": "https://www.amazon.co.uk/dp/B0CKJS8L46?tag=veganathlet01-21&linkCode=ll2",
+   "us": 1
+  },
+  {
+   "id": "johnparrott-3522",
+   "category": "gym",
+   "name": "Six Peaks LED Dog Lead Running Belt",
+   "price": "£25.90",
+   "image": "https://www.johnparrottsports.com/images/products/magnify/sia0301b.jpg",
+   "brand": "",
+   "retailer": "John Parrott Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Fsix-peaks-led-dog-lead-running-belt-3522.html"
+  },
+  {
+   "id": "johnparrott-3907",
+   "category": "gym",
+   "name": "McDavid Neoprene Adjustable Wrist Wrap",
+   "price": "£28.90",
+   "image": "https://www.johnparrottsports.com/images/products/magnify/451r.jpg",
+   "brand": "",
+   "retailer": "John Parrott Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=108776&awinaffid=3123983&ued=https%3A%2F%2Fwww.johnparrottsports.com%2Fmcdavid-neoprene-adjustable-wrist-wrap-3907.html"
+  },
+  {
+   "id": "nws-stopwatch-300",
+   "category": "gym",
+   "name": "FORZA Stopwatch 300",
+   "price": "£14.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza_stopwatch_300_main.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fstopwatch-300.html"
+  },
+  {
+   "id": "nws-standard-stopwatch",
+   "category": "gym",
+   "name": "FORZA Stopwatch [5x Colours]",
+   "price": "From £2.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza-stopwatch_main_2.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Fstandard-stopwatch.html"
+  },
+  {
+   "id": "nws-reaction-lights",
+   "category": "gym",
+   "name": "FORZA Reaction Training Lights [3x Pack Sizes]",
+   "price": "From £74.99",
+   "image": "https://nwscdn.com/media/catalog/product/f/o/forza-reaction-lights-8-pack-main_6.jpg",
+   "retailer": "Net World Sports",
+   "url": "https://www.awin1.com/cread.php?awinmid=64226&awinaffid=3123983&ued=https%3A%2F%2Fwww.networldsports.co.uk%2Freaction-lights.html"
+  },
+  {
+   "id": "jtx-polar-h10-heart-rate-sensor",
+   "category": "gym",
+   "name": "Polar H10 Heart Rate Sensor",
+   "price": "£80",
+   "image": "https://cdn.shopify.com/s/files/1/0981/6863/5724/files/polar-h10-chest-strap.jpg?width=600",
+   "retailer": "JTX Fitness",
+   "url": "https://www.awin1.com/cread.php?awinmid=5606&awinaffid=3123983&ued=https%3A%2F%2Fwww.jtxfitness.com%2Fproducts%2Fpolar-h10-heart-rate-sensor"
+  },
+  {
+   "id": "oceanbottle-original-bottle",
+   "category": "gym",
+   "name": "Ocean Bottle Original Insulated Bottle",
+   "price": "£35",
+   "image": "https://cdn.shopify.com/s/files/1/0251/9410/2837/files/Frame_81_new.webp?v=1787314710&width=600",
+   "brand": "Ocean Bottle",
+   "icon": "bottle",
+   "retailer": "Ocean Bottle",
+   "url": "https://www.awin1.com/cread.php?awinmid=39288&awinaffid=3123983&ued=https%3A%2F%2Foceanbottle.co%2Fproducts%2Foriginal-bottle"
+  },
+  {
+   "id": "oceanbottle-go-bottle",
+   "category": "gym",
+   "name": "Ocean Bottle Original Go Bottle with Straw",
+   "price": "£38",
+   "image": "https://cdn.shopify.com/s/files/1/0251/9410/2837/files/GO500ml_LagoonBlue_Front_Large_25102735-0125-4d76-b950-ed0c58355052_new.webp?v=1787314794&width=600",
+   "brand": "Ocean Bottle",
+   "icon": "bottle",
+   "retailer": "Ocean Bottle",
+   "url": "https://www.awin1.com/cread.php?awinmid=39288&awinaffid=3123983&ued=https%3A%2F%2Foceanbottle.co%2Fproducts%2Fgo-bottle"
+  },
+  {
+   "id": "oceanbottle-go-clear-bottle",
+   "category": "gym",
+   "name": "Ocean Bottle Clear Go Bottle",
+   "price": "£28",
+   "image": "https://cdn.shopify.com/s/files/1/0251/9410/2837/files/GOClear_RockGrey_Back-1_new.webp?v=1787315010&width=600",
+   "brand": "Ocean Bottle",
+   "icon": "bottle",
+   "retailer": "Ocean Bottle",
+   "url": "https://www.awin1.com/cread.php?awinmid=39288&awinaffid=3123983&ued=https%3A%2F%2Foceanbottle.co%2Fproducts%2Fgo-clear-bottle"
   }
  ]
 }
