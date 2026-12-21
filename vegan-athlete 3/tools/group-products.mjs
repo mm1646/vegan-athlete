@@ -103,7 +103,7 @@ const cleanName = n => n.toLowerCase()
   .replace(/(\s(assorted|colours?|blister|single|pair|unisex|adult|adults|junior|senior|youth|kids|mens|womens|new|pro|plus|v\d+|\d+(\.\d+)?|ii|iii|iv|back zip))+$/, "");
 
 // Display order of the groups on a sport page.
-const ORDER = ["machine","ebike","bike","board","ski","racket","ball","shoe","top","jacket","bottom","socks","headwear","gloves","helmet","protect","eyewear","gear","set","nets","target","w-dumbbell","w-kettlebell","w-bar","w-plate","w-collar","rack","bench","pullup","bands","rope","boxstep","balance","mat","sandbag","training","recovery","kit","bag","grip","electronics","bottle","parts","tools","nutrition","other"];
+const ORDER = ["machine","ebike","bike","board","ski","racket","ball","shoe","bra","top","jacket","bottom","socks","headwear","gloves","helmet","protect","eyewear","gear","set","nets","target","w-dumbbell","w-kettlebell","w-bar","w-plate","w-collar","rack","bench","pullup","bands","rope","boxstep","balance","mat","sandbag","training","recovery","kit","bag","grip","electronics","bottle","parts","tools","nutrition","other"];
 
 const typeOf = name => {
   const n = name.toLowerCase();
@@ -182,6 +182,7 @@ export function groupProducts(products) {
 const GYM = [["machine",/machine|rower|rowing|air bike|treadmill|cross trainer|exercise bike/],["w-collar",/collar/],["rack",/\brack|\btree\b|\bcage\b|\bstand\b|storage/],["bench",/bench/],["pullup",/doorway|pull ?-?up|chin ?-?up|\bdip\b|\brings?\b|parallette|push ?-?up|handstand|power tower/],["w-dumbbell",/dumbbell/],["w-kettlebell",/kettlebell/],["w-plate",/plate|bumper/],["w-bar",/barbell|\bbar\b|curl bar|body ?bar/],["bands",/\bbands?\b|tube|suspension|strap|loop/],["rope",/rope|skipping/],["boxstep",/plyo|jump box|\bstep\b|stepper|deck|platform/],["balance",/balance|wobble|bosu|slider|glider/],["mat",/\bmat\b|\bmats\b|floor|tile|track|connector/],["sandbag",/sandbag|power bag|bulgarian|weight bag|filler/]];
 const typeOfP = p => {
   const h = typeOfP0(p);
+  if ((h === "top" || h === "other" || h === "protect") && /\bbras?\b|bralette/i.test(p.name) && !/hydration|vest/i.test(p.name)) return "bra";
   if (p.category === "gym" && (h === "training" || h === "other")) {
     const c = cleanName(stripBrand(p));
     for (const [t, rx] of GYM) if (rx.test(c)) return t;
