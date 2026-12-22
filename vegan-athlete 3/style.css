@@ -337,4 +337,4 @@ html body .article h1.sport-title{color:var(--lime)}
 #categories + .merch-promo{margin-top:0;margin-bottom:56px}
 #categories:has(+ .merch-promo){padding-bottom:32px}
 @media (max-width:760px){.hero-art #speed-athlete{transform:translateX(-14px)}}
-html body .page-head h1{color:var(--navy);-webkit-text-fill-color:var(--navy);-webkit-text-stroke:3px #fff;paint-order:stroke fill}
+html body .page-head h1{color:#fff}
