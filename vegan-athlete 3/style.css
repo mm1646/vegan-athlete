@@ -338,7 +338,7 @@ html body .article h1.sport-title{color:var(--lime)}
 #categories:has(+ .merch-promo){padding-bottom:32px}
 @media (max-width:760px){.hero-art #speed-athlete{transform:translateX(-14px)}}
 html body .page-head h1{color:#fff}
-html body .tile{background:#fff;color:#000;border-color:#fff;border-top-color:var(--navy)}
+html body .tile{background:#fff;color:#000;border-color:#fff;border-top-color:var(--lime)}
 html body .tile span{background:var(--blue);color:#fff}
 html body .tile:hover,html body .tile:focus-visible{background:var(--blue);color:#fff;border-color:var(--blue);border-top-color:var(--lime)}
 html body .tile:hover span,html body .tile:focus-visible span{background:var(--lime);color:var(--navy)}
