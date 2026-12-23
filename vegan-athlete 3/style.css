@@ -342,3 +342,5 @@ html body .tile{background:var(--lime);color:#000;border-color:var(--lime);borde
 html body .tile span{background:var(--blue);color:#fff}
 html body .tile:hover,html body .tile:focus-visible{background:var(--blue);color:#fff;border-color:var(--blue);border-top-color:var(--lime)}
 html body .tile:hover span,html body .tile:focus-visible span{background:var(--lime);color:var(--navy)}
+html body .tile h3{color:var(--navy)}
+html body .tile:hover h3,html body .tile:focus-visible h3{color:#fff}
