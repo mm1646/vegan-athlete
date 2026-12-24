@@ -344,3 +344,12 @@ html body .tile:hover,html body .tile:focus-visible{background:var(--blue);color
 html body .tile:hover span,html body .tile:focus-visible span{background:var(--lime);color:var(--navy)}
 html body .tile h3{color:var(--navy)}
 html body .tile:hover h3,html body .tile:focus-visible h3{color:#fff}
+
+/* Merch box: whole range grid */
+.merch-range{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.merch-item{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink);border-radius:8px}
+.merch-item img{width:100%;height:auto;aspect-ratio:1024/1200;object-fit:cover;background:#f2f2f2;border-radius:6px;transition:transform .15s}
+.merch-item:hover img,.merch-item:focus-visible img{transform:translateY(-3px)}
+.merch-cap{font-family:"Kode Mono",ui-monospace,monospace;font-size:.78rem;color:var(--muted);line-height:1.3}
+.merch-cap b{color:var(--ink);font-weight:700}
+@media (max-width:520px){.merch-range{gap:8px}.merch-cap{font-size:.72rem}}
